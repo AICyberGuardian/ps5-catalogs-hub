@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-11-28T15:59:07Z",
+  "generatedAt": "2026-11-28T22:27:23Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1636,8 +1636,8 @@
     },
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
-      "title": "ps5upload",
-      "version": "v12.6.46",
+      "title": "PS5Upload Play",
+      "version": "v13.0.2",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,8 +1645,12 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "ps5upload-12.6.46.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf"
+          "name": "PS5Upload-Play-FAKE99261-13.0.2.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/PS5Upload-Play-FAKE99261-13.0.2.zip"
+        },
+        {
+          "name": "ps5upload-13.0.2.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf"
         }
       ],
       "author": "phantomptr",
@@ -2096,7 +2100,7 @@
     {
       "titleId": "HBITSPLKPS5PAYLOAD",
       "title": "PS5 Payload Manager",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/pldmgr_screenshot.png",
@@ -2104,8 +2108,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-payload-manager",
       "downloadLinks": [
         {
-          "name": "pldmgr_v0.6.3.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf"
+          "name": "pldmgr_v0.6.4.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf"
         }
       ],
       "author": "itsPLK",
@@ -2375,7 +2379,7 @@
     {
       "titleId": "HB02DNOTJELLY5",
       "title": "Jelly5",
-      "version": "v0.7.0",
+      "version": "v0.8.0",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/02dnot/Jelly5/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/02dnot/Jelly5/main/app/sce_sys/pic0.png",
@@ -2383,8 +2387,8 @@
       "downloadSource": "https://github.com/02dnot/Jelly5",
       "downloadLinks": [
         {
-          "name": "Jelly5-00.007.000.zip (app)",
-          "url": "https://github.com/02dnot/Jelly5/releases/download/v0.7.0/Jelly5-00.007.000.zip"
+          "name": "Jelly5-00.008.000.zip (app)",
+          "url": "https://github.com/02dnot/Jelly5/releases/download/v0.8.0/Jelly5-00.008.000.zip"
         }
       ],
       "author": "02dnot",
@@ -3329,7 +3333,7 @@
     {
       "titleId": "HBRDIOL12PS5LIBRAR",
       "title": "PS5Library",
-      "version": "v0.2.92",
+      "version": "v0.2.109",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/rdiol12/PS5Library/main/ps5/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/rdiol12/PS5Library/main/docs/screenshots/dashboard-library.jpg",
@@ -3338,11 +3342,11 @@
       "downloadLinks": [
         {
           "name": "PS5Library.fpkg (pkg)",
-          "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/PS5Library.fpkg"
+          "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/PS5Library.fpkg"
         },
         {
           "name": "ps5library-agent.elf (payload)",
-          "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/ps5library-agent.elf"
+          "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/ps5library-agent.elf"
         }
       ],
       "author": "rdiol12",
@@ -4085,7 +4089,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v1.98.0",
+      "version": "v1.99.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4094,15 +4098,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v1.98.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/PS5_Cooling_System_Center_v1.98.0.elf"
+          "name": "PS5_Cooling_System_Center_v1.99.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/PS5_Cooling_System_Center_v1.99.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -5474,29 +5478,6 @@
       "upstreamId": "xen-made/orion-media-center"
     },
     {
-      "titleId": "HBXXBNEUTZERNAMEXX",
-      "title": "PS5 Cleanup",
-      "version": "v1.3",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/1.3/probelauf/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
-      "downloadLinks": [
-        {
-          "name": "ps5cleanup_v1.3.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.3/ps5cleanup_v1.3.elf"
-        },
-        {
-          "name": "PS5-Cleanup-1.3.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.3/PS5-Cleanup-1.3.zip"
-        }
-      ],
-      "author": "xXBneutzerNameXx",
-      "repo": "xXBneutzerNameXx/PS5-Cleanup",
-      "upstreamId": "xxbneutzernamexx/ps5-cleanup"
-    },
-    {
       "titleId": "HBXXD3V3L0P3RXXBLA",
       "title": "Blackwire",
       "version": "v0.3.0-beta.3",
@@ -6026,7 +6007,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.6.9",
+      "version": "v0.6.10",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6035,19 +6016,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.9/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.10/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.9/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.10/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-0.6.9-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.9/prosperosunshine-0.6.9-debug.tar.gz"
+          "name": "prosperosunshine-0.6.10-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.10/prosperosunshine-0.6.10-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-0.6.9.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.9/prosperosunshine-0.6.9.tar.gz"
+          "name": "prosperosunshine-0.6.10.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.10/prosperosunshine-0.6.10.tar.gz"
         }
       ],
       "author": "Darkatek7",
@@ -7382,7 +7363,7 @@
     {
       "titleId": "HBDARKATEK7PS5SD",
       "title": "PS5SD",
-      "version": "v1.8.5",
+      "version": "v1.8.6",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/docs/images/webui-pc-create.jpg",
@@ -7391,7 +7372,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99576.zip (app)",
-          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.8.5/PPSA99576.zip"
+          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.8.6/PPSA99576.zip"
         }
       ],
       "author": "Darkatek7",
