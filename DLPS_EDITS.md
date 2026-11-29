@@ -1,6 +1,6 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-11-29T03:31:35Z
+Generated: 2026-11-29T13:00:03Z
 Tracked recent edits: 50 (`NEEDS_MANUAL`: 25, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
@@ -12,6 +12,8 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.386` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
 | 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
+| 2026-11-29 | 2025-03-24 | `PPSA05059`, `PPSA05060` | RoboCop Rogue City | `01.006.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/robocop-rogue-city-ps5/) |
+| 2026-11-29 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
 | 2026-11-28 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
 | 2026-11-28 | 2024-12-27 | `PPSA01342`, `PPSA01341` | Demons Souls | `1.007.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/demons-souls-free-ps5/) |
 | 2026-11-28 | 2026-01-09 | `PPSA03974`, `PPSA04029`, `PPSA04027` | Cyberpunk 2077 Ultimate Edition | `02.310.100` | 0 | 7 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/cyberpunk-2077-ps5/) |
@@ -27,7 +29,6 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
 | 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |
 | 2026-11-26 | 2026-11-20 | `PPSA16004` | Rubberduck Wave Racer | `01.001.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/rubberduck-wave-racer-ps5/) |
-| 2026-11-26 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 2 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
 | 2026-11-26 | 2025-03-05 | `PPSA07412`, `PPSA07411` | Resident Evil 4 Remake | `01.590.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-4-remake-ps5/) |
 | 2026-11-26 | 2025-02-28 | `PPSA03953`, `PPSA03952` | Resident Evil 3 Remake | `01.000.004` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-3-remake-ps5/) |
 | 2026-11-26 | 2025-02-28 | `PPSA04289`, `PPSA04288` | Resident Evil 2 Remake | `01.000.003` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-2-remake-ps5/) |
@@ -59,4 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-24 | 2026-09-30 | `PPSA12544` | Hollow Knight Silksong | `01.000.010` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/hollow-knight-silksong-ps5/) |
 | 2026-11-24 | 2025-12-29 | `PPSA04264`, `PPSA04263` | Grand Theft Auto V | `01.011.001` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/grand-theft-auto-v-ps5/) |
 | 2026-11-24 | 2025-01-21 | `PPSA01443`, `PPSA01442` | Devil May Cry 5 Special Edition | `1.003.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/devil-may-cry-5-special-edition-free-ps5/) |
-| 2026-11-24 | 2026-11-23 | `PPSA05173` | Axiom Verge 2 | `1.001.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/axiom-verge-2-ps5/) |
