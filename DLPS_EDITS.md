@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-11-29T13:00:03Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 25, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-11-29T21:14:49Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 24, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,10 +10,16 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.386` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
-| 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
+| 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
+| 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
+| 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
+| 2026-11-29 | 2026-09-21 | `PPSA14346`, `PPSA25217` | Super Robot Wars Y | `01.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/super-robot-wars-y-ps5/) |
 | 2026-11-29 | 2025-03-24 | `PPSA05059`, `PPSA05060` | RoboCop Rogue City | `01.006.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/robocop-rogue-city-ps5/) |
 | 2026-11-29 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
+| 2026-11-29 | 2026-11-23 | `PPSA25414` | Nine Sols | `01.600.000` | 0 | 2 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/nine-sols-ps5/) |
+| 2026-11-29 | 2026-09-06 | `PPSA18176` | Hello Kitty Island Adventure | `02.000.017` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/hello-kitty-island-adventure-ps5/) |
+| 2026-11-29 | 2026-11-23 | `PPSA17008` | Grounded Fully Yoked Edition | `02.000.018` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/grounded-ps5/) |
+| 2026-11-29 | 2026-08-05 | `PPSA29344`, `PPSA29343` | Beast of Reincarnation Digital Deluxe Edition | `01.010.000` | 0 | 4 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/beast-of-reincarnation-digital-deluxe-edition-ps5/) |
 | 2026-11-28 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
 | 2026-11-28 | 2024-12-27 | `PPSA01342`, `PPSA01341` | Demons Souls | `1.007.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/demons-souls-free-ps5/) |
 | 2026-11-28 | 2026-01-09 | `PPSA03974`, `PPSA04029`, `PPSA04027` | Cyberpunk 2077 Ultimate Edition | `02.310.100` | 0 | 7 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/cyberpunk-2077-ps5/) |
@@ -54,9 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-25 | 2025-12-17 | `PPSA13416` | Hubris | `01.007.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/hubris-ps5/) |
 | 2026-11-25 | 2026-06-09 | `PPSA24701` | Digimon Story Time Stranger | `01.000.012` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/digimon-story-time-stranger-ps5/) |
 | 2026-11-25 | 2025-02-28 | `PPSA02714`, `PPSA02712`, `PPSA02630` | Destruction AllStars | `03.003.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/destruction-allstars-ps5/) |
-| 2026-11-25 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
-| 2026-11-24 | 2025-09-25 | `PPSA15508`, `PPSA10662` | The Last of Us Part 2 Remastered | `02.001.010` | 0 | 9 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-2-remastered-free-ps5/) |
-| 2026-11-24 | 2026-09-30 | `PPSA28000` | The Blood of Dawnwalker | `01.005.000` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/the-blood-of-dawnwalker-ps5/) |
-| 2026-11-24 | 2026-09-30 | `PPSA12544` | Hollow Knight Silksong | `01.000.010` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/hollow-knight-silksong-ps5/) |
-| 2026-11-24 | 2025-12-29 | `PPSA04264`, `PPSA04263` | Grand Theft Auto V | `01.011.001` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/grand-theft-auto-v-ps5/) |
-| 2026-11-24 | 2025-01-21 | `PPSA01443`, `PPSA01442` | Devil May Cry 5 Special Edition | `1.003.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/devil-may-cry-5-special-edition-free-ps5/) |
