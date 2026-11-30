@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-11-29T21:14:49Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 24, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-11-30T03:10:51Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 23, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,7 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-11-30 | 2025-02-11 | `PPSA04404`, `PPSA04405` | Resident Evil 7 Biohazard Gold Edition | `01.004` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
 | 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
 | 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
@@ -59,4 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-25 | 2026-10-11 | `PPSA14431` | Ratchet and Clank Size Matters | `01.000.002` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/ratchet-clank-size-matters-ps5/) |
 | 2026-11-25 | 2025-12-17 | `PPSA13416` | Hubris | `01.007.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/hubris-ps5/) |
 | 2026-11-25 | 2026-06-09 | `PPSA24701` | Digimon Story Time Stranger | `01.000.012` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/digimon-story-time-stranger-ps5/) |
-| 2026-11-25 | 2025-02-28 | `PPSA02714`, `PPSA02712`, `PPSA02630` | Destruction AllStars | `03.003.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/destruction-allstars-ps5/) |
