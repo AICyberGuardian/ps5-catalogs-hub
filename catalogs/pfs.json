@@ -3,6 +3,138 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA08338",
+      "title": "Marvel's Spider-Man 2",
+      "createdAt": "2026-11-30T13:23:59.063Z",
+      "version": "01.005.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/723db24313022a20956279f7db4dc84f2eb96b11325dcabe37c437fc07ce1b5a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a87338e6eb38be4a346b32ad52f29b31053dfdc63211e1f8d9c4061b790ec5c3",
+      "description": "Format: zstd\nSpider-Men Peter Parker and Miles Morales face the ultimate test of strength inside and outside the mask as they fight to save the city, each other and the ones they love, from the monstrous Venom and the dangerous new symbiote threat. Explore an expansive Marvel’s New York with faster web-swinging and the all-new Web Wings, quickly switching between Peter and Miles to experience different stories, epic new abilities and high-tech gear. Wield Peter’s symbiote abilities and Miles’ explosive bio-electric powers in battle against new and iconic Marvel Super Villains – including an original take on a symbiote-infused Venom, the ruthless Kraven the Hunter, the volatile Lizard, and more from the Marvel Rogues’ Gallery. Feel the true power of Spider-Man in your hands! - Haptic feedback: experience the full force of Peter’s and Miles’ new abilities at your fingertips with responsive vibrations. - Adaptive triggers: master acrobatic moves, execute thrilling combos, and discover the breathtaking excitement of web-swinging traversal. Live the Super-Hero life! - Tempest 3D AudioTech: pinpoint the sounds of webs, bio-electric powers, bustling traffic, responsive New Yorkers, and dangerous enemy attacks.* - Stunning visuals: explore beautifully vibrant new environments and locations, including Brooklyn and Queens – as well as locations like Coney Island. *3D Audio via built-in TV speakers or analogue/USB stereo headphones.\nRegion: EUR\nFirmware: 4.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nCredits: I don't remember who submitted it, but to whoever did, thank you!\nUpdated: 2026-11-30T11:13:34.132Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/b2ni5eizc2k0"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/Al6bnQYokM"
+        }
+      ],
+      "sizeBytes": 116876797542
+    },
+    {
+      "titleId": "PPSA35889",
+      "title": "NBA 2K27",
+      "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.007.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/bf812995b322d2df1f9e0306057ee69ba62c3f6746639ed64926df632c95cdfd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/91dfc0efd081ddd37a3f424f0b97cfc9eb1b3f9ddf6abac529d6a4d0b3c0437a",
+      "description": "Format: zstd\nThe hustle doesn’t stop and the run never ends in NBA 2K27. Chase greatness around the clock in MyCAREER*, MyTEAM, and MyNBA, and make your hoop dreams a reality. THE CITY Put The City on your back and lead the next generation of MyPLAYERs, representing every hooper, fueled by basketball. Let your passion power your unique style on and off the court, team up with friends at the all-new Crew HQ, and dominate the courts at The REC, Park, and beyond. MyCAREER For the first time in MyCAREER, play through NBA history and compete against legends from five iconic eras, and experience a legacy-defining story in the Modern Era. Create a MyPLAYER that transcends playstyles and rewrite the record book on your way to the Hall of Fame. POWERED BY ProPLAY® Master your skills with new gameplay animations directly translated from real NBA action. Use an array of ProPLAY® features to cook defenders with ankle-breaking crossovers, show off your range with enhanced shooting mechanics, and become a matchup nightmare every time you step on the court. MyTEAM Collect your favorite NBA and WNBA stars with ease and build a fantasy squad for the ages. Grow your collection and assemble endless lineup combinations. Take control of your MyTEAM and put it to the test in single-player and multiplayer modes, with challenges inspired by NBA performances. *Internet connection and NBA 2K Account required to redeem and use bonus content. Terms apply. Play Now, MyNBA, and The W are available offline. All other game modes and features require Internet connection, may require online account registration and may not be available to all users at all times.\nRegion: EUR\nFirmware: 4.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nCredits: Thank you, Iori!\nUpdated: 2026-11-30T11:12:23.327Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/w147bbl8eonb"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/vATvDWMrXU"
+        }
+      ],
+      "sizeBytes": 126261301084
+    },
+    {
+      "titleId": "PPSA12524",
+      "title": "Sailing Era",
+      "createdAt": "2026-11-30T13:23:59.063Z",
+      "version": "01.301.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/aeeaa8d5f9409a49722d0d1402c18175b55217ad14a1d6d93a48bfab33025148",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/aeeaa8d5f9409a49722d0d1402c18175b55217ad14a1d6d93a48bfab33025148",
+      "description": "Format: zstd\nEvery voyage is a journey of \"Sailing &amp; Beyond\" in Sailing Era! Navigate your fleet and sail for fun; run a business; have a romantic encounter in the tavern; capture pirates amid intense battle; explore inland for treasure... Experience foreign culture, make novel discoveries, and sail away! The story takes place during the era of great geographical discovery in the 15th to 17th century. The world is linked by nautical routes, leading to an upsurge in ocean exploration. Every young navigator of this era dreams of their own ship to sail freely through the ocean. Some seek to change their destiny, others hope to make history. Sailing Simulation, Face the Turbulent Waves! A real-world scale map, and highly detailed recreation of the ocean, land, monsoon currents, and weather changes form a huge maritime world. Face sudden changes in weather, unpredictable winds, sunken treasure, pirate attacks, and luring danger. And experience a novel and thrilling voyage through the ocean. Port Adventures, Global Free Trade! Almost 200 unique ports full of exotic local culture to experience. You can resupply, trade, accept commissions, recruit sailors, invest, and engage in many other activities in the ports. You can even form a land expedition team to explore inland! Prices fluctuate with the situation at the ports, ultimately translating to higher profits. Promote port development through trade and commissions to increase the variety of goods, items, and premium ships available. Meet Adventurers, Form the Strongest Fleet! You will assume the lives of four captains with unique backgrounds. Over 30 outstanding individuals like British scholars, legendary pirates, Jewish merchants, and Japanese ronins are waiting to be recruited. Use them wisely to bring out the best in them. Even heroes need trustworthy companions! Help them grow, unlock new traits, and improve basic skills for a greater variety of available strategies to handle all challenges with ease. Customize Your Ship, Experience Thrilling Naval Battles! More than ten renowned ships from history have been faithfully recreated. Collect famous ships such as the Caravel and Galleon or customize a unique ship of your own. In a naval battle, use the wind to create distance and switch the position of your cannons, then launch a rain of fire upon your enemies; or do the opposite and enjoy the thrill of sword fighting. Explore Freely, Amass Treasure! Historical ruins, sunken ships, pirate treasure... The high seas are full of secrets. Explore the unknown, unearth mysterious treasures, uncover ancient civilizations, and freely explore every corner of the world!\nRegion: USA\nFirmware: 4.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nUpdated: 2026-11-30T11:10:47.314Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/5kac6p6nlq0k"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/eDPr6RJsPF"
+        }
+      ],
+      "sizeBytes": 8858370048
+    },
+    {
+      "titleId": "PPSA05642",
+      "title": "Relayer",
+      "createdAt": "2026-11-30T13:23:59.063Z",
+      "version": "01.000.010",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/f7f9872764f7c30b5897972ea2c0d63de8bbcad1fa7dfe62fe9fd0ea39fe174b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f7f9872764f7c30b5897972ea2c0d63de8bbcad1fa7dfe62fe9fd0ea39fe174b",
+      "description": "Format: zstd\n●Content Details -Relayer (Full Game) PS4 &amp; PS5 ●Game Introduction A next-generation robot SRPG set in a sci-fi alternate reality, in which Starchildren—humans who have been granted special abilities—take on an extraterrestrial threat known as the Relayers. Command a squadron of Stellar Gear, humanoid weapons developed from the technology of ancient alien civilizations, to defend Earth from the invading Relayer aliens. Approximately 100 unique cutscenes play during battles throughout the game, and stage maps are all illustrated in high-quality, full 3D. Relayer also features exciting special attacks such as Backstab and the Big Bang. Players must use a wide range of strategies in order to lead the Starchildren to victory! *Contents and specs subject to change without notice. *Audio: Japanese and English *Subtitles available in Japanese, English, Traditional Chinese, Korean, French, Italian, German, and Spanish. *By purchasing this product, you can download both PS4™ and PS5™ versions. *If you purchased the PlayStation®4 version, you will be able to upgrade to the PlayStation®5 version at no additional cost. (Upgrade not available for digital editions without a PS5™ disc drive.)\nRegion: USA\nFirmware: 3.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nUpdated: 2026-11-30T11:09:32.781Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/2fx60c4nj00q"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/9qxPwDsoKh"
+        }
+      ],
+      "sizeBytes": 13164074762
+    },
+    {
+      "titleId": "PPSA14718",
+      "title": "My time at Sandrock",
+      "createdAt": "2026-11-30T13:23:59.063Z",
+      "version": "01.004.200",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ab5a1267bccccbc549135445d9c8384d8f5f899a1692f841d5529ad16596bd64",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ab5a1267bccccbc549135445d9c8384d8f5f899a1692f841d5529ad16596bd64",
+      "description": "Format: zstd\nMy Time at Sandrock Deluxe Edition Celebrate the ultimate Sandrock experience with the exclusive bundle! You'll receive the base game, an array of mesmerizing Soundtrack songs, and a collection of additional content, including: -Builder's Beach and Ball Clothing Pack -Pet Pack: Lil Gecko -Three Furniture Pack (Far East Furniture Pack, Cute Critter Furniture Pack, and Interior Decorator Pack.)\nRegion: USA\nFirmware: 4.xx+\nAPR: ampr-emu ng 0.3 (latest: apr-emu-v0.4.2.1)\nUpdated: 2026-11-30T11:08:35.390Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/u1u8gkmc7jcf"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/FFnpeGeArs"
+        }
+      ],
+      "sizeBytes": 13518409564
+    },
+    {
+      "titleId": "PPSA22174",
+      "title": "KAMITSUBAKI CITY ENSEMBLE",
+      "createdAt": "2026-11-30T13:23:59.063Z",
+      "version": "01.012.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8715c1bcfdfd248545b3f61b8bfdfe88a69221f00abcf3c2f184b9e1ab8cbcaf",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ef4e5b5c62d05b7422eaeb87e52d163ed24ab415226008b20d5b167f791b109c",
+      "description": "Format: zstd\nFrom the prelude to the finale, all the songs will be yours to lead. Experience the new sounds of music with us as you weave your way through the melodies. ■SingSong(); Immerse yourself in otherworldly vocals as you play through our extensive track list, which features popular songs from KAMITSUBAKI STUDIO (such as \"Devour the past,\" \"Carnivorous Plant,\" \"Sirius' Heart,\" \"Terra,\" and \"the last bullet\"), and the Musical Isotope series (such as \"Cute Na Kanojo,\" \"Take you to an alien,\" \"Naraku,\" \"dislike,\" and \"Majimedake.\"). The Default Pack comes with over 48 songs for you to enjoy. You will be able to play over 100 songs, including additional packs. ■HaveFunAndPlay(); Featuring five AI girls and five Witchlings. See your favorites dance in the center during game play and press the buttons to the rhythm! Featuring 4 levels of difficulty, this game is designed for beginners and veterans alike to enjoy. Start from four lanes and make your way up to seven lanes as you play through the EASY, NORMAL, HARD, and PRO modes. ■SingAndWeaveStory(); Set in the rubble and ruins of a world destroyed, the AI girls who have awoken in the aftermath want to use their magical songs to rebuild what was lost. How did the destruction happen? Why do the girls exist? All will be revealed when the music stops, and it's up to you to find the truth.\nRegion: USA\nFirmware: 9.xx+\nAPR: ampr-emu ng 0.3 (latest: apr-emu-v0.4.2.1)\nUpdated: 2026-11-30T11:07:29.105Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/3cbgfp10kbkz"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/5YlyXyimwI"
+        }
+      ],
+      "sizeBytes": 13776107602
+    },
+    {
       "titleId": "PPSA01557",
       "title": "Resident Evil Village",
       "createdAt": "2026-11-30T01:23:00.720Z",

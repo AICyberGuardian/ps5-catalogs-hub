@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-11-30T03:10:51Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 23, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-11-30T14:58:30Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 22, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,7 +10,13 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |
 | 2026-11-30 | 2025-02-11 | `PPSA04404`, `PPSA04405` | Resident Evil 7 Biohazard Gold Edition | `01.004` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
+| 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
+| 2026-11-30 | 2026-08-30 | `PPSA15959` | Pixel Ripped 1978 An Atari Adventure | `01.001.378` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/) |
+| 2026-11-30 | 2026-09-30 | `PPSA20472` | Paint The Town Red VR | `01.010.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/paint-the-town-red-vr-ps5/) |
+| 2026-11-30 | 2026-07-30 | `PPSA29572` | IRON GUARD Salvation | `1.000.002` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/iron-guard-salvation-ps5/) |
+| 2026-11-30 | 2026-06-30 | `PPSA27338` | Into Black | `01.724.338` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/into-black-ps5/) |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
 | 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
 | 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
@@ -54,9 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2025-10-21 | `PPSA02432`, `PPSA02433` | Crash Bandicoot 4 Its About Time | `01.000.002` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/crash-bandicoot-4-its-about-time-ps5/) |
 | 2026-11-26 | 2026-11-21 | `PPSA22746` | Card en Ciel | `01.009.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/card-en-ciel-ps5/) |
 | 2026-11-26 | 2026-11-21 | `PPSA29101` | Azure Striker Gunvolt Trilogy Enhanced | `01.003.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/azure-striker-gunvolt-trilogy-enhanced-ps5/) |
-| 2026-11-26 | 2025-03-13 | `PPSA05366`, `PPSA02785` | A Plague Tale Requiem | `01.005.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/a-plague-tale-requiem-ps5/) |
-| 2026-11-25 | 2026-11-20 | `PPSA08069` | Sherlock Holmes The Awakened | `01.002` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/sherlock-holmes-the-awakened-ps5/) |
-| 2026-11-25 | 2026-01-01 | `PPSA08574` | SAND LAND | `01.007.000` | 0 | 3 | `COVERED` | [dlps](https://dlpsgame.com/sand-land-ps5/) |
-| 2026-11-25 | 2026-10-11 | `PPSA14431` | Ratchet and Clank Size Matters | `01.000.002` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/ratchet-clank-size-matters-ps5/) |
-| 2026-11-25 | 2025-12-17 | `PPSA13416` | Hubris | `01.007.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/hubris-ps5/) |
-| 2026-11-25 | 2026-06-09 | `PPSA24701` | Digimon Story Time Stranger | `01.000.012` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/digimon-story-time-stranger-ps5/) |
