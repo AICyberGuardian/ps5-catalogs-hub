@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-11-30T14:58:30Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 22, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-01T05:41:01Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 1, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,53 +10,53 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-01 | 2026-11-30 | `PPSA14485` | That Time I Got Reincarnated as a Slime ISEKAI Chronicles | `1.000.003` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/that-time-i-got-reincarnated-as-a-slime-isekai-chronicles-ps5/) |
+| 2026-12-01 | 2026-11-25 | `PPSA06139` | F1 Manager 2022 | `01.013.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/f1-manager-2022-ps5/) |
+| 2026-12-01 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
+| 2026-12-01 | 2026-11-25 | `PPSA08591` | Disney Dreamlight Valley | `25.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/disney-dreamlight-valley-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |
-| 2026-11-30 | 2025-02-11 | `PPSA04404`, `PPSA04405` | Resident Evil 7 Biohazard Gold Edition | `01.004` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
+| 2026-11-30 | 2026-06-10 | `PPSA02174`, `PPSA02211` | Scarlet Nexus | `01.008.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/scarlet-nexus-ps5/) |
+| 2026-11-30 | 2026-08-06 | `PPSA21165` | Rune Factory Guardians of Azuma | `01.001.004` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/rune-factory-guardians-of-azuma-ps5/) |
+| 2026-11-30 | 2025-02-10 | `PPSA01557`, `PPSA01556` | Resident Evil Village Gold Edition | `01.239.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-village-gold-edition-ps5/) |
+| 2026-11-30 | 2025-02-11 | `PPSA04405`, `PPSA04404` | Resident Evil 7 Biohazard Gold Edition | `01.000.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
 | 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
 | 2026-11-30 | 2026-08-30 | `PPSA15959` | Pixel Ripped 1978 An Atari Adventure | `01.001.378` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/) |
+| 2026-11-30 | 2025-06-30 | `PPSA16196`, `PPSA09706` | Persona 5 Tactica Deluxe Edition | `01.001.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/persona-5-tactica-deluxe-edition-ps5/) |
 | 2026-11-30 | 2026-09-30 | `PPSA20472` | Paint The Town Red VR | `01.010.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/paint-the-town-red-vr-ps5/) |
+| 2026-11-30 | 2026-06-17 | `PPSA01412`, `PPSA02110` | No Mans Sky | `07.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/no-mans-sky-ps5/) |
 | 2026-11-30 | 2026-07-30 | `PPSA29572` | IRON GUARD Salvation | `1.000.002` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/iron-guard-salvation-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA27338` | Into Black | `01.724.338` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/into-black-ps5/) |
+| 2026-11-30 | 2026-06-10 | `PPSA05399`, `PPSA05398` | Destroy All Humans 2 Reprobed | `01.000.013` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/destroy-all-humans-2-reprobed-ps5/) |
+| 2026-11-30 | 2026-10-30 | `PPSA28721` | Demeo x Dungeons and Dragons Battlemarked | `01.007.200` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/demeo-x-dungeons-and-dragons-battlemarked-ps5/) |
+| 2026-11-30 | 2026-03-16 | `PPSA06465`, `PPSA06464` | Cult Of The Lamb | `01.000.034` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/cult-of-the-lamb-free-ps5/) |
+| 2026-11-30 | 2026-09-30 | `PPSA13545` | Another Fishermans Tale | `1.002.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/another-fishermans-tale-ps5/) |
+| 2026-11-30 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
+| 2026-11-30 | 2026-08-30 | `PPSA16749` | A Fishermans Tale | `1.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/a-fishermans-tale-ps5/) |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
 | 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
 | 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
 | 2026-11-29 | 2026-09-21 | `PPSA14346`, `PPSA25217` | Super Robot Wars Y | `01.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/super-robot-wars-y-ps5/) |
-| 2026-11-29 | 2025-03-24 | `PPSA05059`, `PPSA05060` | RoboCop Rogue City | `01.006.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/robocop-rogue-city-ps5/) |
-| 2026-11-29 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
-| 2026-11-29 | 2026-11-23 | `PPSA25414` | Nine Sols | `01.600.000` | 0 | 2 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/nine-sols-ps5/) |
+| 2026-11-29 | 2025-03-24 | `PPSA05059`, `PPSA05060` | RoboCop Rogue City | `01.006.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/robocop-rogue-city-ps5/) |
+| 2026-11-29 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
+| 2026-11-29 | 2026-11-23 | `PPSA25414` | Nine Sols | `01.600.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/nine-sols-ps5/) |
 | 2026-11-29 | 2026-09-06 | `PPSA18176` | Hello Kitty Island Adventure | `02.000.017` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/hello-kitty-island-adventure-ps5/) |
 | 2026-11-29 | 2026-11-23 | `PPSA17008` | Grounded Fully Yoked Edition | `02.000.018` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/grounded-ps5/) |
-| 2026-11-29 | 2026-08-05 | `PPSA29344`, `PPSA29343` | Beast of Reincarnation Digital Deluxe Edition | `01.010.000` | 0 | 4 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/beast-of-reincarnation-digital-deluxe-edition-ps5/) |
-| 2026-11-28 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
+| 2026-11-29 | 2026-08-05 | `PPSA29344`, `PPSA29343` | Beast of Reincarnation Digital Deluxe Edition | `01.010.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/beast-of-reincarnation-digital-deluxe-edition-ps5/) |
 | 2026-11-28 | 2024-12-27 | `PPSA01342`, `PPSA01341` | Demons Souls | `1.007.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/demons-souls-free-ps5/) |
-| 2026-11-28 | 2026-01-09 | `PPSA03974`, `PPSA04029`, `PPSA04027` | Cyberpunk 2077 Ultimate Edition | `02.310.100` | 0 | 7 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/cyberpunk-2077-ps5/) |
-| 2026-11-28 | 2025-12-28 | `PPSA21564`, `PPSA21567` | ASTRO BOT | `01.019.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/astro-bot-free-ps5/) |
+| 2026-11-28 | 2026-01-09 | `PPSA03974`, `PPSA04029`, `PPSA04027` | Cyberpunk 2077 Ultimate Edition | `02.310.100` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/cyberpunk-2077-ps5/) |
+| 2026-11-28 | 2025-12-28 | `PPSA21564`, `PPSA21567` | ASTRO BOT | `01.019.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/astro-bot-free-ps5/) |
 | 2026-11-27 | 2025-12-26 | `PPSA04933` | Who Wants To Be A Millionaire | `01.008` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/who-wants-to-be-a-millionaire-ps5/) |
 | 2026-11-27 | 2026-06-06 | `PPSA08338`, `PPSA03016` | Marvels Spider Man 2 Deluxe Edition | `01.005.001` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/marvels-spider-man-2-ps5/) |
-| 2026-11-27 | 2026-04-08 | `PPSA26344` | Ghost of Yōtei | `02.002.000` | 0 | 8 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/ghost-of-yotei-ps5/) |
-| 2026-11-26 | 2026-03-29 | `PPSA09518`, `PPSA09519` | WUCHANG Fallen Feathers | `01.000.013` | 0 | 8 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/wuchang-fallen-feathers-ps5/) |
+| 2026-11-27 | 2026-04-08 | `PPSA26344` | Ghost of Yōtei | `02.002.000` | 0 | 8 | `COVERED` | [dlps](https://dlpsgame.com/ghost-of-yotei-ps5/) |
+| 2026-11-26 | 2026-03-29 | `PPSA09518`, `PPSA09519` | WUCHANG Fallen Feathers | `01.000.013` | 0 | 8 | `COVERED` | [dlps](https://dlpsgame.com/wuchang-fallen-feathers-ps5/) |
 | 2026-11-26 | 2025-09-25 | `PPSA05684`, `PPSA05389` | Uncharted Legacy of Thieves Collection | `01.002.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/uncharted-legacy-of-thieves-collection-free-ps5/) |
 | 2026-11-26 | 2026-03-17 | `PPSA03977` | The Witcher 3 Wild Hunt Complete Edition | `04.040.100` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-witcher-3-wild-hunt-complete-edition-free-ps5/) |
 | 2026-11-26 | 2025-09-11 | `PPSA07642`, `PPSA03396` | The Last of Us Part I | `02.002.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-i-free-ps5/) |
 | 2026-11-26 | 2025-03-25 | `PPSA02633`, `PPSA02632` | Street Fighter 6 | `01.000.034` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/street-fighter-6-ps5/) |
-| 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
+| 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
 | 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |
-| 2026-11-26 | 2026-11-20 | `PPSA16004` | Rubberduck Wave Racer | `01.001.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/rubberduck-wave-racer-ps5/) |
-| 2026-11-26 | 2025-03-05 | `PPSA07412`, `PPSA07411` | Resident Evil 4 Remake | `01.590.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-4-remake-ps5/) |
-| 2026-11-26 | 2025-02-28 | `PPSA03953`, `PPSA03952` | Resident Evil 3 Remake | `01.000.004` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-3-remake-ps5/) |
-| 2026-11-26 | 2025-02-28 | `PPSA04289`, `PPSA04288` | Resident Evil 2 Remake | `01.000.003` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/resident-evil-2-remake-ps5/) |
+| 2026-11-26 | 2026-11-20 | `PPSA16004` | Rubberduck Wave Racer | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/rubberduck-wave-racer-ps5/) |
+| 2026-11-26 | 2025-03-05 | `PPSA07412`, `PPSA07411` | Resident Evil 4 Remake | `01.590.000` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-4-remake-ps5/) |
+| 2026-11-26 | 2025-02-28 | `PPSA03953`, `PPSA03952` | Resident Evil 3 Remake | `01.000.004` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-3-remake-ps5/) |
+| 2026-11-26 | 2025-02-28 | `PPSA04289`, `PPSA04288` | Resident Evil 2 Remake | `01.000.003` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-2-remake-ps5/) |
 | 2026-11-26 | 2026-09-30 | `PPSA34063` | NHL 27 | `01.003.001` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/nhl-27-ps5/) |
-| 2026-11-26 | 2026-09-30 | `PPSA34008` | Mortal Shell 2 Deluxe Edition | `01.000.010` | 0 | 8 | `COVERED` | [dlps](https://dlpsgame.com/mortal-shell-2-ps5/) |
-| 2026-11-26 | 2025-03-24 | `PPSA07570`, `PPSA07571` | Mortal Kombat 1 | `01.010.001` | 0 | 9 | `COVERED` | [dlps](https://dlpsgame.com/mortal-kombat-1-ps5/) |
-| 2026-11-26 | 2026-11-15 | `PPSA08035` | Monster Hunter Rise Sunbreak Deluxe Edition | `16.000.002` | 0 | 3 | `COVERED` | [dlps](https://dlpsgame.com/monster-hunter-rise-ps5/) |
-| 2026-11-26 | 2025-11-25 | `PPSA17221` | Minecraft | `01.059.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/minecraft-ps5/) |
-| 2026-11-26 | 2026-06-15 | `PPSA14363`, `PPSA14396`, `PPSA14404`, `PPSA14364` | Metal Gear Solid Master Collection Vol 1 | `03.000.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/metal-gear-solid-master-collection-vol-1-ps5/) |
-| 2026-11-26 | 2026-06-07 | `PPSA13427`, `PPSA13428` | Horizon Zero Dawn Remastered | `01.009.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/horizon-zero-dawn-remastered-ps5/) |
-| 2026-11-26 | 2026-10-13 | `PPSA34971` | Hollow Knight Voidheart Edition | `01.000.002` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/hollow-knight-voidheart-edition-ps5/) |
-| 2026-11-26 | 2025-04-14 | `PPSA02225`, `PPSA03208`, `PPSA03210` | Ghost of Tsushima Directors Cut | `02.024` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/ghost-of-tsushima-directors-cut-free-ps5/) |
-| 2026-11-26 | 2026-01-21 | `PPSA15210`, `PPSA15208`, `PPSA15211` | Dragon Ball Sparking Zero | `03.000.005` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/dragon-ball-sparking-zero-ps5/) |
-| 2026-11-26 | 2026-06-23 | `PPSA01982`, `PPSA01981` | DOOM Eternal | `01.011.000` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/doom-eternal-ps5/) |
-| 2026-11-26 | 2026-05-12 | `PPSA25286` | Crimson Desert | `01.000.568` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/crimson-desert-ps5/) |
-| 2026-11-26 | 2025-10-21 | `PPSA02432`, `PPSA02433` | Crash Bandicoot 4 Its About Time | `01.000.002` | 0 | 6 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/crash-bandicoot-4-its-about-time-ps5/) |
-| 2026-11-26 | 2026-11-21 | `PPSA22746` | Card en Ciel | `01.009.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/card-en-ciel-ps5/) |
-| 2026-11-26 | 2026-11-21 | `PPSA29101` | Azure Striker Gunvolt Trilogy Enhanced | `01.003.001` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/azure-striker-gunvolt-trilogy-enhanced-ps5/) |
