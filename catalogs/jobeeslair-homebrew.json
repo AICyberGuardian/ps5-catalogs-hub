@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-01T05:40:58Z",
+  "generatedAt": "2026-12-02T23:58:44Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -443,7 +443,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.6.7",
+      "version": "v1.7.2",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -452,7 +452,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.6.7/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.0.15",
+      "version": "v13.0.17",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,12 +1645,12 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.0.15.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.15/PS5Upload-Play-FAKE99261-13.0.15.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.0.17.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/PS5Upload-Play-FAKE99261-13.0.17.zip"
         },
         {
-          "name": "ps5upload-13.0.15.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.15/ps5upload-13.0.15.elf"
+          "name": "ps5upload-13.0.17.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf"
         }
       ],
       "author": "phantomptr",
@@ -3400,23 +3400,23 @@
       "upstreamId": "saawant12/orbit-store-ps5"
     },
     {
-      "titleId": "HBLEDYBACERPROSPER",
+      "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
       "version": "01.000.110",
       "category": "streaming",
-      "posterUrl": "https://raw.githubusercontent.com/LedyBacer/ProsperoLight/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/LedyBacer/ProsperoLight/main/docs/images/prosperolight.png",
+      "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
       "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "downloadSource": "https://github.com/LedyBacer/ProsperoLight",
+      "downloadSource": "https://github.com/BlackBearRevived/ProsperoLight",
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/LedyBacer/ProsperoLight/releases/download/01.000.110/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/01.000.110/PPSA99002.zip"
         }
       ],
-      "author": "LedyBacer",
-      "repo": "LedyBacer/ProsperoLight",
-      "upstreamId": "ledybacer/prosperolight"
+      "author": "BlackBearRevived",
+      "repo": "BlackBearRevived/ProsperoLight",
+      "upstreamId": "blackbearrevived/prosperolight"
     },
     {
       "titleId": "HBBPS2414VISORPS5",
@@ -4089,7 +4089,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.3.0",
+      "version": "v2.3.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4098,15 +4098,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.3.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/PS5_Cooling_System_Center_v2.3.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.3.2.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf"
         }
       ],
       "author": "strongt1me",
@@ -4870,7 +4870,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.12.0",
+      "version": "v0.13.0-beta.1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4878,12 +4878,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.36.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-kit-0.36.zip"
+          "name": "playden-kit-0.38.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-kit-0.38.zip"
         },
         {
-          "name": "playden-ps5-0.12.0.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-ps5-0.12.0.zip"
+          "name": "playden-ps5-0.13.0-beta.1.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-ps5-0.13.0-beta.1.zip"
+        },
+        {
+          "name": "kstuff-ng-e065672.elf (payload)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5198,16 +5202,16 @@
     {
       "titleId": "HBPRESS5ELECTCRUX2",
       "title": "Crux2",
-      "version": "v1.0.25",
+      "version": "v1.0.26",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/Crux2/main/ps5/sce_sys/icon0.png",
-      "originalPosterUrl": "https://github.com/user-attachments/assets/25fe5dd6-4552-4993-bc68-d25dc65e510d",
+      "originalPosterUrl": "https://github.com/user-attachments/assets/803a5dc9-c0b7-4750-9186-3b02078ad337",
       "description": "Port of PCSX2 for PS5",
       "downloadSource": "https://github.com/Press5elect/Crux2",
       "downloadLinks": [
         {
-          "name": "Crux2-v1.0.25.zip (app)",
-          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.25/Crux2-v1.0.25.zip"
+          "name": "Crux2-v1.0.26.zip (app)",
+          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip"
         }
       ],
       "author": "Press5elect",
@@ -5358,7 +5362,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.73",
+      "version": "v2.6.74",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
@@ -5367,11 +5371,11 @@
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.73/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.73/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -5423,7 +5427,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.4.1",
+      "version": "v3.4.2",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5431,8 +5435,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.4.1.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.1/bazzite-bootc-loader-v3.4.1.elf"
+          "name": "bazzite-bootc-loader-v3.4.2.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.2/bazzite-bootc-loader-v3.4.2.elf"
         }
       ],
       "author": "VivaLaVent",

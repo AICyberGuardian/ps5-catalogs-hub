@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-02T01:30:14Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 1, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-02T23:58:47Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 2, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,11 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-02 | 2026-11-23 | `PPSA31885` | WinX Club The Magic is Back | `01.050.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/winx-club-the-magic-is-back-ps5/) |
+| 2026-12-02 | 2026-11-22 | `PPSA13245` | The Thaumaturge | `01.200.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-thaumaturge-ps5/) |
+| 2026-12-02 | 2026-06-10 | `PPSA20800`, `PPSA20799` | Metaphor ReFantazio | `01.013.000` | 1 | 6 | `PARTIAL` | [dlps](https://dlpsgame.com/metaphor-refantazio-ps5/) |
+| 2026-12-02 | 2026-11-25 | `PPSA94004` | Grand Theft Auto IV Complete Edition | `01.000.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/grand-theft-auto-iv-complete-edition-ps5/) |
+| 2026-12-02 | 2024-01-10 | `PPSA01552`, `PPSA01551` | DIRT 5 | `06.005` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/dirt-5-ps5/) |
 | 2026-12-01 | 2026-06-07 | `PPSA34299` | WWE 2K26 | `01.018` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wwe-2k26-ps5/) |
 | 2026-12-01 | 2026-11-30 | `PPSA14485` | That Time I Got Reincarnated as a Slime ISEKAI Chronicles | `1.000.003` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/that-time-i-got-reincarnated-as-a-slime-isekai-chronicles-ps5/) |
 | 2026-12-01 | 2026-11-25 | `PPSA20153` | Slime Rancher 2 | `01.010.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/slime-rancher-2-ps5/) |
@@ -33,9 +38,7 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-30 | 2026-06-10 | `PPSA05399`, `PPSA05398` | Destroy All Humans 2 Reprobed | `01.000.013` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/destroy-all-humans-2-reprobed-ps5/) |
 | 2026-11-30 | 2026-10-30 | `PPSA28721` | Demeo x Dungeons and Dragons Battlemarked | `01.007.200` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/demeo-x-dungeons-and-dragons-battlemarked-ps5/) |
 | 2026-11-30 | 2026-03-16 | `PPSA06465`, `PPSA06464` | Cult Of The Lamb | `01.000.034` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/cult-of-the-lamb-free-ps5/) |
-| 2026-11-30 | 2026-09-30 | `PPSA13545` | Another Fishermans Tale | `1.002.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/another-fishermans-tale-ps5/) |
 | 2026-11-30 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
-| 2026-11-30 | 2026-08-30 | `PPSA16749` | A Fishermans Tale | `1.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/a-fishermans-tale-ps5/) |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
 | 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
 | 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
@@ -57,6 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2026-03-17 | `PPSA03977` | The Witcher 3 Wild Hunt Complete Edition | `04.040.100` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-witcher-3-wild-hunt-complete-edition-free-ps5/) |
 | 2026-11-26 | 2025-09-11 | `PPSA07642`, `PPSA03396` | The Last of Us Part I | `02.002.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-i-free-ps5/) |
 | 2026-11-26 | 2025-03-25 | `PPSA02633`, `PPSA02632` | Street Fighter 6 | `01.000.034` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/street-fighter-6-ps5/) |
-| 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
-| 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |
-| 2026-11-26 | 2026-11-20 | `PPSA16004` | Rubberduck Wave Racer | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/rubberduck-wave-racer-ps5/) |
