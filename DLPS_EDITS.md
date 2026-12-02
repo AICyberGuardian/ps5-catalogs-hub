@@ -1,6 +1,6 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-01T05:41:01Z
+Generated: 2026-12-02T01:30:14Z
 Tracked recent edits: 50 (`NEEDS_MANUAL`: 1, `PARTIAL`: 0, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
@@ -10,10 +10,14 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-01 | 2026-06-07 | `PPSA34299` | WWE 2K26 | `01.018` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wwe-2k26-ps5/) |
 | 2026-12-01 | 2026-11-30 | `PPSA14485` | That Time I Got Reincarnated as a Slime ISEKAI Chronicles | `1.000.003` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/that-time-i-got-reincarnated-as-a-slime-isekai-chronicles-ps5/) |
+| 2026-12-01 | 2026-11-25 | `PPSA20153` | Slime Rancher 2 | `01.010.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/slime-rancher-2-ps5/) |
+| 2026-12-01 | 2026-11-29 | `PPSA26175` | MY HERO ACADEMIA Alls Justice | `01.000.007` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/my-hero-academia-alls-justice-ps5/) |
 | 2026-12-01 | 2026-11-25 | `PPSA06139` | F1 Manager 2022 | `01.013.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/f1-manager-2022-ps5/) |
 | 2026-12-01 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
 | 2026-12-01 | 2026-11-25 | `PPSA08591` | Disney Dreamlight Valley | `25.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/disney-dreamlight-valley-ps5/) |
+| 2026-12-01 | 2026-11-09 | `PPSA37142` | Agefield High Rock The School | `01.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/agefield-high-rock-the-school-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |
 | 2026-11-30 | 2026-06-10 | `PPSA02174`, `PPSA02211` | Scarlet Nexus | `01.008.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/scarlet-nexus-ps5/) |
 | 2026-11-30 | 2026-08-06 | `PPSA21165` | Rune Factory Guardians of Azuma | `01.001.004` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/rune-factory-guardians-of-azuma-ps5/) |
@@ -56,7 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
 | 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |
 | 2026-11-26 | 2026-11-20 | `PPSA16004` | Rubberduck Wave Racer | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/rubberduck-wave-racer-ps5/) |
-| 2026-11-26 | 2025-03-05 | `PPSA07412`, `PPSA07411` | Resident Evil 4 Remake | `01.590.000` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-4-remake-ps5/) |
-| 2026-11-26 | 2025-02-28 | `PPSA03953`, `PPSA03952` | Resident Evil 3 Remake | `01.000.004` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-3-remake-ps5/) |
-| 2026-11-26 | 2025-02-28 | `PPSA04289`, `PPSA04288` | Resident Evil 2 Remake | `01.000.003` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-2-remake-ps5/) |
-| 2026-11-26 | 2026-09-30 | `PPSA34063` | NHL 27 | `01.003.001` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/nhl-27-ps5/) |
