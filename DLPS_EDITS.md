@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-04T13:30:09Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 4, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-04T21:50:48Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 5, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,8 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-04 | 2026-11-23 | `PPSA28158` | Spiritfall | `01.001.000` | 0 | 2 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/spiritfall-ps5/) |
+| 2026-12-04 | 2026-11-25 | `PPSA03329` | Disco Elysium The Final Cut | `01.025.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/disco-elysium-the-final-cut-ps5/) |
 | 2026-12-03 | 2026-11-26 | `PPSA95454` | Max Payne 3 Complete Edition RePrescribed | `01.005.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/max-payne-3-complete-edition-represcribed-ps5/) |
 | 2026-12-03 | 2026-08-03 | `PPSA08586`, `PPSA08587` | Dragon Ball Xenoverse 2 | `01.006.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/dragon-ball-xenoverse-2-ps5/) |
 | 2026-12-02 | 2026-11-23 | `PPSA31885` | WinX Club The Magic is Back | `01.050.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/winx-club-the-magic-is-back-ps5/) |
@@ -58,5 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2026-03-17 | `PPSA03977` | The Witcher 3 Wild Hunt Complete Edition | `04.040.100` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-witcher-3-wild-hunt-complete-edition-free-ps5/) |
 | 2026-11-26 | 2025-09-11 | `PPSA07642`, `PPSA03396` | The Last of Us Part I | `02.002.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-i-free-ps5/) |
 | 2026-11-26 | 2025-03-25 | `PPSA02633`, `PPSA02632` | Street Fighter 6 | `01.000.034` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/street-fighter-6-ps5/) |
-| 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
-| 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |
