@@ -1,6 +1,6 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-04T00:55:30Z
+Generated: 2026-12-04T13:30:09Z
 Tracked recent edits: 50 (`NEEDS_MANUAL`: 4, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
@@ -33,9 +33,7 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
 | 2026-11-30 | 2026-08-30 | `PPSA15959` | Pixel Ripped 1978 An Atari Adventure | `01.001.378` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/) |
 | 2026-11-30 | 2025-06-30 | `PPSA16196`, `PPSA09706` | Persona 5 Tactica Deluxe Edition | `01.001.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/persona-5-tactica-deluxe-edition-ps5/) |
-| 2026-11-30 | 2026-09-30 | `PPSA20472` | Paint The Town Red VR | `01.010.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/paint-the-town-red-vr-ps5/) |
 | 2026-11-30 | 2026-06-17 | `PPSA01412`, `PPSA02110` | No Mans Sky | `07.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/no-mans-sky-ps5/) |
-| 2026-11-30 | 2026-06-30 | `PPSA27338` | Into Black | `01.724.338` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/into-black-ps5/) |
 | 2026-11-30 | 2026-06-10 | `PPSA05399`, `PPSA05398` | Destroy All Humans 2 Reprobed | `01.000.013` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/destroy-all-humans-2-reprobed-ps5/) |
 | 2026-11-30 | 2026-03-16 | `PPSA06465`, `PPSA06464` | Cult Of The Lamb | `01.000.034` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/cult-of-the-lamb-free-ps5/) |
 | 2026-11-30 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
@@ -60,3 +58,5 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-26 | 2026-03-17 | `PPSA03977` | The Witcher 3 Wild Hunt Complete Edition | `04.040.100` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-witcher-3-wild-hunt-complete-edition-free-ps5/) |
 | 2026-11-26 | 2025-09-11 | `PPSA07642`, `PPSA03396` | The Last of Us Part I | `02.002.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-i-free-ps5/) |
 | 2026-11-26 | 2025-03-25 | `PPSA02633`, `PPSA02632` | Street Fighter 6 | `01.000.034` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/street-fighter-6-ps5/) |
+| 2026-11-26 | 2026-04-17 | `PPSA28336` | STALKER 2 Heart of Chornobyl | `01.022.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/stalker-2-heart-of-chornobyl-ps5/) |
+| 2026-11-26 | 2026-11-21 | `PPSA13896` | Shadow Gambit The Cursed Crew | `01.002.004` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/shadow-gambit-the-cursed-crew-ps5/) |

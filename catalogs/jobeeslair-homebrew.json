@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T00:55:28Z",
+  "generatedAt": "2026-12-04T13:30:06Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -137,20 +137,20 @@
     {
       "titleId": "HBSUB0X00001OCTET",
       "title": "octet",
-      "version": "v2.2.0-rc1",
+      "version": "v2.2.0",
       "category": "controllers",
       "posterUrl": "",
       "originalPosterUrl": "",
-      "description": "8BitDo Ultimate 2C and 8BitDo USB Wireless Adapter 2 as extra DualSense pads on a jailbroken PS5 (tested on 13.60). Also any Bluetooth pad through the adapter (DualSense, Switch Pro, GameSir G8...), Xbox 360 Wireless Receiver (pad or wheel), wired XInput and Switch Pro on USB. Rumble in PS4 games, u",
+      "description": "Controller adapters, receivers and USB pads as extra DualSense pads on a jailbroken PS5 (13.60): 8BitDo USB Wireless Adapter 2 (almost any Bluetooth pad), Xbox 360 Wireless Receiver (up to 4 pads or the Racing Wheel), 8BitDo Ultimate 2C dongle, wired XInput and Switch Pro. Rumble in PS4 games, up to",
       "downloadSource": "https://github.com/sub0x00001/octet",
       "downloadLinks": [
         {
           "name": "octet-2.2.0.elf (payload)",
-          "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0-rc1/octet-2.2.0.elf"
+          "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0/octet-2.2.0.elf"
         },
         {
           "name": "octet-probe.elf (payload)",
-          "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0-rc1/octet-probe.elf"
+          "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0/octet-probe.elf"
         }
       ],
       "author": "sub0x00001",
@@ -424,7 +424,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.2",
+      "version": "v2.0.3",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -433,7 +433,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.3/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.0.22",
+      "version": "v13.1.1",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.0.22.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/PS5Upload-Play-FAKE99261-13.0.22.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.1.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.1/PS5Upload-Play-FAKE99261-13.1.1.zip"
         },
         {
-          "name": "ps5upload-13.0.22.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf"
+          "name": "ps5upload-13.1.1.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.1/ps5upload-13.1.1.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.0.22.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/PS5Upload-Play-FAKE99261-13.0.22.pkg"
+          "name": "PS5Upload-Play-FAKE99261-13.1.1.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.1/PS5Upload-Play-FAKE99261-13.1.1.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1990,7 +1990,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "Features",
-      "version": "nightly-2026-12-02",
+      "version": "v1.0.0-beta2",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1999,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -3566,7 +3566,7 @@
     {
       "titleId": "HBS0LITONROMMPS",
       "title": "RommPS",
-      "version": "v1.4.4",
+      "version": "dev-build",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/s0liton/RommPS/main/platform/ps5/app/rommps/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/s0liton/RommPS/main/assets/library.png",
@@ -3574,12 +3574,12 @@
       "downloadSource": "https://github.com/s0liton/RommPS",
       "downloadLinks": [
         {
-          "name": "PPSA76677.zip (app)",
-          "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.4/PPSA76677.zip"
+          "name": "PPSA76677-dev.zip (app)",
+          "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip"
         },
         {
           "name": "romm-sync.elf (payload)",
-          "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.4/romm-sync.elf"
+          "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync.elf"
         }
       ],
       "author": "s0liton",
@@ -4101,7 +4101,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.3.2",
+      "version": "v2.5.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4110,15 +4110,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.3.2.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf"
+          "name": "PS5_Cooling_System_Center_v2.5.1.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/PS5_Cooling_System_Center_v2.5.1.elf"
         }
       ],
       "author": "strongt1me",
@@ -4661,7 +4661,7 @@
     {
       "titleId": "HBFTHDGNGHALEMBIC",
       "title": "Alembic",
-      "version": "v0.7.2",
+      "version": "v0.8.0",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/docs/screenshots/app.png",
@@ -4669,20 +4669,24 @@
       "downloadSource": "https://github.com/fthdgn-gh/Alembic",
       "downloadLinks": [
         {
-          "name": "alembic-app-v0.7.2.ffpkg (image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-app-v0.7.2.ffpkg"
+          "name": "alembic-app-v0.8.0.ffpkg (image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.ffpkg"
         },
         {
-          "name": "alembic-app-v0.7.2.zip (app)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-app-v0.7.2.zip"
+          "name": "alembic-app-v0.8.0.zip (app)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.zip"
         },
         {
-          "name": "alembic-v0.7.2.zip (archive-image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-v0.7.2.zip"
+          "name": "alembic-v0.8.0.zip (archive-image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.zip"
         },
         {
-          "name": "alembic-v0.7.2.elf (payload)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-v0.7.2.elf"
+          "name": "alembic-v0.8.0.elf (payload)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf"
+        },
+        {
+          "name": "alembic-app-v0.8.0.pkg (pkg)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.pkg"
         }
       ],
       "author": "fthdgn-gh",
@@ -5115,7 +5119,7 @@
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/niakw/ProsperoEden-Encore/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/niakw/ProsperoEden-Encore/main/assets/screenshots/eden-encore-home-sample-art.png",
-      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60. Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases. NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI + LZ4/ZBIC/zstd-NCZ h",
+      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI/NCZ LZ4/ZBIC/Zstd/BLZ h",
       "downloadSource": "https://github.com/niakw/ProsperoEden-Encore",
       "downloadLinks": [
         {
@@ -5132,8 +5136,8 @@
       "title": "Datura",
       "version": "01.001.002",
       "category": "streaming",
-      "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/sce_sys/icon0.png",
+      "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/assets/branding/datura-logo-1024.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/docs/images/quicksilver-family-rollout.jpg",
       "description": "Nightshade Stream: Oliv3rmoon's release of ProsperoLight (BlackBearReloaded), the Moonlight game-streaming client for PS5 homebrew, in Nightshade's black and red.",
       "downloadSource": "https://github.com/Oliv3rmoon/Datura",
       "downloadLinks": [
@@ -5151,8 +5155,8 @@
       "title": "Mandrake",
       "version": "1.8.1",
       "category": "emulators",
-      "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/sce_sys/icon0.png",
+      "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/assets/branding/mandrake-logo-1024.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/docs/media/quicksilver-family-rollout.jpg",
       "description": "Nightshade Station: Oliv3rmoon's release of SwanStationPS5 (darkxex), the PS1 emulator for PS5 homebrew built on SwanStation, in Nightshade's black and red.",
       "downloadSource": "https://github.com/Oliv3rmoon/Mandrake",
       "downloadLinks": [
@@ -5734,31 +5738,31 @@
       "upstreamId": "mushidani/etahen-13.60"
     },
     {
-      "titleId": "HBCORU182PS5KBMBRI",
-      "title": "PS5 KBM Bridge",
+      "titleId": "HBCORU182PS5CONTRO",
+      "title": "PS5 Control Hub",
       "version": "v0.19",
       "category": "controllers",
-      "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-KBM-Bridge/main/launcher/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-KBM-Bridge/main/launcher/sce_sys/icon0.png",
+      "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/launcher/sce_sys/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/docs/images/banner.jpg",
       "description": "Mouse and keyboard support for unsupported PS5 games",
-      "downloadSource": "https://github.com/coru182/PS5-KBM-Bridge",
+      "downloadSource": "https://github.com/coru182/PS5-Control-Hub",
       "downloadLinks": [
         {
           "name": "PS5-KBM-Bridge-v0.19.zip (app)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/PS5-KBM-Bridge-v0.19.zip"
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/PS5-KBM-Bridge-v0.19.zip"
         },
         {
           "name": "ps5-kbm-diag-v019.elf (payload)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-diag-v019.elf"
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-diag-v019.elf"
         },
         {
           "name": "ps5-kbm-bridge-v019.elf (payload)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-bridge-v019.elf"
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-bridge-v019.elf"
         }
       ],
       "author": "coru182",
-      "repo": "coru182/PS5-KBM-Bridge",
-      "upstreamId": "coru182/ps5-kbm-bridge"
+      "repo": "coru182/PS5-Control-Hub",
+      "upstreamId": "coru182/ps5-control-hub"
     },
     {
       "titleId": "HBFORTE500PS5YOUTU",
@@ -6576,7 +6580,7 @@
     {
       "titleId": "HBSECONDCOATSECOND",
       "title": "Second Coat: London",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
@@ -6585,7 +6589,7 @@
       "downloadLinks": [
         {
           "name": "getaway-ps5-PPSA99020.zip (app)",
-          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.2/getaway-ps5-PPSA99020.zip"
+          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip"
         }
       ],
       "author": "SecondCoat",
@@ -6964,7 +6968,7 @@
     {
       "titleId": "HBDRAGONSCALES123L",
       "title": "Lost Odyssey",
-      "version": "v0.2.0-beta.7",
+      "version": "v1.002.064",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
@@ -6973,7 +6977,7 @@
       "downloadLinks": [
         {
           "name": "LostOdyssey-PS5.zip (app)",
-          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v0.2.0-beta.7/LostOdyssey-PS5.zip"
+          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip"
         }
       ],
       "author": "dragonscales123",

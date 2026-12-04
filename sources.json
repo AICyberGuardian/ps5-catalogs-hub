@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-04T00:55:31Z",
+  "generatedAt": "2026-12-04T13:30:11Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -74,8 +74,8 @@
       "id": "prosperostore",
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
-      "items": 263,
-      "sha256": "1057af3cc9a05118cac068d3cbc30649ac90b23341e071c1ffde44cc1399f5fd",
+      "items": 262,
+      "sha256": "061817b59e35e9991c297cea360be0acc0f54b73b8bf6c4fb827c318afaa7f02",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
@@ -84,7 +84,7 @@
       "name": "Jobee'sLair Homebrew (adapted)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jobeeslair-homebrew.json",
       "items": 361,
-      "sha256": "5df46a705c8842cad5ceed8ea7ea455852b38327e6c9180ab28871e12188ec1e",
+      "sha256": "a1e158caa5639558396e45d40ef285ece278784e6ec742ea2791103f8c10bb2c",
       "upstream": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
       "consumer": "jobee-native"
     }
