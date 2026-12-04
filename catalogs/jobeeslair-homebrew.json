@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-02T23:58:44Z",
+  "generatedAt": "2026-12-04T00:55:28Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.0.17",
+      "version": "v13.0.22",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,12 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.0.17.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/PS5Upload-Play-FAKE99261-13.0.17.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.0.22.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/PS5Upload-Play-FAKE99261-13.0.22.zip"
         },
         {
-          "name": "ps5upload-13.0.17.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf"
+          "name": "ps5upload-13.0.22.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf"
+        },
+        {
+          "name": "PS5Upload-Play-FAKE99261-13.0.22.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/PS5Upload-Play-FAKE99261-13.0.22.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1986,7 +1990,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "Features",
-      "version": "nightly",
+      "version": "nightly-2026-12-02",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1995,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -3230,20 +3234,24 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.0.0",
+      "version": "2.1.3",
       "category": "stores",
-      "posterUrl": "",
-      "originalPosterUrl": "",
+      "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "description": "Package installer for PS5",
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
           "name": "BlackBox.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.0.0/BlackBox.exfat"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/BlackBox.exfat"
+        },
+        {
+          "name": "PPSA11453.zip (app)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.0.0/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -3402,7 +3410,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "01.000.110",
+      "version": "1.000.200",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3411,7 +3419,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/01.000.110/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.200/PPSA99002.zip"
+        },
+        {
+          "name": "PPSA99002.pkg (pkg)",
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.200/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4268,7 +4280,7 @@
     {
       "titleId": "HBABASOWONIXHUB",
       "title": "ONIX HUB",
-      "version": "v17",
+      "version": "v18",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/122549710?s=256&v=4",
       "originalPosterUrl": "https://raw.githubusercontent.com/abasow/onix-hub/main/screenshots/history.jpg",
@@ -4277,11 +4289,11 @@
       "downloadLinks": [
         {
           "name": "PPSA01959.zip (app)",
-          "url": "https://github.com/abasow/onix-hub/releases/download/v17/PPSA01959.zip"
+          "url": "https://github.com/abasow/onix-hub/releases/download/v18/PPSA01959.zip"
         },
         {
           "name": "onix-hub.elf (payload)",
-          "url": "https://github.com/abasow/onix-hub/releases/download/v17/onix-hub.elf"
+          "url": "https://github.com/abasow/onix-hub/releases/download/v18/onix-hub.elf"
         }
       ],
       "author": "abasow",
@@ -4870,7 +4882,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.13.0-beta.1",
+      "version": "v0.13.0-beta.2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4878,16 +4890,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.38.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-kit-0.38.zip"
+          "name": "playden-kit-0.39.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.2/playden-kit-0.39.zip"
         },
         {
-          "name": "playden-ps5-0.13.0-beta.1.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-ps5-0.13.0-beta.1.zip"
+          "name": "playden-ps5-0.13.0-beta.2.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.2/playden-ps5-0.13.0-beta.2.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.2/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5099,7 +5111,7 @@
     {
       "titleId": "HBNIAKWPROSPEROEDE",
       "title": "Prospero.Eden Encore",
-      "version": "encore-R1-56293953",
+      "version": "test-ns1-fix-0.1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/niakw/ProsperoEden-Encore/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/niakw/ProsperoEden-Encore/main/assets/screenshots/eden-encore-home-sample-art.png",
@@ -5107,8 +5119,8 @@
       "downloadSource": "https://github.com/niakw/ProsperoEden-Encore",
       "downloadLinks": [
         {
-          "name": "Eden-Encore-56293953-FTP-PPSA99008.zip (app)",
-          "url": "https://github.com/niakw/ProsperoEden-Encore/releases/download/encore-R1-56293953/Eden-Encore-56293953-FTP-PPSA99008.zip"
+          "name": "Eden-Encore-PS5-FTP-PPSA99008.zip (app)",
+          "url": "https://github.com/niakw/ProsperoEden-Encore/releases/download/test-ns1-fix-0.1/Eden-Encore-PS5-FTP-PPSA99008.zip"
         }
       ],
       "author": "niakw",
@@ -5427,7 +5439,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.4.2",
+      "version": "v3.4.3",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5435,8 +5447,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.4.2.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.2/bazzite-bootc-loader-v3.4.2.elf"
+          "name": "bazzite-bootc-loader-v3.4.3.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.3/bazzite-bootc-loader-v3.4.3.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -5724,7 +5736,7 @@
     {
       "titleId": "HBCORU182PS5KBMBRI",
       "title": "PS5 KBM Bridge",
-      "version": "v0.15.1",
+      "version": "v0.19",
       "category": "controllers",
       "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-KBM-Bridge/main/launcher/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-KBM-Bridge/main/launcher/sce_sys/icon0.png",
@@ -5732,16 +5744,16 @@
       "downloadSource": "https://github.com/coru182/PS5-KBM-Bridge",
       "downloadLinks": [
         {
-          "name": "PS5-KBM-Bridge-v0.15.1.zip (app)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.15.1/PS5-KBM-Bridge-v0.15.1.zip"
+          "name": "PS5-KBM-Bridge-v0.19.zip (app)",
+          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/PS5-KBM-Bridge-v0.19.zip"
         },
         {
-          "name": "ps5-kbm-diag-v0151.elf (payload)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.15.1/ps5-kbm-diag-v0151.elf"
+          "name": "ps5-kbm-diag-v019.elf (payload)",
+          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-diag-v019.elf"
         },
         {
-          "name": "ps5-kbm-bridge-v0151.elf (payload)",
-          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.15.1/ps5-kbm-bridge-v0151.elf"
+          "name": "ps5-kbm-bridge-v019.elf (payload)",
+          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-bridge-v019.elf"
         }
       ],
       "author": "coru182",
@@ -6952,7 +6964,7 @@
     {
       "titleId": "HBDRAGONSCALES123L",
       "title": "Lost Odyssey",
-      "version": "v0.2.0-beta.6",
+      "version": "v0.2.0-beta.7",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
@@ -6961,7 +6973,7 @@
       "downloadLinks": [
         {
           "name": "LostOdyssey-PS5.zip (app)",
-          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v0.2.0-beta.6/LostOdyssey-PS5.zip"
+          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v0.2.0-beta.7/LostOdyssey-PS5.zip"
         }
       ],
       "author": "dragonscales123",

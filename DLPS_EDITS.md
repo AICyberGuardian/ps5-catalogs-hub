@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-02T23:58:47Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 2, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-04T00:55:30Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 4, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,8 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-03 | 2026-11-26 | `PPSA95454` | Max Payne 3 Complete Edition RePrescribed | `01.005.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/max-payne-3-complete-edition-represcribed-ps5/) |
+| 2026-12-03 | 2026-08-03 | `PPSA08586`, `PPSA08587` | Dragon Ball Xenoverse 2 | `01.006.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/dragon-ball-xenoverse-2-ps5/) |
 | 2026-12-02 | 2026-11-23 | `PPSA31885` | WinX Club The Magic is Back | `01.050.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/winx-club-the-magic-is-back-ps5/) |
 | 2026-12-02 | 2026-11-22 | `PPSA13245` | The Thaumaturge | `01.200.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-thaumaturge-ps5/) |
 | 2026-12-02 | 2026-06-10 | `PPSA20800`, `PPSA20799` | Metaphor ReFantazio | `01.013.000` | 1 | 6 | `PARTIAL` | [dlps](https://dlpsgame.com/metaphor-refantazio-ps5/) |
@@ -33,10 +35,8 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-30 | 2025-06-30 | `PPSA16196`, `PPSA09706` | Persona 5 Tactica Deluxe Edition | `01.001.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/persona-5-tactica-deluxe-edition-ps5/) |
 | 2026-11-30 | 2026-09-30 | `PPSA20472` | Paint The Town Red VR | `01.010.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/paint-the-town-red-vr-ps5/) |
 | 2026-11-30 | 2026-06-17 | `PPSA01412`, `PPSA02110` | No Mans Sky | `07.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/no-mans-sky-ps5/) |
-| 2026-11-30 | 2026-07-30 | `PPSA29572` | IRON GUARD Salvation | `1.000.002` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/iron-guard-salvation-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA27338` | Into Black | `01.724.338` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/into-black-ps5/) |
 | 2026-11-30 | 2026-06-10 | `PPSA05399`, `PPSA05398` | Destroy All Humans 2 Reprobed | `01.000.013` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/destroy-all-humans-2-reprobed-ps5/) |
-| 2026-11-30 | 2026-10-30 | `PPSA28721` | Demeo x Dungeons and Dragons Battlemarked | `01.007.200` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/demeo-x-dungeons-and-dragons-battlemarked-ps5/) |
 | 2026-11-30 | 2026-03-16 | `PPSA06465`, `PPSA06464` | Cult Of The Lamb | `01.000.034` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/cult-of-the-lamb-free-ps5/) |
 | 2026-11-30 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
 | 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |

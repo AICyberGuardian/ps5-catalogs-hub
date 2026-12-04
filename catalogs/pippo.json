@@ -3,6 +3,113 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA08586",
+      "title": "DRAGON BALL XENOVERSE 2 Special Edition",
+      "createdAt": "2026-12-03T14:34:45.696Z",
+      "version": "v01.006",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0241ee6321ca9ca281a08424cb3df768db2874be959f88dd4268ba9a670f5d12",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4318f6e266c616a653537ff6b2e965a2bdf6ab5f7f44c81b53acad378d91d465",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA08586, v01.006, EUR, DLCs Merged, 4.xx BackPort\nSize: 39GB\nCredits: Files: god_d_usopp8126; DLC: DecKerr97 &amp; scbae80\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/ygFRpxMH#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/ygFRpxMH#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/ygFRpxMH#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/ygFRpxMH#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/3eeagwlQ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/3eeagwlQ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/3eeagwlQ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/3eeagwlQ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 41875931136
+    },
+    {
+      "titleId": "PPSA95454",
+      "title": "Max Payne 3 Complete Edition RePrescribed",
+      "createdAt": "2026-12-03T14:34:45.696Z",
+      "version": "v01.005",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Max_Payne_3_RePrescribed.webp",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA95454, v01.005, USA, DLCs Merged, 4.xx and beyond\nSize: 20GB\nCredits: Files: ChaosTheory1075 &amp; DecKerr97; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "AkiraBox",
+          "url": "https://link-vault.org/c/N-D01fp7#AkiraBox"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://link-vault.org/c/N-D01fp7#VikingFile"
+        },
+        {
+          "name": "DataNodes",
+          "url": "https://link-vault.org/c/N-D01fp7#DataNodes"
+        },
+        {
+          "name": "FileKeeper",
+          "url": "https://link-vault.org/c/N-D01fp7#FileKeeper"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/NTrqm8-9#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/NTrqm8-9#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/NTrqm8-9#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/NTrqm8-9#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/i7llhIyR#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/i7llhIyR#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/i7llhIyR#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/i7llhIyR#FileKeeper"
+        }
+      ],
+      "sizeBytes": 21474836480
+    },
+    {
       "titleId": "PPSA31885",
       "title": "WinX Club The Magic is Back",
       "createdAt": "2026-12-02T17:04:17.681Z",
@@ -145,7 +252,7 @@
       "createdAt": "2026-12-02T17:04:17.681Z",
       "version": "v01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/GTA4.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/GTA4.jpg",
       "description": "Builds: Dump, Fpkg\nTags: PPSA94004, v01.000, USA, DLCs Merged, 4.xx and beyond\nSize: 18GB\nCredits: Files: Ripalda &amp; DecKerr97 &amp; Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -252,7 +359,7 @@
       "createdAt": "2026-12-01T17:46:53.033Z",
       "version": "v01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Port_World.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Port_World.jpg",
       "description": "Builds: Dump, Fpkg\nTags: PPSA99180, v01.000, EUR, 4.xx and beyond\nSize: 24GB\nCredits: Files: elmonomalvad0 &amp; Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1096,19 +1203,19 @@
       "downloadLinks": [
         {
           "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/fySIHQd8#DataNodes"
+          "url": "https://datanodes.to/udl7reuud9kx/PPSA15476.7z"
         },
         {
           "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/fySIHQd8#FileKeeper"
+          "url": "https://filekeeper.net/pnrf9u5zvvae/PPSA15476.7z"
         },
         {
           "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/fySIHQd8#AkiraBox"
+          "url": "https://akirabox.to/9QWmpOWlAGEB/file"
         },
         {
           "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/fySIHQd8#VikingFile"
+          "url": "https://vikingfile.com/f/mSLsClnLEs"
         },
         {
           "name": "Fpkg - AkiraBox",
@@ -23093,40 +23200,6 @@
         }
       ],
       "sizeBytes": 13958643712
-    },
-    {
-      "titleId": "PPSA08587",
-      "title": "Dragon Ball Xenoverse 2",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v01.004.002",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/0241ee6321ca9ca281a08424cb3df768db2874be959f88dd4268ba9a670f5d12",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4318f6e266c616a653537ff6b2e965a2bdf6ab5f7f44c81b53acad378d91d465",
-      "description": "Tags: PPSA08587, v01.004.002, USA to EUR Langs, 4.xx BackPort\nSize: 25GB\nCredits: Files: High-Speed007; Backport: DecKerr97",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/1RgzR96083bp/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/zdVFlbpY6b"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/o0qzcg87cpmk"
-        },
-        {
-          "name": "Filek",
-          "url": "https://filekeeper.net/r31vr2t0ussa"
-        },
-        {
-          "name": "Vault",
-          "url": "https://datavaults.co/tzywt085eh0m"
-        }
-      ],
-      "sizeBytes": 26843545600
     },
     {
       "titleId": "PPSA03859",
