@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T21:50:45Z",
+  "generatedAt": "2026-12-05T13:00:11Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.1.2",
+      "version": "v13.1.5",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.2.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/PS5Upload-Play-FAKE99261-13.1.2.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.5.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/PS5Upload-Play-FAKE99261-13.1.5.zip"
         },
         {
-          "name": "ps5upload-13.1.2.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf"
+          "name": "ps5upload-13.1.5.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/ps5upload-13.1.5.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.2.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/PS5Upload-Play-FAKE99261-13.1.2.pkg"
+          "name": "PS5Upload-Play-FAKE99261-13.1.5.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/PS5Upload-Play-FAKE99261-13.1.5.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1990,7 +1990,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "Features",
-      "version": "v1.0.0-beta2",
+      "version": "nightly-2026-12-05",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1999,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -2104,7 +2104,7 @@
     {
       "titleId": "HBITSPLKPS5PAYLOAD",
       "title": "PS5 Payload Manager",
-      "version": "v0.6.5",
+      "version": "v0.6.6",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/pldmgr_screenshot.png",
@@ -2112,8 +2112,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-payload-manager",
       "downloadLinks": [
         {
-          "name": "pldmgr_v0.6.5.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf"
+          "name": "pldmgr_v0.6.6.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf"
         }
       ],
       "author": "itsPLK",
@@ -4661,7 +4661,7 @@
     {
       "titleId": "HBFTHDGNGHALEMBIC",
       "title": "Alembic",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/docs/screenshots/app.png",
@@ -4669,24 +4669,24 @@
       "downloadSource": "https://github.com/fthdgn-gh/Alembic",
       "downloadLinks": [
         {
-          "name": "alembic-app-v0.8.0.ffpkg (image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.ffpkg"
+          "name": "alembic-app-v0.8.1.ffpkg (image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.ffpkg"
         },
         {
-          "name": "alembic-app-v0.8.0.zip (app)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.zip"
+          "name": "alembic-app-v0.8.1.zip (app)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.zip"
         },
         {
-          "name": "alembic-v0.8.0.zip (archive-image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.zip"
+          "name": "alembic-v0.8.1.zip (archive-image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.zip"
         },
         {
-          "name": "alembic-v0.8.0.elf (payload)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-v0.8.0.elf"
+          "name": "alembic-v0.8.1.elf (payload)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf"
         },
         {
-          "name": "alembic-app-v0.8.0.pkg (pkg)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.pkg"
+          "name": "alembic-app-v0.8.1.pkg (pkg)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.pkg"
         }
       ],
       "author": "fthdgn-gh",
@@ -5481,7 +5481,7 @@
     {
       "titleId": "HBXENMADEORIONMEDI",
       "title": "ORION Media Center",
-      "version": "01.107.000",
+      "version": "01.200.000",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/docs/screenshots/grid.jpg",
@@ -5490,7 +5490,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99062.zip (app)",
-          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.107.000/PPSA99062.zip"
+          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.200.000/PPSA99062.zip"
         }
       ],
       "author": "XeN-Made",
@@ -6054,7 +6054,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.7.0",
+      "version": "v0.8.0",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6063,19 +6063,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.7.0/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.7.0/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-0.7.0-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.7.0/prosperosunshine-0.7.0-debug.tar.gz"
+          "name": "prosperosunshine-0.8.0-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/prosperosunshine-0.8.0-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-0.7.0.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.7.0/prosperosunshine-0.7.0.tar.gz"
+          "name": "prosperosunshine-0.8.0.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/prosperosunshine-0.8.0.tar.gz"
         }
       ],
       "author": "Darkatek7",
