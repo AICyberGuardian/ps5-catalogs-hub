@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-05T13:00:11Z",
+  "generatedAt": "2026-12-05T21:15:08Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -443,7 +443,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.7.2",
+      "version": "v1.7.5",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -452,7 +452,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -668,7 +668,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -676,8 +676,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.6.1-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf"
+          "name": "ps5-dump-forge-0.6.2-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.1.5",
+      "version": "v13.1.7",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.5.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/PS5Upload-Play-FAKE99261-13.1.5.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.7.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/PS5Upload-Play-FAKE99261-13.1.7.zip"
         },
         {
-          "name": "ps5upload-13.1.5.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/ps5upload-13.1.5.elf"
+          "name": "ps5upload-13.1.7.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.5.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/PS5Upload-Play-FAKE99261-13.1.5.pkg"
+          "name": "PS5Upload-Play-FAKE99261-13.1.7.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/PS5Upload-Play-FAKE99261-13.1.7.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2318,7 +2318,7 @@
     {
       "titleId": "HBXF1REBALLXWKSTOR",
       "title": "WK Store",
-      "version": "v1.2.4",
+      "version": "v1.2.5",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/store/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/assets/pic0.png",
@@ -2326,12 +2326,12 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/wk-store",
       "downloadLinks": [
         {
-          "name": "WK_Store_V1.2.4.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_V1.2.4.elf"
+          "name": "WK_Store_V1.2.5.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_V1.2.5.elf"
         },
         {
-          "name": "WK_Store_Restore_V1.2.4.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.4/WK_Store_Restore_V1.2.4.elf"
+          "name": "WK_Store_Restore_V1.2.5.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_Restore_V1.2.5.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -2383,7 +2383,7 @@
     {
       "titleId": "HB02DNOTJELLY5",
       "title": "Jelly5",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/02dnot/Jelly5/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/02dnot/Jelly5/main/app/sce_sys/pic0.png",
@@ -2391,8 +2391,8 @@
       "downloadSource": "https://github.com/02dnot/Jelly5",
       "downloadLinks": [
         {
-          "name": "Jelly5-00.009.000.zip (app)",
-          "url": "https://github.com/02dnot/Jelly5/releases/download/v0.9.0/Jelly5-00.009.000.zip"
+          "name": "Jelly5-00.009.001.zip (app)",
+          "url": "https://github.com/02dnot/Jelly5/releases/download/v0.9.1/Jelly5-00.009.001.zip"
         }
       ],
       "author": "02dnot",
@@ -4101,7 +4101,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.5.3",
+      "version": "v2.6.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4110,15 +4110,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.5.3.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf"
+          "name": "PS5_Cooling_System_Center_v2.6.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -4166,7 +4166,7 @@
     {
       "titleId": "HBXF1REBALLXELFLAU",
       "title": "Elf Launcher",
-      "version": "v2.1.6",
+      "version": "v2.1.7",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/elf-launcher/main/host/hbinstall/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/elf-launcher/main/docs/img/banner-purple.png",
@@ -4175,7 +4175,7 @@
       "downloadLinks": [
         {
           "name": "elf-launcher.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf"
+          "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -4402,7 +4402,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test2",
+      "version": "v2.6.2-test3",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4411,11 +4411,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test2/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test3/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test2/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test3/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4661,7 +4661,7 @@
     {
       "titleId": "HBFTHDGNGHALEMBIC",
       "title": "Alembic",
-      "version": "v0.8.1",
+      "version": "v0.8.2",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/docs/screenshots/app.png",
@@ -4669,24 +4669,24 @@
       "downloadSource": "https://github.com/fthdgn-gh/Alembic",
       "downloadLinks": [
         {
-          "name": "alembic-app-v0.8.1.ffpkg (image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.ffpkg"
+          "name": "alembic-app-v0.8.2.ffpkg (image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.ffpkg"
         },
         {
-          "name": "alembic-app-v0.8.1.zip (app)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.zip"
+          "name": "alembic-app-v0.8.2.zip (app)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip"
         },
         {
-          "name": "alembic-v0.8.1.zip (archive-image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.zip"
+          "name": "alembic-v0.8.2.zip (archive-image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.zip"
         },
         {
-          "name": "alembic-v0.8.1.elf (payload)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-v0.8.1.elf"
+          "name": "alembic-v0.8.2.elf (payload)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf"
         },
         {
-          "name": "alembic-app-v0.8.1.pkg (pkg)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.pkg"
+          "name": "alembic-app-v0.8.2.pkg (pkg)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.pkg"
         }
       ],
       "author": "fthdgn-gh",
@@ -4886,7 +4886,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.13.0-beta.3",
+      "version": "v0.13.0-beta.4",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4895,15 +4895,15 @@
       "downloadLinks": [
         {
           "name": "playden-kit-0.41.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/playden-kit-0.41.zip"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/playden-kit-0.41.zip"
         },
         {
-          "name": "playden-ps5-0.13.0-beta.3.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/playden-ps5-0.13.0-beta.3.zip"
+          "name": "playden-ps5-0.13.0-beta.4.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/playden-ps5-0.13.0-beta.4.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5378,7 +5378,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.74",
+      "version": "v2.6.76",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
@@ -5387,11 +5387,11 @@
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -5499,25 +5499,25 @@
     },
     {
       "titleId": "HBXXBNEUTZERNAMEXX",
-      "title": "PS5 Cleanup Test",
-      "version": "v1.4",
+      "title": "PS5 Cleanup",
+      "version": "v1.5",
       "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/1.4/probelauf/sce_sys/icon0.png",
+      "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
       "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "downloadLinks": [
         {
-          "name": "PS5Cleanup_App_1.4.zip (app)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/PS5Cleanup_App_1.4.zip"
+          "name": "PS5Cleanup_App_1.5.zip (app)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip"
         },
         {
-          "name": "ps5cleanup_v1.4.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf"
+          "name": "ps5cleanup_v1.5.elf (payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf"
         },
         {
-          "name": "PS5-Cleanup-1.4.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/PS5-Cleanup-1.4.zip"
+          "name": "PS5-Cleanup-1.5.zip (archive-payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5-Cleanup-1.5.zip"
         }
       ],
       "author": "xXBneutzerNameXx",
@@ -7410,7 +7410,7 @@
     {
       "titleId": "HBDARKATEK7PS5SD",
       "title": "PS5SD",
-      "version": "v1.11.0",
+      "version": "v1.12.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/docs/images/webui-pc-create.jpg",
@@ -7419,7 +7419,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99576.zip (app)",
-          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.11.0/PPSA99576.zip"
+          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.0/PPSA99576.zip"
         }
       ],
       "author": "Darkatek7",
