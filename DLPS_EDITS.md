@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-04T21:50:48Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 5, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-05T03:23:56Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 6, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,10 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-05 | 2025-12-31 | `PPSA09347`, `PPSA09346` | The Last Faith | `08.000.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/the-last-faith-free-ps5/) |
+| 2026-12-05 | 2026-01-01 | `PPSA08574` | SAND LAND | `01.007.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/sand-land-ps5/) |
+| 2026-12-05 | 2026-08-06 | `PPSA21165` | Rune Factory Guardians of Azuma | `01.001.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/rune-factory-guardians-of-azuma-ps5/) |
+| 2026-12-05 | 2026-11-30 | `PPSA21484` | Farmagia | `01.000.001` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/farmagia-ps5/) |
 | 2026-12-04 | 2026-11-23 | `PPSA28158` | Spiritfall | `01.001.000` | 0 | 2 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/spiritfall-ps5/) |
 | 2026-12-04 | 2026-11-25 | `PPSA03329` | Disco Elysium The Final Cut | `01.025.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/disco-elysium-the-final-cut-ps5/) |
 | 2026-12-03 | 2026-11-26 | `PPSA95454` | Max Payne 3 Complete Edition RePrescribed | `01.005.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/max-payne-3-complete-edition-represcribed-ps5/) |
@@ -29,7 +33,6 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-12-01 | 2026-11-09 | `PPSA37142` | Agefield High Rock The School | `01.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/agefield-high-rock-the-school-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |
 | 2026-11-30 | 2026-06-10 | `PPSA02174`, `PPSA02211` | Scarlet Nexus | `01.008.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/scarlet-nexus-ps5/) |
-| 2026-11-30 | 2026-08-06 | `PPSA21165` | Rune Factory Guardians of Azuma | `01.001.004` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/rune-factory-guardians-of-azuma-ps5/) |
 | 2026-11-30 | 2025-02-10 | `PPSA01557`, `PPSA01556` | Resident Evil Village Gold Edition | `01.239.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-village-gold-edition-ps5/) |
 | 2026-11-30 | 2025-02-11 | `PPSA04405`, `PPSA04404` | Resident Evil 7 Biohazard Gold Edition | `01.000.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
 | 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
@@ -57,6 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-27 | 2026-04-08 | `PPSA26344` | Ghost of Yōtei | `02.002.000` | 0 | 8 | `COVERED` | [dlps](https://dlpsgame.com/ghost-of-yotei-ps5/) |
 | 2026-11-26 | 2026-03-29 | `PPSA09518`, `PPSA09519` | WUCHANG Fallen Feathers | `01.000.013` | 0 | 8 | `COVERED` | [dlps](https://dlpsgame.com/wuchang-fallen-feathers-ps5/) |
 | 2026-11-26 | 2025-09-25 | `PPSA05684`, `PPSA05389` | Uncharted Legacy of Thieves Collection | `01.002.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/uncharted-legacy-of-thieves-collection-free-ps5/) |
-| 2026-11-26 | 2026-03-17 | `PPSA03977` | The Witcher 3 Wild Hunt Complete Edition | `04.040.100` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/the-witcher-3-wild-hunt-complete-edition-free-ps5/) |
-| 2026-11-26 | 2025-09-11 | `PPSA07642`, `PPSA03396` | The Last of Us Part I | `02.002.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/the-last-of-us-part-i-free-ps5/) |
-| 2026-11-26 | 2025-03-25 | `PPSA02633`, `PPSA02632` | Street Fighter 6 | `01.000.034` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/street-fighter-6-ps5/) |
