@@ -1,15 +1,15 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-05T21:15:12Z",
+  "generatedAt": "2026-12-06T03:00:24Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2092,
-      "sha256": "7fff7961dcb253235b10ea0ddc5e35f32b103ae0d30a03114a382b7280295dd0",
+      "items": 2096,
+      "sha256": "397fc83f13b30d1081513b7f7fdf42e5c4ede1cbd86146b77409bb7698e00eb8",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -74,8 +74,8 @@
       "id": "prosperostore",
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
-      "items": 272,
-      "sha256": "a44a3b683b155425b38f793082ceefacd1a0409284f201246e3e30764eff6e5f",
+      "items": 275,
+      "sha256": "1d5732e428c9820f2a34f3f515a4d69d894fcc9b3df60458e31a3eb7fb7f6a85",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
