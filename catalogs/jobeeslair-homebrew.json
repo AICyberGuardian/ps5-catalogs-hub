@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-05T21:15:08Z",
+  "generatedAt": "2026-12-06T12:57:14Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1019,7 +1019,7 @@
     {
       "titleId": "HBMISTERTEMAKISNES",
       "title": "Snes9x PS5",
-      "version": "v2.11",
+      "version": "v2.12",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/snes9xPS5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/snes9xPS5/main/ps5/app/sce_sys/background-source.png",
@@ -1027,12 +1027,12 @@
       "downloadSource": "https://github.com/MisterTemaki/snes9xPS5",
       "downloadLinks": [
         {
-          "name": "Snes9xPS5-v2.11-PPSA99922.zip (app)",
-          "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11-PPSA99922.zip"
+          "name": "Snes9xPS5-v2.12-PPSA99922.zip (app)",
+          "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip"
         },
         {
-          "name": "Snes9xPS5-v2.11.elf (payload)",
-          "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf"
+          "name": "Snes9xPS5-v2.12.elf (payload)",
+          "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play",
-      "version": "v13.1.7",
+      "version": "v13.1.8",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.7.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/PS5Upload-Play-FAKE99261-13.1.7.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.8.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/PS5Upload-Play-FAKE99261-13.1.8.zip"
         },
         {
-          "name": "ps5upload-13.1.7.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf"
+          "name": "ps5upload-13.1.8.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.7.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/PS5Upload-Play-FAKE99261-13.1.7.pkg"
+          "name": "PS5Upload-Play-FAKE99261-13.1.8.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/PS5Upload-Play-FAKE99261-13.1.8.pkg"
         }
       ],
       "author": "phantomptr",
@@ -3215,7 +3215,7 @@
     {
       "titleId": "HBDARKXEXPROSPEROS",
       "title": "ProsperoStore",
-      "version": "v1.000.121",
+      "version": "v1.000.122",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/darkxex/ProsperoStore/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/darkxex/ProsperoStore/main/docs/media/home.jpg",
@@ -3224,7 +3224,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99000.zip (app)",
-          "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.121/PPSA99000.zip"
+          "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip"
         }
       ],
       "author": "darkxex",
@@ -4402,7 +4402,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test3",
+      "version": "v2.6.2-test4",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4411,11 +4411,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test3/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test4/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test3/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test4/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4886,7 +4886,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.13.0-beta.4",
+      "version": "v0.13.0-beta.5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4894,16 +4894,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.41.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/playden-kit-0.41.zip"
+          "name": "playden-kit-0.42.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/playden-kit-0.42.zip"
         },
         {
-          "name": "playden-ps5-0.13.0-beta.4.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/playden-ps5-0.13.0-beta.4.zip"
+          "name": "playden-ps5-0.13.0-beta.5.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/playden-ps5-0.13.0-beta.5.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -6054,7 +6054,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6063,19 +6063,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-0.8.0-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/prosperosunshine-0.8.0-debug.tar.gz"
+          "name": "prosperosunshine-0.8.1-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/prosperosunshine-0.8.1-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-0.8.0.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/prosperosunshine-0.8.0.tar.gz"
+          "name": "prosperosunshine-0.8.1.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/prosperosunshine-0.8.1.tar.gz"
         }
       ],
       "author": "Darkatek7",
@@ -7410,7 +7410,7 @@
     {
       "titleId": "HBDARKATEK7PS5SD",
       "title": "PS5SD",
-      "version": "v1.12.0",
+      "version": "v1.12.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/PS5SD/main/docs/images/webui-pc-create.jpg",
@@ -7419,7 +7419,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99576.zip (app)",
-          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.0/PPSA99576.zip"
+          "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip"
         }
       ],
       "author": "Darkatek7",

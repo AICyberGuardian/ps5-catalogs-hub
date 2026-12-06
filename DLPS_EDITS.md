@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-05T21:15:10Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 10, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-06T12:57:17Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 14, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -10,6 +10,17 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-06 | 2026-11-08 | `PPSA04118` | Shantae Half Genie Hero Ultimate Edition | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/shantae-half-genie-hero-ultimate-edition-ps5/) |
+| 2026-12-06 | 2026-11-04 | `PPSA03751` | Serious Sam 4 | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/serious-sam-4-ps5/) |
+| 2026-12-06 | 2026-08-11 | `PPSA21905`, `PPSA21904` | Once Upon A Katamari | `02.000.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/once-upon-a-katamari-ps5/) |
+| 2026-12-06 | 2024-01-07 | `PPSA01802`, `PPSA01746` | Kena Bridge of Spirits | `02.008.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/kena-bridge-of-spirits-ps5/) |
+| 2026-12-06 | 2026-10-03 | `PPSA16603` | Granblue Fantasy Versus Rising | `02.610.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/granblue-fantasy-versus-rising-ps5/) |
+| 2026-12-06 | 2026-01-21 | `PPSA15210`, `PPSA15208`, `PPSA15211` | Dragon Ball Sparking Zero | `03.000.005` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/dragon-ball-sparking-zero-ps5/) |
+| 2026-12-06 | 2026-08-05 | `PPSA14708` | Commandos Origins | `01.016.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/commandos-origins-ps5/) |
+| 2026-12-06 | 2026-10-13 | `PPSA35399` | Castlevania Belmonts Curse | `01.000.000` | 0 | 10 | `COVERED` | [dlps](https://dlpsgame.com/castlevania-belmonts-curse-ps5/) |
+| 2026-12-06 | 2026-10-11 | `PPSA16936` | Baby Steps | `01.000.013` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/baby-steps-ps5/) |
+| 2026-12-06 | 2026-09-05 | `PPSA26792`, `PPSA26791` | Atelier Resleriana The Red Alchemist and The White Guardian | `01.003.002` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/atelier-resleriana-the-red-alchemist-and-the-white-guardian-ps5/) |
+| 2026-12-06 | 2026-11-22 | `PPSA07433` | Age of Wonders 4 | `01.123.867` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/age-of-wonders-4-ps5/) |
 | 2026-12-05 | 2025-12-31 | `PPSA09347`, `PPSA09346` | The Last Faith | `08.000.000` | 0 | 5 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/the-last-faith-free-ps5/) |
 | 2026-12-05 | 2025-04-15 | `PPSA03618` | The Chant | `01.005.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/the-chant-ps5/) |
 | 2026-12-05 | 2026-09-26 | `PPSA32193`, `PPSA32309`, `PPSA32310` | The Adventures of Elliot The Millennium Tales | `01.100.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/the-adventures-of-elliot-the-millennium-tales-ps5/) |
@@ -49,14 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-30 | 2025-02-11 | `PPSA04405`, `PPSA04404` | Resident Evil 7 Biohazard Gold Edition | `01.000.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
 | 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
 | 2026-11-30 | 2026-08-30 | `PPSA15959` | Pixel Ripped 1978 An Atari Adventure | `01.001.378` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/) |
-| 2026-11-30 | 2025-06-30 | `PPSA16196`, `PPSA09706` | Persona 5 Tactica Deluxe Edition | `01.001.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/persona-5-tactica-deluxe-edition-ps5/) |
-| 2026-11-30 | 2026-06-17 | `PPSA01412`, `PPSA02110` | No Mans Sky | `07.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/no-mans-sky-ps5/) |
-| 2026-11-30 | 2026-06-10 | `PPSA05399`, `PPSA05398` | Destroy All Humans 2 Reprobed | `01.000.013` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/destroy-all-humans-2-reprobed-ps5/) |
-| 2026-11-30 | 2026-03-16 | `PPSA06465`, `PPSA06464` | Cult Of The Lamb | `01.000.034` | 0 | 0 | `COVERED` | [dlps](https://dlpsgame.com/cult-of-the-lamb-free-ps5/) |
-| 2026-11-30 | 2026-06-09 | `PPSA02572` | Alan Wake 2 | `01.200.009` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/alan-wake-2-ps5/) |
-| 2026-11-29 | 2026-11-10 | `PPSA27099` | Yasha Legends of The Demon Blade | `01.063.390` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/yasha-legends-of-the-demon-blade-ps5/) |
-| 2026-11-29 | 2026-10-02 | `PPSA29413` | Wobbly Life | `01.160.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/wobbly-life-ps5/) |
-| 2026-11-29 | 2026-01-06 | `PPSA21111`, `PPSA21112` | TEVI | `01.006.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/tevi-ps5/) |
-| 2026-11-29 | 2026-09-21 | `PPSA14346`, `PPSA25217` | Super Robot Wars Y | `01.004.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/super-robot-wars-y-ps5/) |
-| 2026-11-29 | 2025-03-24 | `PPSA05059`, `PPSA05060` | RoboCop Rogue City | `01.006.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/robocop-rogue-city-ps5/) |
-| 2026-11-29 | 2026-05-12 | `PPSA31246`, `PPSA30803` | Resident Evil Requiem | `01.310.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-requiem-ps5/) |
