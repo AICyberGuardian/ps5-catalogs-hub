@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-06T12:57:14Z",
+  "generatedAt": "2026-12-06T21:10:46Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1636,25 +1636,25 @@
     },
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
-      "title": "PS5Upload Play",
-      "version": "v13.1.8",
+      "title": "PS5Upload Play PS5",
+      "version": "v13.1.10",
       "category": "files",
-      "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/branding/png/icon-1024.png",
+      "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.8.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/PS5Upload-Play-FAKE99261-13.1.8.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.10.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.zip"
         },
         {
-          "name": "ps5upload-13.1.8.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf"
+          "name": "ps5upload-13.1.10.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.8.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/PS5Upload-Play-FAKE99261-13.1.8.pkg"
+          "name": "PS5Upload-Play-FAKE99261-13.1.10.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2444,7 +2444,7 @@
     {
       "titleId": "HBTHATGUYKALVINPRO",
       "title": "ProsperoTV",
-      "version": "01.000.110",
+      "version": "01.000.120",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/ThatGuyKalvin/ProsperoTV/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/ThatGuyKalvin/ProsperoTV/main/docs/images/prosperotv.png",
@@ -2453,7 +2453,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99003.zip (app)",
-          "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.110/PPSA99003.zip"
+          "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.120/PPSA99003.zip"
         }
       ],
       "author": "ThatGuyKalvin",
@@ -2952,7 +2952,7 @@
     {
       "titleId": "HBXF1REBALLXHEARBR",
       "title": "HearBridge PS5",
-      "version": "v1.4.3",
+      "version": "v1.4.4",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/docs/img/banner.png",
@@ -2960,8 +2960,8 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "downloadLinks": [
         {
-          "name": "HearBridge-1.4.3.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf"
+          "name": "HearBridge-1.4.4.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -3433,7 +3433,7 @@
     {
       "titleId": "HBBPS2414VISORPS5",
       "title": "visor ps5",
-      "version": "v0.2.1",
+      "version": "v0.3.0",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/bps2414/visor-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bps2414/visor-ps5/main/docs/banner.png",
@@ -3442,7 +3442,7 @@
       "downloadLinks": [
         {
           "name": "visor.elf (payload)",
-          "url": "https://github.com/bps2414/visor-ps5/releases/download/v0.2.1/visor.elf"
+          "url": "https://github.com/bps2414/visor-ps5/releases/download/v0.3.0/visor.elf"
         }
       ],
       "author": "bps2414",
@@ -4402,7 +4402,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test4",
+      "version": "v2.6.2-test5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4411,11 +4411,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test4/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test4/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4886,7 +4886,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.13.0-beta.5",
+      "version": "v0.13.0",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4895,15 +4895,15 @@
       "downloadLinks": [
         {
           "name": "playden-kit-0.42.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/playden-kit-0.42.zip"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-kit-0.42.zip"
         },
         {
-          "name": "playden-ps5-0.13.0-beta.5.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/playden-ps5-0.13.0-beta.5.zip"
+          "name": "playden-ps5-0.13.0.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.5/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5137,8 +5137,8 @@
       "version": "01.001.002",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/assets/branding/datura-logo-1024.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/docs/images/quicksilver-family-rollout.jpg",
-      "description": "Nightshade Stream: Oliv3rmoon's release of ProsperoLight (BlackBearReloaded), the Moonlight game-streaming client for PS5 homebrew, in Nightshade's black and red.",
+      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Datura/main/docs/images/quicksilver-release-pace.jpg",
+      "description": "N° 07 · Datura 2.0: Moonbeam · Moonlight 4K/120 FPS PC-to-PS5 game streaming client (built on BlackBearReloaded's ProsperoLight). A Nightshade app.",
       "downloadSource": "https://github.com/Oliv3rmoon/Datura",
       "downloadLinks": [
         {
@@ -5156,8 +5156,8 @@
       "version": "1.8.1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/assets/branding/mandrake-logo-1024.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/docs/media/quicksilver-family-rollout.jpg",
-      "description": "Nightshade Station: Oliv3rmoon's release of SwanStationPS5 (darkxex), the PS1 emulator for PS5 homebrew built on SwanStation, in Nightshade's black and red.",
+      "originalPosterUrl": "https://raw.githubusercontent.com/Oliv3rmoon/Mandrake/main/docs/media/quicksilver-release-pace.jpg",
+      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
       "downloadSource": "https://github.com/Oliv3rmoon/Mandrake",
       "downloadLinks": [
         {
@@ -5481,7 +5481,7 @@
     {
       "titleId": "HBXENMADEORIONMEDI",
       "title": "ORION Media Center",
-      "version": "01.200.000",
+      "version": "01.201.000",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/docs/screenshots/grid.jpg",
@@ -5490,7 +5490,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99062.zip (app)",
-          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.200.000/PPSA99062.zip"
+          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip"
         }
       ],
       "author": "XeN-Made",
@@ -5641,16 +5641,16 @@
     {
       "titleId": "HBABHI245YDCORD",
       "title": "ps5-discord",
-      "version": "v0.6.0-alpha.2",
+      "version": "v0.8.2-alpha.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/main/app/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/main/screenshots/02-home.jpg",
+      "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/v0.8.2-alpha.1/screenshots/02-home.jpg",
       "description": "Native Unofficial Discord client for Jailbroken PS5",
       "downloadSource": "https://github.com/abhi245y/dcord",
       "downloadLinks": [
         {
-          "name": "ps5-discord-app-v0.6.0-alpha.2.zip (app)",
-          "url": "https://github.com/abhi245y/dcord/releases/download/v0.6.0-alpha.2/ps5-discord-app-v0.6.0-alpha.2.zip"
+          "name": "dcord-app-v0.8.2-alpha.1.zip (app)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/dcord-app-v0.8.2-alpha.1.zip"
         }
       ],
       "author": "abhi245y",
@@ -7044,7 +7044,7 @@
     {
       "titleId": "HBMATEOCOGEANUPROS",
       "title": "ProsperoCraft",
-      "version": "01.000.308",
+      "version": "01.000.313",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
@@ -7053,7 +7053,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99874.zip (app)",
-          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.308/PPSA99874.zip"
+          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip"
         }
       ],
       "author": "mateo-cogeanu",
