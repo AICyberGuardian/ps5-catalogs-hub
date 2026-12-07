@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-06T21:10:46Z",
+  "generatedAt": "2026-12-07T14:48:01Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -996,20 +996,20 @@
     {
       "titleId": "HBMISTERTEMAKIGENP",
       "title": "Genesis Plus GX PS5",
-      "version": "v2.2.2",
+      "version": "v2.4.0",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/genplusgxPS5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/genplusgxPS5/main/ps5/app/sce_sys/icon0.png",
-      "description": "Port of Genesis-Plus-GX for PS5",
+      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf",
       "downloadSource": "https://github.com/MisterTemaki/genplusgxPS5",
       "downloadLinks": [
         {
-          "name": "GenesisPlusGXPS5-v2.2.2-PPSA99921.zip (app)",
-          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2-PPSA99921.zip"
+          "name": "GenesisPlusGXPS5-v2.4.0-PPSA99921.zip (app)",
+          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip"
         },
         {
-          "name": "GenesisPlusGXPS5-v2.2.2.elf (payload)",
-          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf"
+          "name": "GenesisPlusGXPS5-v2.4.0.elf (payload)",
+          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -1614,7 +1614,7 @@
     {
       "titleId": "HBOWENDSWANGPS5WEB",
       "title": "PS5 Web File Manager",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/docs/screenshots/20260617_231827.376.jpg",
@@ -1622,12 +1622,12 @@
       "downloadSource": "https://github.com/owendswang/ps5-web-file-manager",
       "downloadLinks": [
         {
-          "name": "web-file-mgr-v1.15.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf"
+          "name": "web-file-mgr-v1.15b.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf"
         },
         {
           "name": "wfm-7zip-helper.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/wfm-7zip-helper.elf"
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/wfm-7zip-helper.elf"
         }
       ],
       "author": "owendswang",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.10",
+      "version": "v13.1.12",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.10.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.12.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-FAKE99261-13.1.12.zip"
         },
         {
-          "name": "ps5upload-13.1.10.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf"
+          "name": "ps5upload-13.1.12.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf"
         },
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.10.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.12.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-PS5-FAKE99261-13.1.12.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1990,7 +1990,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "Features",
-      "version": "nightly-2026-12-05",
+      "version": "v1.0.0-beta3",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1999,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -3011,25 +3011,6 @@
       "upstreamId": "zizc3/vlc"
     },
     {
-      "titleId": "HBAYDENCHARLESKYLI",
-      "title": "Features",
-      "version": "v2.0.0-community-lite",
-      "category": "mods",
-      "posterUrl": "https://raw.githubusercontent.com/aydencharles/kylin-core-release/main/assets/logo.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/kylin-core-release/main/assets/logo.png",
-      "description": "kylin-core-release",
-      "downloadSource": "https://github.com/aydencharles/kylin-core-release",
-      "downloadLinks": [
-        {
-          "name": "kylin-core.elf (payload)",
-          "url": "https://github.com/aydencharles/kylin-core-release/releases/download/v2.0.0-community-lite/kylin-core.elf"
-        }
-      ],
-      "author": "aydencharles",
-      "repo": "aydencharles/kylin-core-release",
-      "upstreamId": "aydencharles/kylin-core-release"
-    },
-    {
       "titleId": "HBBLAZE414PS5THEME",
       "title": "PS5 Themes (ps5-theme)",
       "version": "v1.80",
@@ -3410,7 +3391,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.200",
+      "version": "1.000.250",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3419,11 +3400,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.200/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.200/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -3967,7 +3948,7 @@
     },
     {
       "titleId": "HBOWENDSWANGPS5FAN",
-      "title": "ps5-fan-control",
+      "title": "ps5 fan control",
       "version": "v0.3",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/9076865?s=256&v=4",
@@ -5443,7 +5424,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.4.4",
+      "version": "v3.4.5",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5451,8 +5432,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.4.4.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.4/bazzite-bootc-loader-v3.4.4.elf"
+          "name": "bazzite-bootc-loader-v3.4.5.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.5/bazzite-bootc-loader-v3.4.5.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -7219,33 +7200,6 @@
       "author": "kvaps",
       "repo": "kvaps/syobon-action-ps5",
       "upstreamId": "kvaps/syobon-action-ps5"
-    },
-    {
-      "titleId": "HBSASCHB2BMEGAMANB",
-      "title": "Cyberworld Endless",
-      "version": "v0.25.0",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
-      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
-      "downloadSource": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
-      "downloadLinks": [
-        {
-          "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.25.0/cyberworld-endless-ps5.zip"
-        },
-        {
-          "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.25.0/update-pictures.bin"
-        },
-        {
-          "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.25.0/cyberworld-endless.pkg"
-        }
-      ],
-      "author": "saschb2b",
-      "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
-      "upstreamId": "saschb2b/mega-man-battle-network-cyberworld-endless"
     },
     {
       "titleId": "HBSTL1TEMEDIEVALTE",

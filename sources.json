@@ -1,15 +1,15 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-07T03:03:52Z",
+  "generatedAt": "2026-12-07T14:48:07Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2101,
-      "sha256": "81d2b3d3f025210163c685737f2cb3ab9c7d8a5dfdfdba9d952634ca1dee901b",
+      "items": 2103,
+      "sha256": "b4ca952fb0e4f14bb42be483cd27cba520fe7833c9740bbab6751a785d25127b",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -24,8 +24,8 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 995,
-      "sha256": "e6c4458598903d1f800a264f7163bab30ba41a0418a95b433e3fa871e2d67d87",
+      "items": 997,
+      "sha256": "fa22b9ea4b8b1c10669e46a3f524c173a060497c8d7aa1002d9278accc3fb1a5",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
@@ -48,8 +48,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1826,
-      "sha256": "b0ff24f1dd2e28b7968741a0391d23e1f00170f5b5eb455cdf6487860ebb2f4a",
+      "items": 1827,
+      "sha256": "3765a2f9082274363d21c80f9eea0edc78e4dbf907b0478bb35a5c91deea3f88",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {
@@ -74,8 +74,8 @@
       "id": "prosperostore",
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
-      "items": 275,
-      "sha256": "66a9501e9167c479ec4bdab8d4cc694a92757ae5d2e2ec88ddb6c1436ec4f256",
+      "items": 276,
+      "sha256": "a03b3804e419b51524f2414e7dfb4f83aec93025862c22dc8b22a92cccc694d3",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
@@ -83,8 +83,8 @@
       "id": "jobeeslair-homebrew",
       "name": "Jobee'sLair Homebrew (adapted)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jobeeslair-homebrew.json",
-      "items": 361,
-      "sha256": "7bca5dc23977de23106eb31345519f3fa26b1a055c7cbddf02a36ec24868a109",
+      "items": 359,
+      "sha256": "ee9c1a039de96219913807553dbbd2f04db1c35a58bb5aa2f6c85ff258474a91",
       "upstream": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
       "consumer": "jobee-native"
     }

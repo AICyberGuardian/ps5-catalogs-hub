@@ -1,7 +1,7 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-07T03:03:49Z
-Tracked recent edits: 50 (`NEEDS_MANUAL`: 14, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
+Generated: 2026-12-07T14:48:04Z
+Tracked recent edits: 50 (`NEEDS_MANUAL`: 16, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
 Net-new direct file-hoster links are auto-captured into `catalogs/dlps-edits.json` and merged into
@@ -11,6 +11,9 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | 2026-12-07 | 2026-03-29 | `PPSA21203` | The Elder Scrolls IV Oblivion Remastered | `01.512.105` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/the-elder-scrolls-iv-oblivion-remastered-ps5/) |
+| 2026-12-07 | 2026-12-06 | `PPSA25907` | HELA of Mice and Magic | `02.001.002` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/hela-of-mice-and-magic-ps5/) |
+| 2026-12-07 | 2026-12-06 | `PPSA28864` | Edge of Memories Digital Deluxe Edition | `01.000.000` | 0 | 3 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/edge-of-memories-digital-deluxe-edition-ps5/) |
+| 2026-12-07 | 2026-08-06 | `PPSA17350` | Dragon Quest X Offline | `02.000.000` | 0 | 4 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/dragon-quest-x-offline-ps5/) |
 | 2026-12-07 | 2026-06-09 | `PPSA03388` | Atlas Fallen | `01.005.400` | 0 | 3 | `COVERED` | [dlps](https://dlpsgame.com/atlas-fallen-ps5/) |
 | 2026-12-06 | 2026-11-08 | `PPSA04118` | Shantae Half Genie Hero Ultimate Edition | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/shantae-half-genie-hero-ultimate-edition-ps5/) |
 | 2026-12-06 | 2026-11-04 | `PPSA03751` | Serious Sam 4 | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/serious-sam-4-ps5/) |
@@ -57,6 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-12-01 | 2026-11-25 | `PPSA08591` | Disney Dreamlight Valley | `25.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/disney-dreamlight-valley-ps5/) |
 | 2026-12-01 | 2026-11-09 | `PPSA37142` | Agefield High Rock The School | `01.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/agefield-high-rock-the-school-ps5/) |
 | 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |
-| 2026-11-30 | 2026-06-10 | `PPSA02174`, `PPSA02211` | Scarlet Nexus | `01.008.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/scarlet-nexus-ps5/) |
-| 2026-11-30 | 2025-02-10 | `PPSA01557`, `PPSA01556` | Resident Evil Village Gold Edition | `01.239.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-village-gold-edition-ps5/) |
-| 2026-11-30 | 2025-02-11 | `PPSA04405`, `PPSA04404` | Resident Evil 7 Biohazard Gold Edition | `01.000.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
