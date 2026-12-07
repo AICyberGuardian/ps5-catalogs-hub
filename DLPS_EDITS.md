@@ -1,6 +1,6 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-06T12:57:17Z
+Generated: 2026-12-07T03:03:49Z
 Tracked recent edits: 50 (`NEEDS_MANUAL`: 14, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
@@ -10,6 +10,8 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-07 | 2026-03-29 | `PPSA21203` | The Elder Scrolls IV Oblivion Remastered | `01.512.105` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/the-elder-scrolls-iv-oblivion-remastered-ps5/) |
+| 2026-12-07 | 2026-06-09 | `PPSA03388` | Atlas Fallen | `01.005.400` | 0 | 3 | `COVERED` | [dlps](https://dlpsgame.com/atlas-fallen-ps5/) |
 | 2026-12-06 | 2026-11-08 | `PPSA04118` | Shantae Half Genie Hero Ultimate Edition | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/shantae-half-genie-hero-ultimate-edition-ps5/) |
 | 2026-12-06 | 2026-11-04 | `PPSA03751` | Serious Sam 4 | `01.000.001` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/serious-sam-4-ps5/) |
 | 2026-12-06 | 2026-08-11 | `PPSA21905`, `PPSA21904` | Once Upon A Katamari | `02.000.000` | 0 | 1 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/once-upon-a-katamari-ps5/) |
@@ -58,5 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-11-30 | 2026-06-10 | `PPSA02174`, `PPSA02211` | Scarlet Nexus | `01.008.000` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/scarlet-nexus-ps5/) |
 | 2026-11-30 | 2025-02-10 | `PPSA01557`, `PPSA01556` | Resident Evil Village Gold Edition | `01.239.000` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-village-gold-edition-ps5/) |
 | 2026-11-30 | 2025-02-11 | `PPSA04405`, `PPSA04404` | Resident Evil 7 Biohazard Gold Edition | `01.000.004` | 0 | 5 | `COVERED` | [dlps](https://dlpsgame.com/resident-evil-7-biohazard-gold-edition-ps5/) |
-| 2026-11-30 | 2026-07-30 | `PPSA15235` | Pixel Ripped 1995 | `01.001.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1995-ps5/) |
-| 2026-11-30 | 2026-08-30 | `PPSA15959` | Pixel Ripped 1978 An Atari Adventure | `01.001.378` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/) |
