@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-07T14:48:01Z",
+  "generatedAt": "2026-12-08T04:02:05Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.12",
+      "version": "v13.1.15",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.12.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-FAKE99261-13.1.12.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.15.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/PS5Upload-Play-FAKE99261-13.1.15.zip"
         },
         {
-          "name": "ps5upload-13.1.12.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf"
+          "name": "ps5upload-13.1.15.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/ps5upload-13.1.15.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.12.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/PS5Upload-Play-PS5-FAKE99261-13.1.12.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.15.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/PS5Upload-Play-PS5-FAKE99261-13.1.15.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2123,7 +2123,7 @@
     {
       "titleId": "HBITSPLKPS5UNIFIED",
       "title": "ps5-unified-autoloader",
-      "version": "v0.1.7-abc3b82",
+      "version": "v0.1.8-eb06156",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
@@ -2131,8 +2131,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-unified-autoloader",
       "downloadLinks": [
         {
-          "name": "ps5-unified-autoloader-v0.1.7-abc3b82.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.7-abc3b82/ps5-unified-autoloader-v0.1.7-abc3b82.elf"
+          "name": "ps5-unified-autoloader-v0.1.8-eb06156.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf"
         }
       ],
       "author": "itsPLK",
@@ -2142,7 +2142,7 @@
     {
       "titleId": "HBITSPLKPS5WEBKITA",
       "title": "PS5 WebKit Autoloader",
-      "version": "v0.8.4",
+      "version": "v0.9.0",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
@@ -2150,8 +2150,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "downloadLinks": [
         {
-          "name": "webkit-autoloader-installer_v0.8.4.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf"
+          "name": "webkit-autoloader-installer_v0.9.0.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf"
         }
       ],
       "author": "itsPLK",
@@ -3264,17 +3264,17 @@
     },
     {
       "titleId": "HBLOURO2023HLDRIVE",
-      "title": "HLDRIVE",
-      "version": "v1.1.3-rc.1",
+      "title": "HLDRIVE 2.0",
+      "version": "v2.0.0",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/louro2023/HLDRIVE/main/source/launcher/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/louro2023/HLDRIVE/main/docs/images/saved-links-desktop.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/louro2023/HLDRIVE/main/docs/images/drive-account-v2.0.0/01-interface.png",
       "description": "Gerenciador homebrew de arquivos para PS5 com Google Drive publico, downloads para o console e interface web. Versao experimental.",
       "downloadSource": "https://github.com/louro2023/HLDRIVE",
       "downloadLinks": [
         {
-          "name": "HLDRIVE.1.1.3-rc.1.elf (payload)",
-          "url": "https://github.com/louro2023/HLDRIVE/releases/download/v1.1.3-rc.1/HLDRIVE.1.1.3-rc.1.elf"
+          "name": "HLDRIVE.2.0.0.elf (payload)",
+          "url": "https://github.com/louro2023/HLDRIVE/releases/download/v2.0.0/HLDRIVE.2.0.0.elf"
         }
       ],
       "author": "louro2023",
@@ -4082,7 +4082,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.6.0",
+      "version": "v2.7.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4091,15 +4091,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.6.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.7.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -4383,7 +4383,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test5",
+      "version": "v2.6.2-test6",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4392,11 +4392,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test6/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test5/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test6/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4753,16 +4753,16 @@
     {
       "titleId": "HBHERBRAXCHIRALFTP",
       "title": "PS5 FTP Client",
-      "version": "v1.2",
+      "version": "v1.3",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/Herbrax/Chiral-FTP/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Herbrax/Chiral-FTP/main/docs/screenshots/ps5-start.png",
-      "description": "Ultimate File Manager & FTP Toolbox",
+      "description": "File manager & FTP Toolbox for Android, Windows, MacOS, Linux and Jailbroken PS5s & Nintendo Switch & Switch 2.",
       "downloadSource": "https://github.com/Herbrax/Chiral-FTP",
       "downloadLinks": [
         {
-          "name": "chiral-ftp-ps5-1.2.zip (app)",
-          "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.2/chiral-ftp-ps5-1.2.zip"
+          "name": "chiral-ftp-ps5-1.3.zip (app)",
+          "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-ps5-1.3.zip"
         }
       ],
       "author": "Herbrax",
@@ -4867,7 +4867,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.13.0",
+      "version": "v0.14.0-beta.1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4875,16 +4875,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.42.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-kit-0.42.zip"
+          "name": "playden-kit-0.43.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-kit-0.43.zip"
         },
         {
-          "name": "playden-ps5-0.13.0.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip"
+          "name": "playden-ps5-0.14.0-beta.1.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-ps5-0.14.0-beta.1.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5359,7 +5359,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.76",
+      "version": "v2.6.78",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
@@ -5368,11 +5368,11 @@
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.76/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -5481,7 +5481,7 @@
     {
       "titleId": "HBXXBNEUTZERNAMEXX",
       "title": "PS5 Cleanup",
-      "version": "v1.5",
+      "version": "v1.6",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
@@ -5489,16 +5489,16 @@
       "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "downloadLinks": [
         {
-          "name": "PS5Cleanup_App_1.5.zip (app)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip"
+          "name": "PS5Cleanup_App_1.6.zip (app)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5Cleanup_App_1.6.zip"
         },
         {
-          "name": "ps5cleanup_v1.5.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf"
+          "name": "ps5cleanup_v1.6.elf (payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf"
         },
         {
-          "name": "PS5-Cleanup-1.5.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5-Cleanup-1.5.zip"
+          "name": "PS5-Cleanup-1.6.zip (archive-payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5-Cleanup-1.6.zip"
         }
       ],
       "author": "xXBneutzerNameXx",
@@ -5717,6 +5717,25 @@
       "author": "mushidani",
       "repo": "mushidani/etaHEN-13.60",
       "upstreamId": "mushidani/etahen-13.60"
+    },
+    {
+      "titleId": "HBXS3CXANIKETOSHEN",
+      "title": "Features",
+      "version": "v0.04s",
+      "category": "jailbreak",
+      "posterUrl": "https://raw.githubusercontent.com/xS3Cx/AniketosHEN/main/assets/logo.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/xS3Cx/AniketosHEN/main/assets/screenshot_01.png",
+      "description": "by 麒麟/0xp0co and contributors. Everything added on top of OnionHEN is by\nAlexZero, Andriushka.exe and the original authors credited below — see Credits,\n\nAniketosHEN is a modular payload stack for the PS5. One entry ELF prepares\nthe system, injects a ShellUI Toolbox and the Aniketos Shell Menu,and then\nruns overlays, cheats, payloads, plugins and background services.\n\nAniketosHEN is a practical homebrew stack for jailbroken PS5 consoles. It keeps\nOnionHEN's feature set, stores its data under its own name, takes over an\nexisting OnionHEN installation, and adds a large set of features of its own.",
+      "downloadSource": "https://github.com/xS3Cx/AniketosHEN",
+      "downloadLinks": [
+        {
+          "name": "AniketosHEN.elf (payload)",
+          "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf"
+        }
+      ],
+      "author": "xS3Cx",
+      "repo": "xS3Cx/AniketosHEN",
+      "upstreamId": "xs3cx/aniketoshen"
     },
     {
       "titleId": "HBCORU182PS5CONTRO",
@@ -6035,7 +6054,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.8.1",
+      "version": "v0.8.2",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6044,19 +6063,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-0.8.1-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/prosperosunshine-0.8.1-debug.tar.gz"
+          "name": "prosperosunshine-0.8.2-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/prosperosunshine-0.8.2-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-0.8.1.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/prosperosunshine-0.8.1.tar.gz"
+          "name": "prosperosunshine-0.8.2.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/prosperosunshine-0.8.2.tar.gz"
         }
       ],
       "author": "Darkatek7",
