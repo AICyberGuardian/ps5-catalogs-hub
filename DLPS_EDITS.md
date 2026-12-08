@@ -1,6 +1,6 @@
 # DLPSGame In-Place Edits Watchlist
 
-Generated: 2026-12-07T14:48:04Z
+Generated: 2026-12-08T16:18:32Z
 Tracked recent edits: 50 (`NEEDS_MANUAL`: 16, `PARTIAL`: 1, `AUTO_ADDED`: 0, `OVERRIDDEN`: 0)
 
 Posts modified after initial publication on `dlpsgame.com`, checked against all 8 synced game feeds.
@@ -10,6 +10,7 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 
 | Modified | Published | Title ID(s) | Title | Latest Version | Auto Direct (+new) | Gated Redirects | Status | Post |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 2026-12-08 | 2026-10-06 | `PPSA34356` | Marsupilami 2 Salsa Palombia | `01.002.000` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/marsupilami-2-salsa-palombia-ps5/) |
 | 2026-12-07 | 2026-03-29 | `PPSA21203` | The Elder Scrolls IV Oblivion Remastered | `01.512.105` | 0 | 6 | `COVERED` | [dlps](https://dlpsgame.com/the-elder-scrolls-iv-oblivion-remastered-ps5/) |
 | 2026-12-07 | 2026-12-06 | `PPSA25907` | HELA of Mice and Magic | `02.001.002` | 0 | 4 | `COVERED` | [dlps](https://dlpsgame.com/hela-of-mice-and-magic-ps5/) |
 | 2026-12-07 | 2026-12-06 | `PPSA28864` | Edge of Memories Digital Deluxe Edition | `01.000.000` | 0 | 3 | `NEEDS_MANUAL` | [dlps](https://dlpsgame.com/edge-of-memories-digital-deluxe-edition-ps5/) |
@@ -59,4 +60,3 @@ behind `downloadgameps3.net` — resolve in your browser and add via `python scr
 | 2026-12-01 | 2026-03-26 | `PPSA20560` | DOOM The Dark Ages | `01.016.000` | 0 | 7 | `COVERED` | [dlps](https://dlpsgame.com/doom-the-dark-ages-ps5/) |
 | 2026-12-01 | 2026-11-25 | `PPSA08591` | Disney Dreamlight Valley | `25.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/disney-dreamlight-valley-ps5/) |
 | 2026-12-01 | 2026-11-09 | `PPSA37142` | Agefield High Rock The School | `01.000.000` | 0 | 2 | `COVERED` | [dlps](https://dlpsgame.com/agefield-high-rock-the-school-ps5/) |
-| 2026-11-30 | 2026-06-30 | `PPSA09575` | Startenders Intergalactic Bartending | `01.003.000` | 0 | 1 | `COVERED` | [dlps](https://dlpsgame.com/startenders-intergalactic-bartending-ps5/) |

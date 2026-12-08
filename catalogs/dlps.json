@@ -14303,6 +14303,42 @@
         {
           "name": "EUR 4.xx Base - Vikingfile part 4",
           "url": "https://vikingfile.com/f/hIy6hqFjvg"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/LK0G1b1O9m91/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 6",
+          "url": "https://akirabox.com/E9Qz9XqBV3OL/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 7",
+          "url": "https://akirabox.com/dkD3Yw9X7GLQ/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/Uomf2"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/1pYj5M"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 7",
+          "url": "https://www.rootz.so/d/1lWsDo"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/r1zqWlNezr"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/HwLGAChkNf"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 7",
+          "url": "https://vikingfile.com/f/2eLg1HDEfx"
         }
       ]
     },
@@ -15784,7 +15820,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/c0e1458991f7e307e07afd5087658810922575d9c5a2b9875c03a811ff726392",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/29626f0d3e23041acaed30f1862ebc2d7501a2d6ffba01b660e4708477a361fd",
-      "description": "Region: EUR\nRelease note: Works on 12.xx and higher",
+      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: Works on 12.xx and higher\n\nVariant: EUR exFAT 01.002\nRegion: EUR\nRelease note: exFAT format — FW 01.002 — 4.xx BackPort + 5.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/marsupilami-2-salsa-palombia-ps5/",
       "downloadLinks": [
         {
@@ -15798,6 +15834,22 @@
         {
           "name": "EUR 12.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/EMJdrXGMIO"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#FileKeeper"
         }
       ]
     },
@@ -155078,6 +155130,35 @@
       ]
     },
     {
+      "titleId": "PPSA28456",
+      "title": "[exFAT] Pinchcliffe Grand Prix Anniversary Edition",
+      "createdAt": "2026-12-08T12:34:40.515Z",
+      "version": "01.004",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/1a3d7a3cd3c5aba74582c7c50f3e09c7cb260c8a52ba3bc20292a9a8a48f40b3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/333ccafd554bb5a29b51d6764dd2d5bd8f16a5f79ae7bb580e7181fcd4d5adb4",
+      "description": "Region: USA\nRelease note: exFAT format — FW 01.004 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "USA exFAT 01.004 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28864",
       "title": "[exFAT] Edge Of Memories Deluxe Edition",
       "createdAt": "2026-12-07T13:15:13.747Z",
@@ -161262,6 +161343,7 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",
