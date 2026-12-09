@@ -3,15 +3,15 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-09T02:18:56Z",
+  "generatedAt": "2026-12-09T16:02:17Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2107,
-      "sha256": "dd5138ceb7520ed100e980122c61a66a0246173153af9eb1a392fa901fffeba5",
+      "items": 2125,
+      "sha256": "76c731607244c65b01ed926005621900ec10e699bfd8e885ce5b75c6090e529a",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -26,8 +26,8 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 999,
-      "sha256": "4de072d495f3843deda25a24302c368224b69a57d686bf87a5cb564156de5f94",
+      "items": 1001,
+      "sha256": "91aadc752c7df04a707500dcd766ee9561fb70792e97e4b68fdb464245788162",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
@@ -50,8 +50,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1827,
-      "sha256": "3765a2f9082274363d21c80f9eea0edc78e4dbf907b0478bb35a5c91deea3f88",
+      "items": 1830,
+      "sha256": "97774c124b87c0beb8bdd1f8869b6b3328c380e0b5f413717532f69aa4adf1d3",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-09T02:18:53Z",
+  "generatedAt": "2026-12-09T16:02:14Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -443,7 +443,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.7.5",
+      "version": "v1.7.9",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -452,7 +452,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.19",
+      "version": "v13.1.20",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.19.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/PS5Upload-Play-FAKE99261-13.1.19.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.20.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip"
         },
         {
-          "name": "ps5upload-13.1.19.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/ps5upload-13.1.19.elf"
+          "name": "ps5upload-13.1.20.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.19.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/PS5Upload-Play-PS5-FAKE99261-13.1.19.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.20.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-PS5-FAKE99261-13.1.20.pkg"
         }
       ],
       "author": "phantomptr",
@@ -4082,7 +4082,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.7.0",
+      "version": "v2.8.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4091,15 +4091,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.7.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.8.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -4932,7 +4932,7 @@
     {
       "titleId": "HBMARICEPS5EXPORTE",
       "title": "ps5-exporter",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/1991600?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/1991600?s=256&v=4",
@@ -4941,7 +4941,7 @@
       "downloadLinks": [
         {
           "name": "ps5-exporter.elf (payload)",
-          "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf"
+          "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf"
         }
       ],
       "author": "Marice",
@@ -5481,7 +5481,7 @@
     {
       "titleId": "HBXXBNEUTZERNAMEXX",
       "title": "PS5 Cleanup",
-      "version": "v1.6",
+      "version": "v1.7",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
@@ -5489,16 +5489,16 @@
       "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "downloadLinks": [
         {
-          "name": "PS5Cleanup_App_1.6.zip (app)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5Cleanup_App_1.6.zip"
+          "name": "PS5Cleanup_App_1.7.zip (app)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip"
         },
         {
-          "name": "ps5cleanup_v1.6.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf"
+          "name": "ps5cleanup_v1.7.elf (payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf"
         },
         {
-          "name": "PS5-Cleanup-1.6.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5-Cleanup-1.6.zip"
+          "name": "PS5-Cleanup-1.7.zip (archive-payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5-Cleanup-1.7.zip"
         }
       ],
       "author": "xXBneutzerNameXx",
@@ -5740,7 +5740,7 @@
     {
       "titleId": "HBCORU182PS5CONTRO",
       "title": "PS5 Control Hub",
-      "version": "v0.19",
+      "version": "v0.21",
       "category": "controllers",
       "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/launcher/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/docs/images/banner.jpg",
@@ -5748,16 +5748,16 @@
       "downloadSource": "https://github.com/coru182/PS5-Control-Hub",
       "downloadLinks": [
         {
-          "name": "PS5-KBM-Bridge-v0.19.zip (app)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/PS5-KBM-Bridge-v0.19.zip"
+          "name": "PS5-Control-Hub-v0.21.zip (app)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/PS5-Control-Hub-v0.21.zip"
         },
         {
-          "name": "ps5-kbm-diag-v019.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-diag-v019.elf"
+          "name": "ps5-control-hub-v021.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf"
         },
         {
-          "name": "ps5-kbm-bridge-v019.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-bridge-v019.elf"
+          "name": "ps5-control-hub-diag-v021.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf"
         }
       ],
       "author": "coru182",
