@@ -2,7 +2,7 @@
   "name": "AICyberGuardian PS5 Catalogs Hub — Homebrew Mirrors",
   "version": "1.0.0",
   "kind": "homebrew",
-  "generatedAt": "2026-12-08T16:18:33Z",
+  "generatedAt": "2026-12-09T02:18:56Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "note": "Mirrors only. ProsperoStore app uses prosperostore.net live; Jobee'sLair uses its native live.jlx. Do not add these to PS5 Library.",
   "sources": [
@@ -11,7 +11,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 277,
-      "sha256": "6293f7bc3206fce8d393d7336769e7ab4fb14b0802f0dc25a79fbdd013fce72f",
+      "sha256": "b7687937b170d008c77717fbf9d2459537a9cf82c1bd4b1894e09074d42aeafd",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
@@ -19,8 +19,8 @@
       "id": "jobeeslair-homebrew",
       "name": "Jobee'sLair Homebrew (adapted)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jobeeslair-homebrew.json",
-      "items": 360,
-      "sha256": "7fd2593c948ffba30663318eb69ef68805c900d5ca466e52c875e0442362ba24",
+      "items": 361,
+      "sha256": "24cfa6f78d4986ea178a5db2b525946d961c6e5f82a8a49fdb6bc463342d9de9",
       "upstream": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
       "consumer": "jobee-native"
     }

@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-08T04:02:05Z",
+  "generatedAt": "2026-12-09T02:18:53Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.15",
+      "version": "v13.1.19",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.15.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/PS5Upload-Play-FAKE99261-13.1.15.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.19.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/PS5Upload-Play-FAKE99261-13.1.19.zip"
         },
         {
-          "name": "ps5upload-13.1.15.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/ps5upload-13.1.15.elf"
+          "name": "ps5upload-13.1.19.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/ps5upload-13.1.19.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.15.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/PS5Upload-Play-PS5-FAKE99261-13.1.15.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.19.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/PS5Upload-Play-PS5-FAKE99261-13.1.19.pkg"
         }
       ],
       "author": "phantomptr",
@@ -3391,7 +3391,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.250",
+      "version": "1.000.280",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3400,11 +3400,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4383,7 +4383,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test6",
+      "version": "v2.6.2-test7",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4392,11 +4392,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test6/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test6/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4677,7 +4677,7 @@
     {
       "titleId": "HBGASB07NEOENABLER",
       "title": "NeoEnabler",
-      "version": "v0.7.1-experimental",
+      "version": "v0.8.0",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/docs/panel-games.jpg",
@@ -4686,7 +4686,7 @@
       "downloadLinks": [
         {
           "name": "neo-manager.elf (payload)",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.7.1-experimental/neo-manager.elf"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf"
         }
       ],
       "author": "gasb07",
@@ -5359,7 +5359,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.78",
+      "version": "v2.6.81",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
@@ -5368,11 +5368,11 @@
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.78/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -7219,6 +7219,33 @@
       "author": "kvaps",
       "repo": "kvaps/syobon-action-ps5",
       "upstreamId": "kvaps/syobon-action-ps5"
+    },
+    {
+      "titleId": "HBSASCHB2BMEGAMANB",
+      "title": "Cyberworld Endless",
+      "version": "v0.26.0",
+      "category": "system",
+      "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "downloadSource": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+      "downloadLinks": [
+        {
+          "name": "cyberworld-endless-ps5.zip (app)",
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-ps5.zip"
+        },
+        {
+          "name": "update-pictures.bin (payload)",
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/update-pictures.bin"
+        },
+        {
+          "name": "cyberworld-endless.pkg (pkg)",
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless.pkg"
+        }
+      ],
+      "author": "saschb2b",
+      "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+      "upstreamId": "saschb2b/mega-man-battle-network-cyberworld-endless"
     },
     {
       "titleId": "HBSTL1TEMEDIEVALTE",
