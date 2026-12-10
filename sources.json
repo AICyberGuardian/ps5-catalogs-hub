@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-09T16:02:17Z",
+  "generatedAt": "2026-12-10T06:34:53Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1179,
-      "sha256": "51ed5358fce6aa6ba1baab7ff78cd4f7c8c41a68577f80e7e1cd7fc8a969b0f6",
+      "items": 1184,
+      "sha256": "4df12b6b16fe857ec7c50202808b20509f082cec339a3a86fc1cf6e5b7e68ca3",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -74,8 +74,8 @@
       "id": "prosperostore",
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
-      "items": 277,
-      "sha256": "54e69b2f363bcb17bb4950048c87291cee58621ff38a2bf10ccc2037ed37c844",
+      "items": 279,
+      "sha256": "cb6760254cfdf503434f3cc0ba80a6e5b7dc6c0a916c889a704b85661dc2da5d",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
@@ -84,7 +84,7 @@
       "name": "Jobee'sLair Homebrew (adapted)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jobeeslair-homebrew.json",
       "items": 361,
-      "sha256": "123df298964f775053e9811e9b9f81d1c717f8f7b223fea36172ab7d81af7dbd",
+      "sha256": "bb86ec587de10900e289e1909926cbc63e44a8cde9057346f2943b83812152ef",
       "upstream": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
       "consumer": "jobee-native"
     }

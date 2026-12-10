@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-09T16:02:14Z",
+  "generatedAt": "2026-12-10T06:34:51Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -626,7 +626,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.13",
+      "version": "v0.3.14",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +634,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.13.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf"
+          "name": "patchdl_0.3.14.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf"
         },
         {
-          "name": "PatchDL_v0.3.13.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/PatchDL_v0.3.13.zip"
+          "name": "PatchDL_v0.3.14.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/PatchDL_v0.3.14.zip"
         }
       ],
       "author": "knutwurst",
@@ -668,7 +668,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -676,8 +676,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.6.2-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf"
+          "name": "ps5-dump-forge-0.6.3-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -1614,7 +1614,7 @@
     {
       "titleId": "HBOWENDSWANGPS5WEB",
       "title": "PS5 Web File Manager",
-      "version": "v1.15b",
+      "version": "v1.16",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/docs/screenshots/20260617_231827.376.jpg",
@@ -1622,12 +1622,12 @@
       "downloadSource": "https://github.com/owendswang/ps5-web-file-manager",
       "downloadLinks": [
         {
-          "name": "web-file-mgr-v1.15b.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf"
+          "name": "web-file-mgr-v1.16.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf"
         },
         {
           "name": "wfm-7zip-helper.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/wfm-7zip-helper.elf"
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/wfm-7zip-helper.elf"
         }
       ],
       "author": "owendswang",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.20",
+      "version": "v13.1.22",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.20.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.22.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-FAKE99261-13.1.22.zip"
         },
         {
-          "name": "ps5upload-13.1.20.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf"
+          "name": "ps5upload-13.1.22.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.20.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-PS5-FAKE99261-13.1.20.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.22.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-PS5-FAKE99261-13.1.22.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1990,7 +1990,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "Features",
-      "version": "v1.0.0-beta3",
+      "version": "v1.0.0-beta4",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1999,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -3391,7 +3391,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.280",
+      "version": "1.000.300",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3400,11 +3400,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4383,7 +4383,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test7",
+      "version": "v2.6.2-test8",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4392,11 +4392,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test7/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4867,7 +4867,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.14.0-beta.1",
+      "version": "v0.14.0-beta.2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4875,16 +4875,12 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.43.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-kit-0.43.zip"
+          "name": "playden-kit-0.44.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-kit-0.44.zip"
         },
         {
-          "name": "playden-ps5-0.14.0-beta.1.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-ps5-0.14.0-beta.1.zip"
-        },
-        {
-          "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/kstuff-ng-e065672.elf"
+          "name": "playden-ps5-0.14.0-beta.2.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-ps5-0.14.0-beta.2.zip"
         }
       ],
       "author": "leolobato",
@@ -5424,7 +5420,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.4.5",
+      "version": "v3.4.9",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5432,8 +5428,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.4.5.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.5/bazzite-bootc-loader-v3.4.5.elf"
+          "name": "bazzite-bootc-loader-v3.4.9.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.9/bazzite-bootc-loader-v3.4.9.elf"
         }
       ],
       "author": "VivaLaVent",
