@@ -3,15 +3,15 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-10T06:34:53Z",
+  "generatedAt": "2026-12-10T23:47:43Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2125,
-      "sha256": "76c731607244c65b01ed926005621900ec10e699bfd8e885ce5b75c6090e529a",
+      "items": 2130,
+      "sha256": "14afac7dbe31801b7ebff83bd4a768ef52fd2f6f2620a23cd75f5d3f9d1a1f3b",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -26,16 +26,16 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1001,
-      "sha256": "91aadc752c7df04a707500dcd766ee9561fb70792e97e4b68fdb464245788162",
+      "items": 1005,
+      "sha256": "98c7d033ad667707f7e5f6faa4bc092ed857f669551150eab24a845daa70c62b",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1184,
-      "sha256": "4df12b6b16fe857ec7c50202808b20509f082cec339a3a86fc1cf6e5b7e68ca3",
+      "items": 1186,
+      "sha256": "b403b496a8b2cf44696ff379e0f6d2e511b18214f8ff1808c42e1f788af39de1",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {

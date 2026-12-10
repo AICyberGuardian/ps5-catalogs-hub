@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-10T06:34:51Z",
+  "generatedAt": "2026-12-10T23:47:40Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -626,7 +626,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.14",
+      "version": "v0.3.15",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +634,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.14.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf"
+          "name": "patchdl_0.3.15.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf"
         },
         {
-          "name": "PatchDL_v0.3.14.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/PatchDL_v0.3.14.zip"
+          "name": "PatchDL_v0.3.15.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/PatchDL_v0.3.15.zip"
         }
       ],
       "author": "knutwurst",
@@ -950,7 +950,7 @@
     {
       "titleId": "HBMISTERTEMAKIFBNE",
       "title": "FBNeo PS5",
-      "version": "v2.4",
+      "version": "v2.5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/fbneo-ps5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/fbneo-ps5/main/ps5/docs/banner.jpg",
@@ -958,12 +958,12 @@
       "downloadSource": "https://github.com/MisterTemaki/fbneo-ps5",
       "downloadLinks": [
         {
-          "name": "FBNeoPS5-v2.4-PPSA99924.zip (app)",
-          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4-PPSA99924.zip"
+          "name": "FBNeoPS5-v2.5-PPSA99924.zip (app)",
+          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip"
         },
         {
-          "name": "FBNeoPS5-v2.4.elf (payload)",
-          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4.elf"
+          "name": "FBNeoPS5-v2.5.elf (payload)",
+          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.22",
+      "version": "v13.1.26",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.22.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-FAKE99261-13.1.22.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.26.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-Play-FAKE99261-13.1.26.zip"
         },
         {
-          "name": "ps5upload-13.1.22.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf"
+          "name": "ps5upload-13.1.26.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.22.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-PS5-FAKE99261-13.1.22.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.26.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-Play-PS5-FAKE99261-13.1.26.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1989,8 +1989,8 @@
     },
     {
       "titleId": "HBAYDENCHARLESONIO",
-      "title": "Features",
-      "version": "v1.0.0-beta4",
+      "title": "onionHEN",
+      "version": "v1.0.0-beta5",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1999,7 +1999,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -2142,7 +2142,7 @@
     {
       "titleId": "HBITSPLKPS5WEBKITA",
       "title": "PS5 WebKit Autoloader",
-      "version": "v0.9.0",
+      "version": "v0.9.1-pre-8736bec",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
@@ -2150,8 +2150,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "downloadLinks": [
         {
-          "name": "webkit-autoloader-installer_v0.9.0.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf"
+          "name": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf"
         }
       ],
       "author": "itsPLK",
@@ -2814,24 +2814,24 @@
     {
       "titleId": "HBSAINSAJIEVOPLAYE",
       "title": "EVO Player",
-      "version": "v0.13.7",
+      "version": "v0.14.0",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/sainsaji/EVO-PLAYER-PS5/main/projects/evoplayer/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/sainsaji/EVO-PLAYER-PS5/main/projects/evoplayer/sce_sys/pic0.png",
-      "description": "Plays video from USB drives (exFAT, FAT32 and read-only NTFS), internal storage, network shares (SMB and FTP), Live TV (IPTV / M3U / Xtream), and media servers (Emby, Jellyfin, Plex, Stremio, Nuvio). Video decodes on the console's own hardware decoder at up to 4K with 10-bit HDR and Dolby Vision, the interface renders directly on the GPU via bare-metal sceAgc, and everything is built from the ground up for the DualSense controller and the big screen.\n\nA real capture from the console: 4K HDR10 HEVC on the hardware decoder, chapter ticks on the seek bar, and the new Skip intro button.",
+      "description": "A native media player for jailbroken PS5. Video from USB, network shares, Live TV and media servers, decoded on the console's own hardware at up to 4K HDR, with an interface drawn straight on the GPU and built for the DualSense.\n\nDownload the latest release · Install from ProsperoStore · Guides (wiki) · Discord\n\nMultichannel sources decode to discrete Linear PCM 5.1 & 7.1 over HDMI, or fold down cleanly to stereo for headphones and TV speakers.\n\nYou need a jailbroken PS5 on firmware 13.60 or below with ShadowMountPlus.\n\n[!IMPORTANT]\nClose EVO before you install a new version with QUIT EVO (side menu or Settings → System & Diagnostics). Replacing the image under a running EVO, or launching it twice, can crash the console.",
       "downloadSource": "https://github.com/sainsaji/EVO-PLAYER-PS5",
       "downloadLinks": [
         {
-          "name": "EVOPlayer-v0.13.7-PPSA99039-pro.ffpfsc (image)",
-          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039-pro.ffpfsc"
+          "name": "EVOPlayer-v0.14.0-PPSA99039-pro.ffpfsc (image)",
+          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039-pro.ffpfsc"
         },
         {
-          "name": "EVOPlayer-v0.13.7-PPSA99039.ffpfsc (image)",
-          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.ffpfsc"
+          "name": "EVOPlayer-v0.14.0-PPSA99039.ffpfsc (image)",
+          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.ffpfsc"
         },
         {
-          "name": "EVOPlayer-v0.13.7-PPSA99039.zip (app)",
-          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.zip"
+          "name": "EVOPlayer-v0.14.0-PPSA99039.zip (app)",
+          "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.zip"
         }
       ],
       "author": "sainsaji",
@@ -4082,7 +4082,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.8.0",
+      "version": "v2.10.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4091,15 +4091,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.1/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.1/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.8.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.10.1.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.1/PS5_Cooling_System_Center_v2.10.1.elf"
         }
       ],
       "author": "strongt1me",
@@ -4642,7 +4642,7 @@
     {
       "titleId": "HBFTHDGNGHALEMBIC",
       "title": "Alembic",
-      "version": "v0.8.2",
+      "version": "v0.8.4",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/docs/screenshots/app.png",
@@ -4650,24 +4650,24 @@
       "downloadSource": "https://github.com/fthdgn-gh/Alembic",
       "downloadLinks": [
         {
-          "name": "alembic-app-v0.8.2.ffpkg (image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.ffpkg"
+          "name": "alembic-app-v0.8.4.ffpkg (image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.ffpkg"
         },
         {
-          "name": "alembic-app-v0.8.2.zip (app)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip"
+          "name": "alembic-app-v0.8.4.zip (app)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip"
         },
         {
-          "name": "alembic-v0.8.2.zip (archive-image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.zip"
+          "name": "alembic-v0.8.4.zip (archive-image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.zip"
         },
         {
-          "name": "alembic-v0.8.2.elf (payload)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-v0.8.2.elf"
+          "name": "alembic-v0.8.4.elf (payload)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.elf"
         },
         {
-          "name": "alembic-app-v0.8.2.pkg (pkg)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.pkg"
+          "name": "alembic-app-v0.8.4.pkg (pkg)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.pkg"
         }
       ],
       "author": "fthdgn-gh",
@@ -5618,7 +5618,7 @@
     {
       "titleId": "HBABHI245YDCORD",
       "title": "ps5-discord",
-      "version": "v0.8.2-alpha.1",
+      "version": "v0.8.3-alpha",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/v0.8.2-alpha.1/screenshots/02-home.jpg",
@@ -5626,8 +5626,12 @@
       "downloadSource": "https://github.com/abhi245y/dcord",
       "downloadLinks": [
         {
-          "name": "dcord-app-v0.8.2-alpha.1.zip (app)",
-          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.2-alpha.1/dcord-app-v0.8.2-alpha.1.zip"
+          "name": "dcord-0.8.3-alpha.zip (app)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip"
+        },
+        {
+          "name": "dcord-installer.elf (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf"
         }
       ],
       "author": "abhi245y",
