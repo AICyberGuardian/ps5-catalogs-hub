@@ -1,15 +1,15 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-10T23:47:43Z",
+  "generatedAt": "2026-12-11T13:59:47Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2130,
-      "sha256": "14afac7dbe31801b7ebff83bd4a768ef52fd2f6f2620a23cd75f5d3f9d1a1f3b",
+      "items": 2133,
+      "sha256": "19a75524bb09316e66123ab23608c8606b9df93e7837987182abc5d596856932",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -24,8 +24,8 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1005,
-      "sha256": "98c7d033ad667707f7e5f6faa4bc092ed857f669551150eab24a845daa70c62b",
+      "items": 1008,
+      "sha256": "c7700f09284eecc5da32eb2f018868c3e6e886e7268df86ddf781f445874653f",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
@@ -48,8 +48,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1830,
-      "sha256": "97774c124b87c0beb8bdd1f8869b6b3328c380e0b5f413717532f69aa4adf1d3",
+      "items": 1833,
+      "sha256": "44c26bc87e92e3e35735976fc924415afabc869fe29a8aa9bad2ac15a89dfcd8",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {
@@ -74,8 +74,8 @@
       "id": "prosperostore",
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
-      "items": 280,
-      "sha256": "24346f1b254fd8c12bf0c46747917b523fa88d20dac502bbc8cec0a4a80ae3f2",
+      "items": 284,
+      "sha256": "2e28b0abf8393e151a6adf504227a5ddfdb08b03a416b16296397c915e753bd0",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
