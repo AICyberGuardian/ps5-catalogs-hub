@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-12T07:01:04Z",
+  "generatedAt": "2026-12-12T23:45:09Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.29",
+      "version": "v13.1.31",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.29.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/PS5Upload-Play-FAKE99261-13.1.29.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.31.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-FAKE99261-13.1.31.zip"
         },
         {
-          "name": "ps5upload-13.1.29.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf"
+          "name": "ps5upload-13.1.31.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.29.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/PS5Upload-Play-PS5-FAKE99261-13.1.29.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.31.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-PS5-FAKE99261-13.1.31.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1815,25 +1815,6 @@
       "author": "seregonwar",
       "repo": "seregonwar/zftpd",
       "upstreamId": "seregonwar/zftpd"
-    },
-    {
-      "titleId": "HBSVENGDKPROSPEROE",
-      "title": "Prospero Explorer",
-      "version": "v1.0",
-      "category": "files",
-      "posterUrl": "https://raw.githubusercontent.com/SvenGDK/Prospero-Explorer/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/SvenGDK/Prospero-Explorer/main/sce_sys/icon0.png",
-      "description": "A file explorer homebrew application for the PS5 console, written in C# on top of the SharpProspero SDK.",
-      "downloadSource": "https://github.com/SvenGDK/Prospero-Explorer",
-      "downloadLinks": [
-        {
-          "name": "ProsperoExplorer-v1.zip (app)",
-          "url": "https://github.com/SvenGDK/Prospero-Explorer/releases/download/v1.0/ProsperoExplorer-v1.zip"
-        }
-      ],
-      "author": "SvenGDK",
-      "repo": "SvenGDK/Prospero-Explorer",
-      "upstreamId": "svengdk/prospero-explorer"
     },
     {
       "titleId": "HBSWEENYXSKYOSSPS5",
@@ -2952,7 +2933,7 @@
     {
       "titleId": "HBXF1REBALLXHEARBR",
       "title": "HearBridge PS5",
-      "version": "v1.4.4",
+      "version": "v1.5.0",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/docs/img/banner.png",
@@ -2960,8 +2941,8 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "downloadLinks": [
         {
-          "name": "HearBridge-1.4.4.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf"
+          "name": "HearBridge-1.5.0.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -4082,7 +4063,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.11.0",
+      "version": "v2.12.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4091,39 +4072,20 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.11.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/PS5_Cooling_System_Center_v2.11.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.12.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf"
         }
       ],
       "author": "strongt1me",
       "repo": "strongt1me/ps5-cooling-system-center-pro",
       "upstreamId": "strongt1me/ps5-cooling-system-center-pro"
-    },
-    {
-      "titleId": "HBSVENGDKPROSPEROM",
-      "title": "Prospero Multi Tools",
-      "version": "v1",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/SvenGDK/Prospero-Multi-Tools/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/SvenGDK/Prospero-Multi-Tools/main/sce_sys/icon0.png",
-      "description": "PS5 Homebrew Backup Manager & Toolkit for PS1, PS2, PS3, PS4, PS5, PSP and PS Vita backups.",
-      "downloadSource": "https://github.com/SvenGDK/Prospero-Multi-Tools",
-      "downloadLinks": [
-        {
-          "name": "ProsperoMultiTools.zip (app)",
-          "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip"
-        }
-      ],
-      "author": "SvenGDK",
-      "repo": "SvenGDK/Prospero-Multi-Tools",
-      "upstreamId": "svengdk/prospero-multi-tools"
     },
     {
       "titleId": "HBTHE7MIRRORSPS5CA",
@@ -4383,7 +4345,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.2-test9",
+      "version": "v2.6.2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4391,12 +4353,12 @@
       "downloadSource": "https://github.com/bornaradusin/PC5",
       "downloadLinks": [
         {
-          "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-test.zip"
+          "name": "PPSA11018-update.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018-update.zip"
         },
         {
-          "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-update.zip"
+          "name": "PPSA11018.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip"
         }
       ],
       "author": "bornaradusin",
@@ -5420,7 +5382,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.4.11",
+      "version": "v3.5.1",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5428,8 +5390,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.4.11.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.11/bazzite-bootc-loader-v3.4.11.elf"
+          "name": "bazzite-bootc-loader-v3.5.1.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.1/bazzite-bootc-loader-v3.5.1.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -5621,7 +5583,7 @@
       "version": "v0.8.3-alpha",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/main/app/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/v0.8.2-alpha.1/screenshots/02-home.jpg",
+      "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/v0.8.3-alpha/screenshots/02-home.jpg",
       "description": "Native Unofficial Discord client for Jailbroken PS5",
       "downloadSource": "https://github.com/abhi245y/dcord",
       "downloadLinks": [
@@ -6121,25 +6083,6 @@
       "upstreamId": "mshivam019/ac-ps5"
     },
     {
-      "titleId": "HBBAZZTIANPS5APRIC",
-      "title": "ApricotGS",
-      "version": "v00.040.007",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/BaZZtian/PS5-ApricotGS/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/BaZZtian/PS5-ApricotGS/main/sce_sys/icon0.png",
-      "description": "Native PS5 player for HeartGold & SoulSilver, with an animated dual-edition launcher and local static compilation from your own NDS dump. No game data included.",
-      "downloadSource": "https://github.com/BaZZtian/PS5-ApricotGS",
-      "downloadLinks": [
-        {
-          "name": "ApricotGS-v00.040.007-PS5.zip (app)",
-          "url": "https://github.com/BaZZtian/PS5-ApricotGS/releases/download/v00.040.007/ApricotGS-v00.040.007-PS5.zip"
-        }
-      ],
-      "author": "BaZZtian",
-      "repo": "BaZZtian/PS5-ApricotGS",
-      "upstreamId": "bazztian/ps5-apricotgs"
-    },
-    {
       "titleId": "HBBIZKUTSAVAGEWIND",
       "title": "Breath of the Wild",
       "version": "ps5-v0.2.1",
@@ -6214,25 +6157,6 @@
       "author": "griches",
       "repo": "griches/PS5_GeometryWars2",
       "upstreamId": "griches/ps5_geometrywars2"
-    },
-    {
-      "titleId": "HBBAZZTIANPS5FOXHO",
-      "title": "FoxHollow",
-      "version": "v00.001.005",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/BaZZtian/PS5-FoxHollow/main/assets/branding/foxhollow-icon-v2.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/BaZZtian/PS5-FoxHollow/main/assets/branding/foxhollow-background-v3.png",
-      "description": "Early PS5 port research for Star Fox Adventures (GameCube). Own ISO required; NTSC/PAL test tooling. No playable build yet.",
-      "downloadSource": "https://github.com/BaZZtian/PS5-FoxHollow",
-      "downloadLinks": [
-        {
-          "name": "FoxHollow-v00.001.005-PPSA99573.zip (app)",
-          "url": "https://github.com/BaZZtian/PS5-FoxHollow/releases/download/v00.001.005/FoxHollow-v00.001.005-PPSA99573.zip"
-        }
-      ],
-      "author": "BaZZtian",
-      "repo": "BaZZtian/PS5-FoxHollow",
-      "upstreamId": "bazztian/ps5-foxhollow"
     },
     {
       "titleId": "HBMSHIVAM019FHPS5",
@@ -6386,25 +6310,6 @@
       "author": "mgoodings",
       "repo": "mgoodings/ProsperoWake",
       "upstreamId": "mgoodings/prosperowake"
-    },
-    {
-      "titleId": "HBBAZZTIANPHAZONPR",
-      "title": "PhazonPrime",
-      "version": "v00.001.040",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/BaZZtian/PhazonPrime/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/BaZZtian/PhazonPrime/main/sce_sys/icon0.png",
-      "description": "Native PS5 Metaforce-classic port. Requires your own supported game ISO.",
-      "downloadSource": "https://github.com/BaZZtian/PhazonPrime",
-      "downloadLinks": [
-        {
-          "name": "PhazonPrime-v00.001.040-PS5.zip (app)",
-          "url": "https://github.com/BaZZtian/PhazonPrime/releases/download/v00.001.040/PhazonPrime-v00.001.040-PS5.zip"
-        }
-      ],
-      "author": "BaZZtian",
-      "repo": "BaZZtian/PhazonPrime",
-      "upstreamId": "bazztian/phazonprime"
     },
     {
       "titleId": "HBGUMMIBRIPARASITE",
@@ -7223,7 +7128,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.26.0",
+      "version": "v0.27.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7232,15 +7137,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
