@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-11T13:59:47Z",
+  "generatedAt": "2026-12-12T07:01:06Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2133,
-      "sha256": "19a75524bb09316e66123ab23608c8606b9df93e7837987182abc5d596856932",
+      "sha256": "58b8f19086bbe3e197a9be6c90f09fefbedb174614b76ca28c827ed289f3c9cb",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -34,8 +34,8 @@
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1186,
-      "sha256": "b403b496a8b2cf44696ff379e0f6d2e511b18214f8ff1808c42e1f788af39de1",
+      "items": 1196,
+      "sha256": "21469ca277b2883dfe009e9186efc76606ded95dfd44946cd0f0eb60853c2837",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
