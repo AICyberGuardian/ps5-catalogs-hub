@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-12T23:45:09Z",
+  "generatedAt": "2026-12-13T12:04:48Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -626,7 +626,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.15",
+      "version": "v0.3.16",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +634,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.15.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf"
+          "name": "patchdl_0.3.16.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf"
         },
         {
-          "name": "PatchDL_v0.3.15.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/PatchDL_v0.3.15.zip"
+          "name": "PatchDL_v0.3.16.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/PatchDL_v0.3.16.zip"
         }
       ],
       "author": "knutwurst",
@@ -668,7 +668,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -676,8 +676,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.6.3-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf"
+          "name": "ps5-dump-forge-0.6.4-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.31",
+      "version": "v13.1.34",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.31.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-FAKE99261-13.1.31.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.34.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-FAKE99261-13.1.34.zip"
         },
         {
-          "name": "ps5upload-13.1.31.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf"
+          "name": "ps5upload-13.1.34.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/ps5upload-13.1.34.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.31.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-PS5-FAKE99261-13.1.31.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.34.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-PS5-FAKE99261-13.1.34.pkg"
         }
       ],
       "author": "phantomptr",
@@ -3294,6 +3294,10 @@
         {
           "name": "DPIv2.elf (payload)",
           "url": "https://github.com/ps5xploit/ps5shopappkg/releases/download/DPIv2/DPIv2.elf"
+        },
+        {
+          "name": "PS5-SHOP-APPKG.pkg (pkg)",
+          "url": "https://github.com/ps5xploit/ps5shopappkg/releases/download/DPIv2/PS5-SHOP-APPKG.pkg"
         }
       ],
       "author": "ps5xploit",
@@ -4063,7 +4067,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.12.0",
+      "version": "v2.13.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4072,15 +4076,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.12.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.13.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -5702,7 +5706,7 @@
     {
       "titleId": "HBCORU182PS5CONTRO",
       "title": "PS5 Control Hub",
-      "version": "v0.21",
+      "version": "v0.26",
       "category": "controllers",
       "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/launcher/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/docs/images/banner.jpg",
@@ -5710,16 +5714,16 @@
       "downloadSource": "https://github.com/coru182/PS5-Control-Hub",
       "downloadLinks": [
         {
-          "name": "PS5-Control-Hub-v0.21.zip (app)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/PS5-Control-Hub-v0.21.zip"
+          "name": "PS5-Control-Hub-v0.26.zip (app)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/PS5-Control-Hub-v0.26.zip"
         },
         {
-          "name": "ps5-control-hub-v021.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf"
+          "name": "ps5-control-hub-v026.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf"
         },
         {
-          "name": "ps5-control-hub-diag-v021.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf"
+          "name": "ps5-control-hub-diag-v026.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf"
         }
       ],
       "author": "coru182",
@@ -6016,7 +6020,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.8.2",
+      "version": "v0.9.4",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6025,19 +6029,23 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-0.8.2-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/prosperosunshine-0.8.2-debug.tar.gz"
+          "name": "prospero_sunshine.elf (payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prospero_sunshine.elf"
         },
         {
-          "name": "prosperosunshine-0.8.2.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/prosperosunshine-0.8.2.tar.gz"
+          "name": "prosperosunshine-0.9.4-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prosperosunshine-0.9.4-debug.tar.gz"
+        },
+        {
+          "name": "prosperosunshine-0.9.4.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prosperosunshine-0.9.4.tar.gz"
         }
       ],
       "author": "Darkatek7",
