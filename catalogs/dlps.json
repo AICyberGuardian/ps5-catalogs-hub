@@ -3,13 +3,37 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA30814",
+      "title": "Jotunnslayer Hordes of Hel",
+      "createdAt": "2026-12-14T12:56:47.179Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4a612ea51a3ac537160ce7fc67de23585338dd9769320e2e519dcf710ed0bbd8",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4c9cd72adac6b7c0d109b6f201e409a0f9c849e8c918c6a536443a725c15df2f",
+      "description": "Region: EUR\nContributor: Thanks to Cao Dahua",
+      "downloadSource": "https://dlpsgame.com/jotunnslayer-hordes-of-hel-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR Base - Akirabox",
+          "url": "https://akirabox.to/N2p3D0gg23Ma/file"
+        },
+        {
+          "name": "EUR Base - Rootz",
+          "url": "https://www.rootz.so/d/N3a8e"
+        },
+        {
+          "name": "EUR Base - Vikingfile",
+          "url": "https://vikingfile.com/f/7SLcmPHCey"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA32745",
       "title": "Incantation",
       "createdAt": "2026-12-12T20:16:46.916Z",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/d63185596a8ee8dffa77eada85675f4c4d356637c05615537fb71b0f93c6e987",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/aa583c77548ac6e5bc985c09b63d08c65baa5d0fcf417de17a0649db59c97f57",
-      "description": "Region: USA\nRelease note: Works on 9.xx and higher\nContributor: you, PuCDoN!",
+      "description": "Variant: USA 9.xx\nRegion: USA\nRelease note: Works on 9.xx and higher\nContributor: you, PuCDoN!\n\nVariant: USA exFAT 01.000\nRegion: USA\nRelease note: exFAT format — FW 01.000 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/incantation-ps5/",
       "downloadLinks": [
         {
@@ -23,6 +47,22 @@
         {
           "name": "USA 9.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/fSPk2bHJWk"
+        },
+        {
+          "name": "USA exFAT 01.000 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/0Vtbl5aT#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.000 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/0Vtbl5aT#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.000 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/0Vtbl5aT#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.000 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/0Vtbl5aT#FileKeeper"
         }
       ]
     },
@@ -478,7 +518,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/0b3c1b9ba6678684ee27c894caa221245530176b10ec3dab75080d687a305cea",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6336e3d7e70196a1379abbe944666acece2952df8742973881d58d2be7d1e208",
-      "description": "Variant: USA 12.xx\nRegion: USA\nRelease note: Works on 12.xx and higher\n\nVariant: ASIA exFAT 01.001\nRegion: ASIA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
+      "description": "Variant: USA 12.xx\nRegion: USA\nRelease note: Works on 12.xx and higher\nContributor: Thanks to Rapunzel for the Files and DecKerr97 GUI for the BackPort.\n\nVariant: ASIA exFAT 01.001\nRegion: ASIA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/paw-patrol-dino-world-ps5/",
       "downloadLinks": [
         {
@@ -12310,16 +12350,32 @@
       "downloadSource": "https://dlpsgame.com/ship-of-fools-ps5/",
       "downloadLinks": [
         {
-          "name": "EUR 4.xx Base - Akirabox",
+          "name": "EUR 4.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/LK0G1XxKZz91/file"
         },
         {
-          "name": "EUR 4.xx Base - Rootz",
+          "name": "EUR 4.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/15L2cy"
         },
         {
-          "name": "EUR 4.xx Base - Vikingfile",
+          "name": "EUR 4.xx Base - Vikingfile part 1",
           "url": "https://vikingfile.com/f/cjFLHCtxG7"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 2",
+          "url": "https://akirabox.com/Y2xm0Xw4LmRO/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/2DO8Gm"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/BtyWXjuRj1"
+        },
+        {
+          "name": "EUR 4.xx Base - 1fichier",
+          "url": "https://1fichier.com/?v6ktg8rbmx14jcfi5z0q"
         }
       ]
     },
@@ -15674,31 +15730,31 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/2603585090e136820ec7f35edcb335164d25707ba3bb70a95b5950d75d4cb0bc",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/03131a2e41997fa5efcb91975434e652ea7a571a4c09533ca2c45b3988989574",
-      "description": "Variant: JPN 4.xx\nRegion: JPN\nRelease note: Dump &amp; backport by Deckerr97 Works on 4.xx and higher\nPassword: DLPSGAME.COM\n\nVariant: JPN 10.xx\nRegion: JPN\nRelease note: Works on 10.xx and higher\nContributor: @DUPLEX\nPassword: DLPSGAME.COM",
+      "description": "Region: JPN\nRelease note: Dump &amp; backport by Deckerr97 Works on 4.xx and higher\nContributor: @DUPLEX\nPassword: DLPSGAME.COM",
       "downloadSource": "https://dlpsgame.com/metal-gear-solid-master-collection-vol-2-ps5/",
       "downloadLinks": [
         {
-          "name": "JPN 4.xx Base - Akirabox",
+          "name": "JPN 4.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/Pbe3PaYqQzlX/file"
         },
         {
-          "name": "JPN 4.xx Base - Rootz",
+          "name": "JPN 4.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/1W0kxU"
         },
         {
-          "name": "JPN 4.xx Base - Vikingfile",
+          "name": "JPN 4.xx Base - Vikingfile part 1",
           "url": "https://vikingfile.com/f/QNY66sGYAM"
         },
         {
-          "name": "JPN 10.xx Base - Akirabox",
+          "name": "JPN 4.xx Base - Akirabox part 2",
           "url": "https://akirabox.com/obj3j7pAjzDx/file"
         },
         {
-          "name": "JPN 10.xx Base - Rootz",
+          "name": "JPN 4.xx Base - Rootz part 2",
           "url": "https://www.rootz.so/d/JKWGG"
         },
         {
-          "name": "JPN 10.xx Base - Vikingfile",
+          "name": "JPN 4.xx Base - Vikingfile part 2",
           "url": "https://vikingfile.com/f/UNxInBAbuz"
         }
       ]
@@ -156607,6 +156663,35 @@
         {
           "name": "USA exFAT 01.004 Base - Vault (exFAT)",
           "url": "https://datavaults.co/6qmhde3tm198"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA32175",
+      "title": "[exFAT] GODBREAKERS Deluxe Edition",
+      "createdAt": "2026-12-14T21:04:48.120Z",
+      "version": "01.000.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8092e609dcc77b845c2ad537df3a9d7af9bd73599abb9f7ce3d5d7db8c3299dd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0c1e694b3a83fac94e4e5606ae71b1e1be36bd8cb9c439c6010d050b021ea864",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.000.005 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.000.005 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/W21qpVt8#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.000.005 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/W21qpVt8#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.000.005 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/W21qpVt8#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.000.005 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/W21qpVt8#FileKeeper"
         }
       ]
     },
