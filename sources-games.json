@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-14T22:00:52Z",
+  "generatedAt": "2026-12-15T16:26:35Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2147,
-      "sha256": "facacaaf527a2eaa983d78afdbb93b018afc6532908708147bef84b2753df881",
+      "sha256": "dbd63ee0cc91311c3e11051fd7e72eb783dc25d79cdc69232262cf29f5faa5a3",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -26,16 +26,16 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1013,
-      "sha256": "825b26884204a6152aa0b7019b3e8701fae1b60d62596b24c858f9ee4959e21c",
+      "items": 1015,
+      "sha256": "4e3e94f8e448cdf3b69282f166c0e80c6c92904d77fc932bcd2b0ab2154c1e7b",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1196,
-      "sha256": "21469ca277b2883dfe009e9186efc76606ded95dfd44946cd0f0eb60853c2837",
+      "items": 1221,
+      "sha256": "1d428ffb08fbf92741ef3f760a820027ac7a97c383d9f8990a7787b20231b094",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -50,8 +50,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1836,
-      "sha256": "8da373cb1e5145f4188aac42a7fe93d1ff7c0de7002995fb35b90bbc20e5cfd2",
+      "items": 1840,
+      "sha256": "a0c1b1f07e705c6ba176e34ecb05dc51070b04e57e1603080fd88f01b911a817",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {

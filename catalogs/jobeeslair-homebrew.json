@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T22:00:48Z",
+  "generatedAt": "2026-12-15T16:26:33Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -2799,7 +2799,7 @@
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/sainsaji/EVO-PLAYER-PS5/main/projects/evoplayer/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/sainsaji/EVO-PLAYER-PS5/main/projects/evoplayer/sce_sys/pic0.png",
-      "description": "A native media player for jailbroken PS5. Video from USB, network shares, Live TV and media servers, decoded on the console's own hardware at up to 4K HDR, with an interface drawn straight on the GPU and built for the DualSense.\n\nDownload the latest release · Install from ProsperoStore · Guides (wiki) · Discord\n\nMultichannel sources decode to discrete Linear PCM 5.1 & 7.1 over HDMI, or fold down cleanly to stereo for headphones and TV speakers.\n\nYou need a jailbroken PS5 on firmware 13.60 or below with ShadowMountPlus.\n\n[!IMPORTANT]\nClose EVO before you install a new version with QUIT EVO (side menu or Settings → System & Diagnostics). Replacing the image under a running EVO, or launching it twice, can crash the console.",
+      "description": "Native media player for jailbroken PS5: 4K HDR and Dolby Vision on the hardware decoder, AI upscaling, audio passthrough, Jellyfin, Emby, Plex, Stremio, network shares and Live TV.",
       "downloadSource": "https://github.com/sainsaji/EVO-PLAYER-PS5",
       "downloadLinks": [
         {
@@ -3196,7 +3196,7 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.1.6",
+      "version": "2.1.7",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
@@ -3204,16 +3204,16 @@
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
-          "name": "BlackBox-2.1.6.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/BlackBox-2.1.6.exfat"
+          "name": "BlackBox-2.1.7.exfat (image)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/BlackBox-2.1.7.exfat"
         },
         {
           "name": "PPSA11453.zip (app)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/PPSA11453.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -4067,7 +4067,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.13.0",
+      "version": "v2.14.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4076,15 +4076,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.13.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.14.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -4330,7 +4330,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.3-test1",
+      "version": "v2.6.3-test8",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4339,11 +4339,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test1/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test1/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4828,6 +4828,10 @@
         {
           "name": "playden-ps5-0.14.0-beta.3.zip (app)",
           "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip"
+        },
+        {
+          "name": "kstuff-ng-e065672.elf (payload)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -4856,7 +4860,7 @@
     {
       "titleId": "HBM0S4YSH3LL0MEDIA",
       "title": "Mediathek",
-      "version": "01.000.110",
+      "version": "01.000.120",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/M0S4YSH3LL0/mediathek-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/M0S4YSH3LL0/mediathek-ps5/main/sce_sys/background-source.png",
@@ -4864,8 +4868,8 @@
       "downloadSource": "https://github.com/M0S4YSH3LL0/mediathek-ps5",
       "downloadLinks": [
         {
-          "name": "Mediathek-PPSA66120-01.000.110.zip (app)",
-          "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.110/Mediathek-PPSA66120-01.000.110.zip"
+          "name": "Mediathek-PPSA66120-01.000.120.zip (app)",
+          "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip"
         }
       ],
       "author": "M0S4YSH3LL0",
@@ -5367,7 +5371,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.5.5",
+      "version": "v3.5.8",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5375,8 +5379,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.5.5.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.5/bazzite-bootc-loader-v3.5.5.elf"
+          "name": "bazzite-bootc-loader-v3.5.8.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.8/bazzite-bootc-loader-v3.5.8.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -6862,7 +6866,7 @@
     {
       "titleId": "HBDRAGONSCALES123L",
       "title": "Lost Odyssey",
-      "version": "v1.002.064",
+      "version": "v1.002.067",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/dragonscales123/LostOdysseyRecompPS5/ps5-port/ps5/sce_sys/icon0.png",
@@ -6871,7 +6875,7 @@
       "downloadLinks": [
         {
           "name": "LostOdyssey-PS5.zip (app)",
-          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip"
+          "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.067/LostOdyssey-PS5.zip"
         }
       ],
       "author": "dragonscales123",
@@ -7117,7 +7121,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.27.0",
+      "version": "v0.28.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7126,15 +7130,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
