@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-15T16:26:33Z",
+  "generatedAt": "2026-12-16T18:41:46Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -626,7 +626,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.16",
+      "version": "v0.3.17",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +634,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.16.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf"
+          "name": "patchdl_0.3.17.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf"
         },
         {
-          "name": "PatchDL_v0.3.16.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/PatchDL_v0.3.16.zip"
+          "name": "PatchDL_v0.3.17.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/PatchDL_v0.3.17.zip"
         }
       ],
       "author": "knutwurst",
@@ -1446,7 +1446,7 @@
     {
       "titleId": "HBCY33HCPS5EZREMOT",
       "title": "ezRemote Client",
-      "version": "2.22",
+      "version": "2.23",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/cy33hc/ps5-ezremote-client/master/data/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/cy33hc/ps5-ezremote-client/master/data/sce_sys/pic0.png",
@@ -1454,16 +1454,16 @@
       "downloadSource": "https://github.com/cy33hc/ps5-ezremote-client",
       "downloadLinks": [
         {
-          "name": "ezRemote-Loader-1.02.elf (payload)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/ezRemote-Loader-1.02.elf"
+          "name": "ezRemote-Loader-1.03.elf (payload)",
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezRemote-Loader-1.03.elf"
         },
         {
           "name": "ezremote-client.zip (archive-payload)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/ezremote-client.zip"
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezremote-client.zip"
         },
         {
           "name": "PS5_ezRemote_Client_4.00.pkg (pkg)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/PS5_ezRemote_Client_4.00.pkg"
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/PS5_ezRemote_Client_4.00.pkg"
         }
       ],
       "author": "cy33hc",
@@ -3376,7 +3376,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.300",
+      "version": "1.000.320",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3385,11 +3385,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.320/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.320/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4271,6 +4271,25 @@
       "upstreamId": "abcde6543/ps5-ntfs-browser"
     },
     {
+      "titleId": "HBABROCOMAPS5CACHY",
+      "title": "CachyOS on PS5",
+      "version": "image-2026-12-16",
+      "category": "linux",
+      "posterUrl": "",
+      "originalPosterUrl": "https://raw.githubusercontent.com/abrocoma/PS5-CachyOS/main/images/gaming-mode.jpg",
+      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
+      "downloadSource": "https://github.com/abrocoma/PS5-CachyOS",
+      "downloadLinks": [
+        {
+          "name": "ps5-linux-loader-badfe48.elf (payload)",
+          "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-16/ps5-linux-loader-badfe48.elf"
+        }
+      ],
+      "author": "abrocoma",
+      "repo": "abrocoma/PS5-CachyOS",
+      "upstreamId": "abrocoma/ps5-cachyos"
+    },
+    {
       "titleId": "HBANIME0T4KUPROSPE",
       "title": "Prospero Hi-Fi",
       "version": "v2.2.0",
@@ -4330,7 +4349,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.3-test8",
+      "version": "v2.6.3-test9",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4339,11 +4358,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test9/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test9/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -5146,7 +5165,7 @@
     {
       "titleId": "HBPRESS5ELECTCRUX2",
       "title": "Crux2",
-      "version": "v1.0.27",
+      "version": "v1.0.28",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/Crux2/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/803a5dc9-c0b7-4750-9186-3b02078ad337",
@@ -5154,8 +5173,8 @@
       "downloadSource": "https://github.com/Press5elect/Crux2",
       "downloadLinks": [
         {
-          "name": "Crux2-v1.0.27.zip (app)",
-          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip"
+          "name": "Crux2-v1.0.28.zip (app)",
+          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip"
         }
       ],
       "author": "Press5elect",
@@ -5184,7 +5203,7 @@
     {
       "titleId": "HBPRESS5ELECTPSSWA",
       "title": "PSSwanStation",
-      "version": "build30",
+      "version": "build31",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/c83eeaa6-499e-4a8e-91ae-56933b21beda",
@@ -5192,8 +5211,8 @@
       "downloadSource": "https://github.com/Press5elect/PSSwanStation",
       "downloadLinks": [
         {
-          "name": "PSSwanStation-PS5-PPSA99248-build30.zip (app)",
-          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build30/PSSwanStation-PS5-PPSA99248-build30.zip"
+          "name": "PSSwanStation-PS5-PPSA99248-build31.zip (app)",
+          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip"
         }
       ],
       "author": "Press5elect",
@@ -5674,7 +5693,7 @@
       "title": "Features",
       "version": "v0.04s",
       "category": "jailbreak",
-      "posterUrl": "https://raw.githubusercontent.com/xS3Cx/AniketosHEN/main/assets/logo.png",
+      "posterUrl": "https://raw.githubusercontent.com/xS3Cx/AniketosHEN/main/source/util/assets/connect_site/icons/icon-512.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xS3Cx/AniketosHEN/main/assets/screenshot_01.png",
       "description": "by 麒麟/0xp0co and contributors. Everything added on top of OnionHEN is by\nAlexZero, Andriushka.exe and the original authors credited below — see Credits,\n\nAniketosHEN is a modular payload stack for the PS5. One entry ELF prepares\nthe system, injects a ShellUI Toolbox and the Aniketos Shell Menu,and then\nruns overlays, cheats, payloads, plugins and background services.\n\nAniketosHEN is a practical homebrew stack for jailbroken PS5 consoles. It keeps\nOnionHEN's feature set, stores its data under its own name, takes over an\nexisting OnionHEN installation, and adds a large set of features of its own.",
       "downloadSource": "https://github.com/xS3Cx/AniketosHEN",
@@ -6005,7 +6024,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v0.9.4",
+      "version": "v1.0.0-rc.2",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6014,23 +6033,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989.zip"
         },
         {
-          "name": "prospero_sunshine.elf (payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prospero_sunshine.elf"
+          "name": "prosperosunshine-1.0.0-rc.2-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/prosperosunshine-1.0.0-rc.2-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-0.9.4-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prosperosunshine-0.9.4-debug.tar.gz"
-        },
-        {
-          "name": "prosperosunshine-0.9.4.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prosperosunshine-0.9.4.tar.gz"
+          "name": "prosperosunshine-1.0.0-rc.2.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/prosperosunshine-1.0.0-rc.2.tar.gz"
         }
       ],
       "author": "Darkatek7",
