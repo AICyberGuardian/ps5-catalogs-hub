@@ -1,13 +1,13 @@
 # Catalog Hub Sync Report
 
-Generated: 2026-12-16T18:41:48Z
+Generated: 2026-12-17T00:45:53Z
 Sources OK: 15/15
 
 | Source | Kind | Items | Changed | Status | Upstream |
 | --- | --- | ---: | --- | --- | --- |
 | `dlpsgame` | game | 2158 | yes | OK | `https://pegasus-dl.dev/catalogs/dlps.json` |
 | `zer0game` | game | 57 | no | OK | `https://pegasus-dl.dev/catalogs/zer0.json` |
-| `pippo-exfat` | game | 1017 | yes | OK | `https://pegasus-dl.dev/catalogs/pippo.json` |
+| `pippo-exfat` | game | 1017 | no | OK | `https://pegasus-dl.dev/catalogs/pippo.json` |
 | `pfs-catalog` | game | 1223 | no | OK | `https://pegasus-dl.dev/catalogs/pfs.json` |
 | `evox-blackbox` | game | 1940 | no | OK | `https://raw.githubusercontent.com/nexgen999/evoX-CoreOS/main/json/pegasus-dl/blackbox_catalog.json` |
 | `phoenix-dl-ps5` | game | 1840 | no | OK | `https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json` |

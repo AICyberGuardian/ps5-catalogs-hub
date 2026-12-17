@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-16T18:41:48Z",
+  "generatedAt": "2026-12-17T00:45:53Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2158,
-      "sha256": "b47ecef1049a329be3ef5072d71c2307459751800913da473cde6999dd012396",
+      "sha256": "651ee99a9bf7ce3a448a9d8a32893b7d178b36760a5b86d440525c7e7009bc7a",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
