@@ -2,7 +2,7 @@
   "name": "AICyberGuardian PS5 Catalogs Hub - Merged (concise single-URL catalogs)",
   "version": "1.0.0",
   "note": "Use ONE of: the individual game feeds in sources-games.json OR games-merged.json. Using both re-ingests the same data. homebrew-merged is a mirror (not a PS5 Library source).",
-  "generatedAt": "2026-12-17T00:45:53Z",
+  "generatedAt": "2026-12-17T06:55:10Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -10,8 +10,8 @@
       "name": "Games merged (exact-URL deduped)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/games-merged.json",
       "items": 6527,
-      "bytes": 11690510,
-      "sha256": "f23304b903ba4171be46d4571a611bb1263e7e1e9580a8c82134034118fa2c1b",
+      "bytes": 11690726,
+      "sha256": "4c94b48db362762fb4110d49863c2603affe4170f25728e0119048e93fb9a687",
       "consumer": "ps5-library",
       "replaces": [
         "pfs-catalog",
@@ -32,9 +32,9 @@
       "id": "homebrew-merged",
       "name": "Homebrew merged (one entry per repo)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/homebrew-merged.json",
-      "items": 547,
-      "bytes": 408463,
-      "sha256": "668996af8703539109e5b8e9040223fa1e2c52a9244482d18613730b85daa9c7",
+      "items": 548,
+      "bytes": 409245,
+      "sha256": "6f14cecccf44bfe8cf9d7e3811b69b51cddced7bb3a5ddc8b608ce83324ec434",
       "consumer": "mirror-only",
       "replaces": [
         "prosperostore",
@@ -48,9 +48,9 @@
       "id": "payloads-merged",
       "name": "Payloads merged (Payload Manager format)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/payloads-merged.json",
-      "items": 157,
-      "bytes": 93837,
-      "sha256": "1390809d1e927758ff8437e342f5ef1698fedfe63b2b952abd90269e935f983d",
+      "items": 158,
+      "bytes": 94653,
+      "sha256": "81da086acfaa0d06839fd4eefb4c311399cfd3dd684afc6170fce7009024d5d0",
       "consumer": "payload-manager",
       "replaces": [
         "ps5-payloads-atlas",

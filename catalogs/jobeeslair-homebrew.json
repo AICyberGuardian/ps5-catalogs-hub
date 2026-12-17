@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-17T00:45:51Z",
+  "generatedAt": "2026-12-17T06:55:09Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1511,16 +1511,16 @@
     {
       "titleId": "HBITSBLURFBFPILOT",
       "title": "BFpilot",
-      "version": "v0.4.9",
+      "version": "v0.5.0-beta.1",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/assets-app/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/assets-app/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/docs/images/files.png",
       "description": "Lightweight PS5 file manager | browser based",
       "downloadSource": "https://github.com/ItsBlurf/BFpilot",
       "downloadLinks": [
         {
           "name": "bfpilot.elf (payload)",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/bfpilot.elf"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf"
         }
       ],
       "author": "ItsBlurf",
@@ -1637,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.38",
+      "version": "v13.1.39",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.38.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/PS5Upload-Play-FAKE99261-13.1.38.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.39.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/PS5Upload-Play-FAKE99261-13.1.39.zip"
         },
         {
-          "name": "ps5upload-13.1.38.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf"
+          "name": "ps5upload-13.1.39.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.38.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/PS5Upload-Play-PS5-FAKE99261-13.1.38.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.39.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/PS5Upload-Play-PS5-FAKE99261-13.1.39.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1971,7 +1971,7 @@
     {
       "titleId": "HBAYDENCHARLESONIO",
       "title": "onionHEN",
-      "version": "v1.0.0-beta8",
+      "version": "v1.0.0-beta9",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/logo.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/assets/screenshot_01.png",
@@ -1980,7 +1980,7 @@
       "downloadLinks": [
         {
           "name": "OnionHEN.elf (payload)",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf"
         }
       ],
       "author": "aydencharles",
@@ -2994,7 +2994,7 @@
     {
       "titleId": "HBBLAZE414PS5THEME",
       "title": "PS5 Themes (ps5-theme)",
-      "version": "v1.80",
+      "version": "v2.05",
       "category": "mods",
       "posterUrl": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/docs/screenshots/console-home.jpg",
@@ -3002,12 +3002,20 @@
       "downloadSource": "https://github.com/Blaze414/ps5-theme",
       "downloadLinks": [
         {
+          "name": "Themes-App-1.10-install.zip (app)",
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/Themes-App-1.10-install.zip"
+        },
+        {
           "name": "ps5-theme.elf (payload)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme.elf"
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf"
         },
         {
           "name": "ps5-theme-stop.elf (payload)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme-stop.elf"
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf"
+        },
+        {
+          "name": "PS5ThemesApp-1.10.zip (archive-payload)",
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/PS5ThemesApp-1.10.zip"
         }
       ],
       "author": "Blaze414",
@@ -6322,7 +6330,7 @@
     {
       "titleId": "HBGUMMIBRIPARASITE",
       "title": "Parasite Eve — PS5 Beta",
-      "version": "v1.3.0b",
+      "version": "v1.3.1",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/101441739?s=256&v=4",
       "originalPosterUrl": "https://raw.githubusercontent.com/GUMMIBRI/parasite-eve-ps5/main/docs/images/gameplay.png",
@@ -6330,8 +6338,8 @@
       "downloadSource": "https://github.com/GUMMIBRI/parasite-eve-ps5",
       "downloadLinks": [
         {
-          "name": "Parasite-Eve-PS5-v1.3.0b.zip (app)",
-          "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip"
+          "name": "Parasite-Eve-PS5-v1.3.1.zip (app)",
+          "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip"
         }
       ],
       "author": "GUMMIBRI",
