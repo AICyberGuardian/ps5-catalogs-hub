@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-18T14:54:37Z",
+  "generatedAt": "2026-12-18T19:33:23Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -35,7 +35,7 @@
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
       "items": 1254,
-      "sha256": "3ab5e0f2bd3e7f45af4da8af8d0cde63d2b5955ac19d53696c0642eda9561b45",
+      "sha256": "aa437267ef138f1b2261517e5cc1c79544750cbe8fc74d4741d4def85472b381",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
