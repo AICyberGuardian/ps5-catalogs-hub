@@ -2,16 +2,16 @@
   "name": "AICyberGuardian PS5 Catalogs Hub - Merged (concise single-URL catalogs)",
   "version": "1.0.0",
   "note": "Use ONE of: the individual game feeds in sources-games.json OR games-merged.json. Using both re-ingests the same data. homebrew-merged is a mirror (not a PS5 Library source).",
-  "generatedAt": "2026-12-18T19:33:23Z",
+  "generatedAt": "2026-12-18T23:24:46Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "games-merged",
       "name": "Games merged (exact-URL deduped)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/games-merged.json",
-      "items": 6562,
-      "bytes": 11768179,
-      "sha256": "4f5a071707d22eebcd1e4dd6c049ba9e7ed4b79493cf2e89f017924f2fed6a34",
+      "items": 6566,
+      "bytes": 11779730,
+      "sha256": "83179a08887bff619d4a8c76d92014d0217ca0d85c63193419a37e680f491f4c",
       "consumer": "ps5-library",
       "replaces": [
         "pfs-catalog",
@@ -33,8 +33,8 @@
       "name": "Homebrew merged (one entry per repo)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/homebrew-merged.json",
       "items": 552,
-      "bytes": 412326,
-      "sha256": "59f3a1c1f980f958c87609fadb8aae8ad193b42f1be0ffacb4cafc4c5389b063",
+      "bytes": 412314,
+      "sha256": "9913ca14f984a2967f06e51df1bbe71772471dc1259f1355d7a41bf001460045",
       "consumer": "mirror-only",
       "replaces": [
         "prosperostore",
@@ -49,8 +49,8 @@
       "name": "Payloads merged (Payload Manager format)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/payloads-merged.json",
       "items": 157,
-      "bytes": 93669,
-      "sha256": "b54e12609e7c358847d4fe89e86874273bd7b1a8fafc6b05de124e412b5192e8",
+      "bytes": 93848,
+      "sha256": "4e94a92edf08815866386671e1270112e2696caeacd7ffba3bb2391524687482",
       "consumer": "payload-manager",
       "replaces": [
         "ps5-payloads-atlas",

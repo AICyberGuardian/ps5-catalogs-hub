@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-18T19:33:23Z",
+  "generatedAt": "2026-12-18T23:24:46Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -32,8 +32,8 @@
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1254,
-      "sha256": "aa437267ef138f1b2261517e5cc1c79544750cbe8fc74d4741d4def85472b381",
+      "items": 1258,
+      "sha256": "bcde8e2c1167e2bd2cab57d78c05cde6acf563387124998640bcc713485b2f00",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 298,
-      "sha256": "40a9808da62f25d889ca71f063cc6b4a63b8b4b82d1918e87666e2e125c7f31b",
+      "sha256": "a9c9a5bf73a2ce3f8f6b984ea0b86433eb2785c45661ebccf79fcaa5b6d30f46",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
