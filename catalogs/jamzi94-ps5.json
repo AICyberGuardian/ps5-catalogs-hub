@@ -196,16 +196,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA24249, v1.000.008, 4.xx, EUR\nSize: 50 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/XaCXztl5#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "1348 Ex Voto (v01.000.008) - BP 4.xx - PPSA24249 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/zzoWqMKY#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "1348 Ex Voto (v01.000.008) - BP 4.xx - PPSA24249 - FPKG"
         }
       ],
       "sizeBytes": 53687091200,
@@ -830,16 +832,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30552, v1.100.000, 4.xx, USA\nSize: 970 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/HThBY8-g#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "A Game About Digging A Hole (v01.100) - BP 4.xx - PPSA30552 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/oVqvG42X#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "A Game About Digging A Hole (v01.100) - BP 4.xx - PPSA30552 - FPKG"
         }
       ],
       "sizeBytes": 1017118720,
@@ -2417,16 +2421,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA32559, v2.000.005, 4.xx, 5.xx, EUR\nSize: 13 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/mweRXv8K#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Abyssus Brine Edition (v02.000.005) - BP 4.xx Only + BP 5.xx - PPSA32559 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/dMR5DhhP#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Abyssus Brine Edition (v02.000.005) - BP 4.xx Only + BP 5.xx - PPSA32559 - FPKG"
         }
       ],
       "sizeBytes": 13958643712,
@@ -2513,16 +2519,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA16626, v1.014.000, 4.xx, EUR\nSize: 29 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/vh7s9Bml#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Achilles Legends Untold (v01.014) - BP 4.xx - PPSA16626 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/lKfY3XIb#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Achilles Legends Untold (v01.014) - BP 4.xx - PPSA16626 - FPKG"
         }
       ],
       "sizeBytes": 31138512896,
@@ -2551,16 +2559,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30454, v1.007.000, 4.xx, 5.xx, USA\nSize: 12 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/QwD1aWCM#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Achilles Survivor (v01.007) - BP 4.xx - PPSA30454 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/blgxrjyN#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Achilles Survivor (v01.007) - BP 4.xx - PPSA30454 - FPKG"
         }
       ],
       "sizeBytes": 12884901888,
@@ -3811,16 +3821,18 @@
       "description": "Format: Backport\nTags: PPSA07433, v1.123.867, 4.xx, 6.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[DLC exFAT Dump BP fix]",
           "url": "https://link-vault.org/c/m5TszYxk#AkiraBox",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Age of Wonders 4 (v01.123.867)(All DLCs) - BP 4.xx - PPSA07433 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[DLC FPKG BP 4.xx fix]",
           "url": "https://link-vault.org/c/ifBWaCD3#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Age of Wonders 4 (v01.123.867)(All DLCs) - BP 4.xx - PPSA07433 - FPKG"
         }
       ],
       "sizeBytes": 54760833024,
@@ -3856,16 +3868,18 @@
       "description": "Format: Backport\nTags: PPSA37142, v1.000.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/9fTHjbzM#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Agefield High Rock the School (v01.000) - BP 4.xx - PPSA37142 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/GDuFa5cX#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Agefield High Rock the School (v01.000) - BP 4.xx - PPSA37142 - FPKG"
         }
       ],
       "sizeBytes": 21474836480,
@@ -4975,22 +4989,25 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30391, v1.000.009, 4.xx, 9.xx, EUR\nSize: 13 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/9hI_iNwf#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/o2_k93cr#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/70y_qlsU#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Alien Rogue Incursion Evolved Part One (Deluxe Edition)(v01.000.009) - DLCs (PKG) - PPSA30391 - FPKG + Dump"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/9hI_iNwf#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Alien Rogue Incursion Evolved Part One (Deluxe Edition)(v01.000.009) - BP 4.xx - PPSA30391 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/o2_k93cr#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Alien Rogue Incursion Evolved Part One (Deluxe Edition)(v01.000.009) - BP 4.xx - PPSA30391 - FPKG"
         }
       ],
       "sizeBytes": 62277025792,
@@ -6090,16 +6107,18 @@
       "description": "Format: Backport\nTags: PPSA18126, v1.200.002, 7.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/PZ7ynO6u#AkiraBox",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Ancient Weapon Holly (v01.200.002) - BP 4.xx - PPSA18126 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/Sa3mPXvX#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Ancient Weapon Holly (v01.200.002) - BP 4.xx - PPSA18126 - FPKG"
         }
       ],
       "sizeBytes": 714080256,
@@ -6124,24 +6143,26 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA29043, v01.000.000, USA\nSize: 3.3 GB\nPassword: SuperPSX\nVoices: English\nWorks on 9.xx and higher\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/gk43JKm0#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/nJFBsk-f#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
           "name": "[GAME FPKG PKG APR-EMU Folder USA]",
           "url": "https://link-vault.org/c/Ri5GbTAz",
           "group": "Standard",
           "version": "01.000.000",
           "mirror": "Multihost",
           "fileName": "[SuperPSX]-Anger.Foot-PPSA29043-USA-Game (v01.000.000)-PS5"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/gk43JKm0#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Anger Foot (v01.000) - BP 4.xx - PPSA29043 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/nJFBsk-f#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Anger Foot (v01.000) - BP 4.xx - PPSA29043 - FPKG"
         }
       ],
       "sizeBytes": 16106127360,
@@ -6310,22 +6331,25 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA23559, v2.100.000, 4.xx, EUR\nSize: 130 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/6vd88f2i#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 6.xx]",
-          "url": "https://link-vault.org/c/jWpSSJUL#AkiraBox",
-          "group": "exFAT · Backport 6.xx",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/FwVOwygH#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Anno 117 Pax Romana (Gold Edition)(v02.100) - DLCs (PKG) - PPSA23559 - FPKG + Dump"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/6vd88f2i#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Anno 117 Pax Romana (Gold Edition)(v02.100) - BP 4.xx - PPSA23559 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 6.xx]",
+          "url": "https://link-vault.org/c/jWpSSJUL#AkiraBox",
+          "group": "exFAT · Backport 6.xx",
+          "mirror": "Akia",
+          "fileName": "Anno 117 Pax Romana (Gold Edition)(v02.100) - BP 4.xx - PPSA23559 - FPKG"
         }
       ],
       "sizeBytes": 139586437120,
@@ -6570,16 +6594,18 @@
       "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/re5F5J9I#AkiraBox",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "ANOMALITH Deluxe Edition (v01.001) - BP 4.xx - PPSA29381 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/WLk7Jele#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "ANOMALITH Deluxe Edition (v01.001) - BP 4.xx - PPSA29381 - FPKG"
         }
       ],
       "sizeBytes": 21474836480,
@@ -7228,16 +7254,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA13446, v1.003.000, 4.xx, USA\nSize: 24 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/ZEF1DhvA#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Aphelion (v01.003) - BP 4.xx - PPSA13446 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/JOZKZrf0#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Aphelion (v01.003) - BP 4.xx - PPSA13446 - FPKG"
         }
       ],
       "sizeBytes": 55834574848,
@@ -15163,9 +15191,27 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/nrrph9im59cx",
+          "url": "https://akirabox.com/LJlGnWOAVm15/file",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/1Uh2ipiv9q",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://filekeeper.net/3hfvafqkpr1m",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/raxfki3lzc7r",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[#01 GAME PKG EUR]",
@@ -16149,16 +16195,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA26136, v2.001.000, 4.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/Bz-OzfkJ#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Avowed (v01.000.015) - BP 4.xx - PPSA26136 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/zEjRDSHp#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Avowed (v01.000.015) - BP 4.xx - PPSA26136 - FPKG"
         }
       ],
       "sizeBytes": 120259084288,
@@ -17049,7 +17097,7 @@
         "RAR"
       ],
       "sizeBytes": 140660178944,
-      "_enrichedAt": "2026-12-03T05:12:32.479412+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.088192+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "baldurs-gate-3",
@@ -20321,16 +20369,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA23767, v1.000.008, 4.xx, EUR\nSize: 2 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/FxuGaJ8v#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Bionic Bay (v01.000.008) - BP 4.xx - PPSA23767 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/8SF1itpV#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Bionic Bay (v01.000.008) - BP 4.xx - PPSA23767 - FPKG"
         }
       ],
       "sizeBytes": 2147483648,
@@ -24946,16 +24996,11 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA28769, v1.001.393, 4.xx, EUR\nSize: 12 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/U9XCGO4I#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/SMdcCzZj#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Cairn (Deluxe Edition)(v01.001.393) - DLCs (PKG) - PPSA28769 - FPKG + Dump"
         },
         {
           "name": "[FIX exFAT Dump BP]",
@@ -24963,6 +25008,13 @@
           "group": "exFAT · Dump",
           "mirror": "Data",
           "fileName": "Cairn (Deluxe Edition)(v01.001.393) - BP 4.xx - PPSA28769 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/U9XCGO4I#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Cairn (Deluxe Edition)(v01.001.393) - BP 4.xx - PPSA28769 - FPKG"
         }
       ],
       "sizeBytes": 12884901888,
@@ -25951,16 +26003,18 @@
       "description": "Format: FPKG · exFAT · Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[DLC exFAT Dump BP fix]",
           "url": "https://link-vault.org/c/VUXpZ_j1#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Call of Duty Modern Warfare 3 (v01.004)(All DLCs) - BP 4.xx - PPSA24263 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[DLC FPKG BP 4.xx fix]",
           "url": "https://link-vault.org/c/S6I38kP5#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Call of Duty Modern Warfare 3 (v01.004)(All DLCs) - BP 4.xx - PPSA24263 - FPKG"
         },
         {
           "name": "[DLC FPKG PKG APR-EMU Folder BP fix]",
@@ -26904,12 +26958,6 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA22728, v1.000.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/lP_jmXuP#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
           "name": "[UPD FPKG PKG Folder 14 Go v1.000.000]",
           "url": "https://vikingfile.com/f/kl3VZIJAz9#CAPTAIN",
           "group": "Standard",
@@ -26936,6 +26984,13 @@
           "mirror": "Akia",
           "fileName": "CAPTAIN TSUBASA 2 WORLD FIGHTERS (Ultimate Edition)(v01.000.005) - DLCs (PKG) - PPSA22728 - FPKG + Dump",
           "sizeBytes": 87671019929
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/lP_jmXuP#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "CAPTAIN TSUBASA 2 WORLD FIGHTERS (Ultimate Edition)(v01.000.005) - BP 4.xx - PPSA22728 - Dump"
         },
         {
           "name": "[FIX FPKG BP 4.xx]",
@@ -27143,16 +27198,18 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA25972, v01.043, EUR\nSize: 35 GB\nPassword: SuperPSX\nVoices: English\nWorks on 13.xx to 10.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/a90AzG54#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "CarX Street (v01.000.029) - BP 4.xx - PPSA25972 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/Phy3daOX#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "CarX Street (v01.000.029) - BP 4.xx - PPSA25972 - FPKG"
         },
         {
           "name": "[FIX FPKG PKG APR-EMU Folder 19 Go EUR]",
@@ -28246,18 +28303,6 @@
       "description": "Format: FPKG · FFPKG · Backport\nTags: PPSA17599, v01.400, 12.xx – 11.xx, EUR\nSize: 62 GB\nPassword: SuperPSX\nFW Compat: 12.xx – 11.xx\nVoices: English, French (France)\nWorking 12.xx – 11.xx – 10.xx – 9.xxBackport 8.xx – 7.xx – 6.xx – 5.xx – 4.xx – 3.xx – 2.xx (Copy all files to folder game)\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/4UrZuRUO#AkiraBox",
-          "group": "exFAT · Dump",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/kWjIGRR2#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
           "name": "[GAME exFAT 72 Go EUR v1.500.300]",
           "url": "https://akirabox.com/0KezkANxjmD1/file",
           "group": "exFAT",
@@ -28715,10 +28760,11 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/EzwJm2Ye#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Clair Obscur Expedition 33 (Deluxe Edition)(v01.500.600) - DLCs (PKG) - PPSA17599 - FPKG + Dump"
         },
         {
           "name": "[DLC PKG EUR v1.500.300]",
@@ -28803,6 +28849,20 @@
           "editionId": "PPSA17599",
           "fileName": "[DLPSGAME.COM]-Clair Obscur Expedition 33 DLC.rar",
           "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/4UrZuRUO#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia",
+          "fileName": "Clair Obscur Expedition 33 (Deluxe Edition)(v01.500.600) - BP 4.xx - PPSA17599 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/kWjIGRR2#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Clair Obscur Expedition 33 (Deluxe Edition)(v01.500.600) - BP 4.xx - PPSA17599 - FPKG"
         },
         {
           "name": "[FIX BP 8.xx 44 Mo EUR v01.400]",
@@ -29274,18 +29334,6 @@
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA25642, v1.005.000, 4.xx, 5.xx, EUR\nSize: 97 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/DvSmmh-V#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 5.xx]",
-          "url": "https://link-vault.org/c/uBJ4bPFv#AkiraBox",
-          "group": "exFAT · Backport 5.xx",
-          "mirror": "Akia"
-        },
-        {
           "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/VQOyfu8P#DataNodes",
           "group": "exFAT · DLC",
@@ -29299,6 +29347,20 @@
           "version": "01.000",
           "mirror": "Akia",
           "fileName": "Clive Barkers Hellraiser Revival (Deluxe Edition)(v01.005) - DLCs (PKG) - PPSA25642 - FPKG + Dump"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/DvSmmh-V#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Clive Barkers Hellraiser Revival (Deluxe Edition)(v01.005) - BP 4.xx - PPSA25642 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 5.xx]",
+          "url": "https://link-vault.org/c/uBJ4bPFv#AkiraBox",
+          "group": "exFAT · Backport 5.xx",
+          "mirror": "Akia",
+          "fileName": "Clive Barkers Hellraiser Revival (Deluxe Edition)(v01.005) - BP 4.xx - PPSA25642 - FPKG"
         }
       ],
       "sizeBytes": 104152956928,
@@ -38853,6 +38915,12 @@
           "mirror": "Akia"
         },
         {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/wwt22u6ycT",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME exFAT BP 4.xx USA]",
           "url": "https://buzzheavier.com/k771uobz5dkl",
           "group": "exFAT · Backport 4.xx",
@@ -38964,6 +39032,12 @@
           "fileName": "DLC_Psykzhack.rar",
           "sizeBytes": 824064,
           "mirror": "Akia"
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://vikingfile.com/f/fp8UM6vz9P",
+          "group": "exFAT · DLC",
+          "mirror": "Viki"
         },
         {
           "name": "[DLC FPKG PKG 1 Mo USA]",
@@ -40830,6 +40904,12 @@
           "fileName": "PPSA01670.exfat",
           "sizeBytes": 77395310673,
           "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://vikingfile.com/f/zmdHhtGsWO",
+          "group": "exFAT",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT 72 Go]",
@@ -49645,6 +49725,12 @@
           "mirror": "Akia"
         },
         {
+          "name": "[GAME exFAT]",
+          "url": "https://vikingfile.com/f/FsPFEuqPjp",
+          "group": "exFAT",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME exFAT 79 Go USA]",
           "url": "https://datanodes.to/26w9yvhheume",
           "group": "exFAT",
@@ -56490,15 +56576,9 @@
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/xj024ppcyjni",
+          "url": "https://vikingfile.com/f/rkEjlTYtBu",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/9oh5if0dzuek",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP EUR v1.000]",
@@ -61358,51 +61438,15 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://datanodes.to/cdstxasfxx3z",
+          "url": "https://akirabox.com/rk9zKW1wyz0l/file",
           "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://filekeeper.net/9molr4f65p9q",
-          "group": "exFAT · Dump",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://datavaults.co/w6wp9dwciny2",
-          "group": "exFAT · Dump",
-          "mirror": "Vault"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://akirabox.com/9QWmpAr7L3EB/file",
-          "group": "exFAT · Backport 4.xx",
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/MQOHVfDwMx",
-          "group": "exFAT · Backport 4.xx",
+          "name": "[GAME exFAT Dump]",
+          "url": "https://vikingfile.com/f/4bsjoMRrxp",
+          "group": "exFAT · Dump",
           "mirror": "Viki"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/xk905zjezp5g",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://filekeeper.net/9jnmq8g8wh8o",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[#01 GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/xf2bqbiefu3e",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
         },
         {
           "name": "[GAME exFAT BP 4.xx 76 Go]",
@@ -61437,7 +61481,7 @@
           "mirror": "Filek"
         },
         {
-          "name": "[#02 GAME exFAT BP 4.xx]",
+          "name": "[#01 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/160fyetpz3wy",
           "group": "exFAT · Backport 4.xx",
           "fileName": "PPSA24662 exfat",
@@ -61476,7 +61520,7 @@
           "sizeBytes": 71725953843
         },
         {
-          "name": "[#03 GAME exFAT BP 4.xx]",
+          "name": "[#02 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/z1f4anuzbu73",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Vault",
@@ -74382,7 +74426,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:32.479440+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.088199+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -76212,7 +76256,7 @@
       "fileFormat": [
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:32.341887+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.710858+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT"
     },
@@ -80286,7 +80330,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:32.909172+00:00",
+      "_enrichedAt": "2026-12-19T04:05:00.426341+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · APR-EMU · Backport"
     },
@@ -83446,6 +83490,12 @@
           "mirror": "Akia",
           "fileName": "PPSA17905.7z",
           "sizeBytes": 124543314165
+        },
+        {
+          "name": "[GAME exFAT BP]",
+          "url": "https://vikingfile.com/f/ytlAdbExPm",
+          "group": "exFAT · Backport",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 116 Go]",
@@ -100889,6 +100939,12 @@
           "sizeBytes": 27992449351
         },
         {
+          "name": "[GAME exFAT BP]",
+          "url": "https://vikingfile.com/f/XkiG2vMkBp",
+          "group": "exFAT · Backport",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME PKG USA]",
           "url": "https://vikingfile.com/f/2hlmuAlxRy",
           "group": "Standard",
@@ -100929,6 +100985,12 @@
           "mirror": "Akia",
           "fileName": "All_6DLCs_Pkykzhack.rar",
           "sizeBytes": 5788139
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://vikingfile.com/f/Sx06PutuWZ",
+          "group": "exFAT · DLC",
+          "mirror": "Viki"
         },
         {
           "name": "[FIX BP 39 Mo USA]",
@@ -123267,12 +123329,6 @@
           "sizeBytes": 33264521707
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/89suBBgK5i",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT BP 4.xx 31 Go]",
           "url": "https://datanodes.to/cljk2miv2ylt",
           "group": "exFAT · Backport 4.xx",
@@ -134491,7 +134547,7 @@
         "exFAT",
         "FPKG"
       ],
-      "_enrichedAt": "2026-11-17T05:12:23.678391+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.088108+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "persona-5-royal",
@@ -135061,6 +135117,51 @@
       "_igdbEnrichedAt": "2026-06-28T21:56:11.962190+00:00",
       "_igdbMatched": true,
       "formatLabel": "exFAT · PKG · Backport"
+    },
+    {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero Deluxe Edition",
+      "version": "01.304",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Phantom_Blade_Zero_DE.avif",
+      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/2AzgkPtz#VikingFile",
+          "group": "exFAT · Dump",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/TV-kes9v#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 134217728000,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Backport"
+      ],
+      "fileFormat": [
+        "Backport"
+      ],
+      "_enrichedAt": "2026-12-19T04:04:57.088073+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "phantom-blade-zero",
+        "rawgName": "Phantom Blade Zero",
+        "rating": 3.95,
+        "metacritic": null,
+        "released": "2026-10-29",
+        "genres": [
+          "Adventure",
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/25f/25f536a977488f12ef8a6d013e50fda1.jpg"
+      },
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA13794",
@@ -136974,6 +137075,12 @@
           "mirror": "Viki"
         },
         {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://akirabox.com/0rpmvpBYgzRg/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
+        {
           "name": "[#01 GAME exFAT BP 4.xx]",
           "url": "https://vikingfile.com/f/ioWcEGvGTO",
           "group": "exFAT · Backport 4.xx",
@@ -137340,7 +137447,7 @@
       "fileFormat": [
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:32.444963+00:00",
+      "_enrichedAt": "2026-12-19T04:05:01.378082+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT"
     },
@@ -137518,7 +137625,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:32.909201+00:00",
+      "_enrichedAt": "2026-12-19T04:05:01.378106+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -139043,16 +139150,18 @@
       "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/Oq3vNGPW#AkiraBox",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Project Songbird (v02.000) - BP 4.xx - PPSA32313 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/Puu98DPA#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Project Songbird (v02.000) - BP 4.xx - PPSA32313 - FPKG"
         }
       ],
       "sizeBytes": 8589934592,
@@ -139212,18 +139321,34 @@
       "title": "Pure Pool Pro",
       "version": "01.011.000",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/9-ffg.jpg",
-      "description": "Tags: PPSA28502, v1.011.000",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Pure_Pool_Pro.avif",
+      "description": "Format: Backport\nTags: PPSA28502, v1.011.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/JhZIYois#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/tCTAcLrg#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 51539607552,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "PS5"
+        "Backport"
       ],
       "fileFormat": [
+        "Backport",
         "unknown"
       ],
       "_enrichedAt": "2026-12-15T04:04:30.313072+00:00",
-      "_rawgMatched": false
+      "_rawgMatched": false,
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA10609",
@@ -149837,7 +149962,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.313877+00:00",
+      "_enrichedAt": "2026-12-19T04:05:01.378114+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport"
     },
@@ -154618,16 +154743,18 @@
       "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/KobN9-dD#AkiraBox",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Scholars Mate (v01.000) - BP 4.xx - PPSA25391 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/Pn6Z5UXJ#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Scholars Mate (v01.000) - BP 4.xx - PPSA25391 - FPKG"
         }
       ],
       "sizeBytes": 9663676416,
@@ -157957,7 +158084,7 @@
         "Backport 4.xx",
         "exFAT"
       ],
-      "_enrichedAt": "2026-11-17T05:12:23.678437+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.088141+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "ship-of-fools-2",
@@ -173412,7 +173539,7 @@
         "Backport",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.675257+00:00",
+      "_enrichedAt": "2026-12-19T04:05:02.313643+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:56:52.001377+00:00",
       "_igdbMatched": true,
@@ -174296,7 +174423,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.675281+00:00",
+      "_enrichedAt": "2026-12-19T04:05:02.313669+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "street-outlaws-2-winner-takes-all",
@@ -174399,7 +174526,7 @@
         "Backport 4.xx",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.676914+00:00",
+      "_enrichedAt": "2026-12-19T04:05:02.869888+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · Backport"
     },
@@ -174947,7 +175074,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.782578+00:00",
+      "_enrichedAt": "2026-12-19T04:05:02.869911+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -175707,7 +175834,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:33.845117+00:00",
+      "_enrichedAt": "2026-12-19T04:05:03.372382+00:00",
       "_rawgMatched": false
     },
     {
@@ -175807,7 +175934,7 @@
         "APR-EMU",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.287037+00:00",
+      "_enrichedAt": "2026-12-19T04:05:04.181186+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "summer-sports-games-athletics",
@@ -176000,7 +176127,7 @@
         "Backport 4.xx",
         "ZIP"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.391596+00:00",
+      "_enrichedAt": "2026-12-19T04:05:04.227509+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "super-bomberman-r-2",
@@ -176115,7 +176242,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.667203+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.615130+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:56:54.310524+00:00",
       "_igdbMatched": true,
@@ -176220,7 +176347,7 @@
         "RAR",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.667228+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.615153+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "super-crazy-rhythm-castle",
@@ -176402,7 +176529,7 @@
         "APR-EMU",
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.823934+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.615160+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -176668,7 +176795,7 @@
       "fileFormat": [
         "FPKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.823965+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.615166+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG"
     },
@@ -176725,7 +176852,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:34.823972+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.615171+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "super-sami-roll",
@@ -176855,7 +176982,7 @@
         "exFAT",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:35.074247+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.812117+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "super-woden-gp",
@@ -177038,7 +177165,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:35.074278+00:00",
+      "_enrichedAt": "2026-12-19T04:05:05.812139+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "superliminal",
@@ -177139,7 +177266,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:35.180322+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469659+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -177359,7 +177486,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:35.485834+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469680+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:56:56.929862+00:00",
       "_igdbMatched": true,
@@ -177564,7 +177691,7 @@
         "ZIP",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:35.671094+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469687+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "sword-art-online-last-recollection",
@@ -178718,7 +178845,7 @@
         "ZIP",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:42.735948+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469692+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "system-of-souls",
@@ -179434,7 +179561,7 @@
         "RAR"
       ],
       "sizeBytes": 7516192768,
-      "_enrichedAt": "2026-12-03T05:12:42.735981+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469696+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "taiko-no-tatsujin-drumnfun",
@@ -179619,7 +179746,7 @@
         "PKG"
       ],
       "sizeBytes": 94489280512,
-      "_enrichedAt": "2026-12-03T05:12:42.735988+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.469701+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "taiko-no-tatsujin-rhythm-festival",
@@ -180106,7 +180233,7 @@
         "RAR"
       ],
       "sizeBytes": 10737418240,
-      "_enrichedAt": "2026-12-03T05:12:42.735995+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.652836+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport 4.xx"
     },
@@ -180256,7 +180383,7 @@
       "fileFormat": [
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:42.736002+00:00",
+      "_enrichedAt": "2026-12-19T04:05:07.861038+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT"
     },
@@ -180428,7 +180555,7 @@
         "RAR"
       ],
       "sizeBytes": 13958643712,
-      "_enrichedAt": "2026-12-03T05:12:42.736008+00:00",
+      "_enrichedAt": "2026-12-19T04:05:08.409293+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport 4.xx"
     },
@@ -180467,7 +180594,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:44.143527+00:00",
+      "_enrichedAt": "2026-12-19T04:05:08.409317+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -180623,7 +180750,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:44.712994+00:00",
+      "_enrichedAt": "2026-12-19T04:05:08.409324+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport"
     },
@@ -180755,7 +180882,7 @@
         "exFAT",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:44.942969+00:00",
+      "_enrichedAt": "2026-12-19T04:05:08.441391+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tape-unveil-the-memories",
@@ -180897,7 +181024,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:45.924806+00:00",
+      "_enrichedAt": "2026-12-19T04:05:08.642918+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · Folder · Backport"
     },
@@ -181071,7 +181198,7 @@
         "Backport 5.xx"
       ],
       "sizeBytes": 91268055040,
-      "_enrichedAt": "2026-12-03T05:12:47.932057+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.053443+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "taxi-life-a-city-driving-simulator",
@@ -181123,7 +181250,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:48.214341+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.301406+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -181563,7 +181690,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075107+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.304980+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-m",
@@ -181595,7 +181722,7 @@
         "RAR"
       ],
       "sizeBytes": 27917287424,
-      "_enrichedAt": "2026-12-03T05:12:53.075130+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.318305+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "teenage-mutant-ninja-turtles-mutants-unleashed",
@@ -181808,7 +181935,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075136+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.539262+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:01.742938+00:00",
       "_igdbMatched": true,
@@ -182221,7 +182348,7 @@
         "Backport 4.xx",
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075141+00:00",
+      "_enrichedAt": "2026-12-19T04:05:09.819077+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -182240,7 +182367,7 @@
       "fileFormat": [
         "FPKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075145+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.056176+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG"
     },
@@ -182904,7 +183031,7 @@
         "Backport 4.xx",
         "exFAT"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075149+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.056201+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -182967,7 +183094,7 @@
         "RAR"
       ],
       "sizeBytes": 85899345920,
-      "_enrichedAt": "2026-12-03T05:12:53.075152+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.056209+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -183013,7 +183140,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075156+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.692956+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport 4.xx"
     },
@@ -183454,7 +183581,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075160+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.692983+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -183634,7 +183761,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075164+00:00",
+      "_enrichedAt": "2026-12-19T04:05:10.692990+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tetris-effect-connected",
@@ -183816,7 +183943,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.075167+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.129159+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -183912,7 +184039,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.284287+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.129180+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tevi",
@@ -184108,7 +184235,7 @@
         "unknown"
       ],
       "sizeBytes": 31138512896,
-      "_enrichedAt": "2026-12-03T05:12:53.466186+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.307351+00:00",
       "_rawgMatched": false
     },
     {
@@ -184650,7 +184777,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:53.618360+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.307375+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-last-flame",
@@ -185350,7 +185477,7 @@
         "PKG",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.015171+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.326306+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-caligula-effect-2",
@@ -185617,7 +185744,7 @@
         "PKG",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.015199+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.655446+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "god-of-rock",
@@ -186911,7 +187038,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.015205+00:00",
+      "_enrichedAt": "2026-12-19T04:05:11.810109+00:00",
       "_rawgMatched": false
     },
     {
@@ -186929,7 +187056,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.015210+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.068655+00:00",
       "_rawgMatched": false
     },
     {
@@ -187527,7 +187654,7 @@
         "exFAT",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.147154+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.068676+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-dungeon-of-naheulbeuk-the-amulet-of-chaos",
@@ -187598,7 +187725,7 @@
         "RAR"
       ],
       "sizeBytes": 1374389534,
-      "_enrichedAt": "2026-12-03T05:12:55.775523+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.542899+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG"
     },
@@ -188993,7 +189120,7 @@
         "RAR",
         "ZIP"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.984375+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.542923+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "mighty-no-9",
@@ -189764,7 +189891,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.984418+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.610163+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -189846,7 +189973,7 @@
         "Backport 4.xx",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:12:55.984424+00:00",
+      "_enrichedAt": "2026-12-19T04:05:12.840204+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-house-of-the-dead-2-remake-2",
@@ -189966,7 +190093,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:56.330962+00:00",
+      "_enrichedAt": "2026-12-19T04:05:13.139482+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-house-of-the-dead-remake-2",
@@ -190069,7 +190196,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:56.983801+00:00",
+      "_enrichedAt": "2026-12-19T04:05:13.378816+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:07.915961+00:00",
       "_igdbMatched": true,
@@ -190356,7 +190483,7 @@
         "unknown"
       ],
       "sizeBytes": 3221225472,
-      "_enrichedAt": "2026-12-03T05:12:56.983826+00:00",
+      "_enrichedAt": "2026-12-19T04:05:13.542309+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-karate-kid-street-rumble",
@@ -190397,7 +190524,7 @@
         "PKG"
       ],
       "sizeBytes": 524288000,
-      "_enrichedAt": "2026-12-03T05:12:56.983832+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.489006+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -190884,7 +191011,7 @@
         "PKG"
       ],
       "sizeBytes": 7516192768,
-      "_enrichedAt": "2026-12-03T05:12:56.983836+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.489031+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-last-faith",
@@ -191973,21 +192100,37 @@
     },
     {
       "titleId": "PPSA36136",
-      "title": "The Legend of Heroes Trails From Zero",
+      "title": "The Legend of Heroes Trails from Zero",
       "version": "01.005.005",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/11/6-css-1.jpg",
-      "description": "Tags: PPSA36136, v1.005.005",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_from_Zero.avif",
+      "description": "Format: Backport\nTags: PPSA36136, v1.005.005\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/B3g5gGvi#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/nXjGIOrY#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 4294967296,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "PS5"
+        "Backport"
       ],
       "fileFormat": [
+        "Backport",
         "unknown"
       ],
       "_enrichedAt": "2026-12-17T04:06:24.482638+00:00",
-      "_rawgMatched": false
+      "_rawgMatched": false,
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA11307",
@@ -192405,7 +192548,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:56.983842+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.489037+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-light-brigade",
@@ -192459,7 +192602,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:57.952320+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.489043+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -193356,7 +193499,7 @@
         "exFAT",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:58.740649+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.489049+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:13.321415+00:00",
       "_igdbMatched": true,
@@ -193433,7 +193576,7 @@
         "Backport 4.xx"
       ],
       "sizeBytes": 1073741824,
-      "_enrichedAt": "2026-12-03T05:12:58.740682+00:00",
+      "_enrichedAt": "2026-12-19T04:05:14.704766+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-messenger-2018",
@@ -193741,7 +193884,7 @@
         "unknown"
       ],
       "sizeBytes": 1267015352,
-      "_enrichedAt": "2026-12-03T05:12:58.740689+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.001239+00:00",
       "_rawgMatched": false
     },
     {
@@ -193786,7 +193929,7 @@
         "PKG",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:12:58.740695+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.001260+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport"
     },
@@ -193920,7 +194063,7 @@
         "RAR",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:12:58.844446+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.001266+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-oregon-trail-1971",
@@ -193956,7 +194099,7 @@
         "RAR"
       ],
       "sizeBytes": 4294967296,
-      "_enrichedAt": "2026-12-03T05:12:59.013177+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.026988+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-oregon-trail-1971",
@@ -194131,7 +194274,7 @@
         "ZIP",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:12:59.539220+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.143625+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-outer-worlds-2",
@@ -194749,7 +194892,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:12:59.539254+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.233443+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-persistence-enhanced",
@@ -194811,7 +194954,7 @@
         "exFAT",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:12:59.539263+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.532470+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT"
     },
@@ -195612,7 +195755,7 @@
         "PKG",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.054144+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.584917+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport"
     },
@@ -195808,7 +195951,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.141654+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.795118+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-riftbreaker",
@@ -195863,12 +196006,12 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-17T05:12:23.678490+00:00",
+      "_enrichedAt": "2026-12-19T04:04:57.088169+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "the-rogue-prince-of-persia",
         "rawgName": "The Rogue Prince of Persia",
-        "rating": 3.31,
+        "rating": 3.33,
         "metacritic": null,
         "released": "2025-08-20",
         "genres": [
@@ -196374,7 +196517,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.141682+00:00",
+      "_enrichedAt": "2026-12-19T04:05:16.795142+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-smurfs-2-the-prisoner-of-the-green-stone",
@@ -196443,7 +196586,7 @@
         "exFAT",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.219777+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.066722+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -196717,7 +196860,7 @@
         "RAR"
       ],
       "sizeBytes": 10007273799,
-      "_enrichedAt": "2026-12-03T05:13:00.741580+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.189262+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-tale-of-onogoro",
@@ -198639,7 +198782,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.741602+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.409201+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tides-of-tomorrow",
@@ -198769,7 +198912,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.741608+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.418628+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport"
     },
@@ -198954,7 +199097,7 @@
         "PKG"
       ],
       "sizeBytes": 20401094656,
-      "_enrichedAt": "2026-12-03T05:13:00.794590+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.589145+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "insanitys-blade",
@@ -198987,7 +199130,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:00.985507+00:00",
+      "_enrichedAt": "2026-12-19T04:05:17.847672+00:00",
       "_rawgMatched": false
     },
     {
@@ -199005,7 +199148,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:01.128428+00:00",
+      "_enrichedAt": "2026-12-19T04:05:18.095885+00:00",
       "_rawgMatched": false
     },
     {
@@ -199023,7 +199166,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:01.128453+00:00",
+      "_enrichedAt": "2026-12-19T04:05:18.344242+00:00",
       "_rawgMatched": false
     },
     {
@@ -199710,7 +199853,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:01.144867+00:00",
+      "_enrichedAt": "2026-12-19T04:05:18.699615+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tokyo-xtreme-racer",
@@ -200101,7 +200244,7 @@
       "fileFormat": [
         "FPKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:01.353432+00:00",
+      "_enrichedAt": "2026-12-19T04:05:18.699636+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG"
     },
@@ -200226,7 +200369,7 @@
         "unknown"
       ],
       "sizeBytes": 5368709120,
-      "_enrichedAt": "2026-12-03T05:13:01.544447+00:00",
+      "_enrichedAt": "2026-12-19T04:05:19.172519+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tomba-2",
@@ -200354,7 +200497,7 @@
         "unknown"
       ],
       "sizeBytes": 84825604096,
-      "_enrichedAt": "2026-12-03T05:13:02.198460+00:00",
+      "_enrichedAt": "2026-12-19T04:05:19.172541+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "jade-empire-special-edition",
@@ -200954,7 +201097,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.198487+00:00",
+      "_enrichedAt": "2026-12-19T04:05:19.380144+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "topspin-2k25",
@@ -201375,7 +201518,7 @@
         "Backport 4.xx",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.198495+00:00",
+      "_enrichedAt": "2026-12-19T04:05:19.380168+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "total-chaos-2",
@@ -201569,7 +201712,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.452663+00:00",
+      "_enrichedAt": "2026-12-19T04:05:19.695776+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport"
     },
@@ -201678,7 +201821,7 @@
         "Backport",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.452690+00:00",
+      "_enrichedAt": "2026-12-19T04:05:20.395651+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · Backport"
     },
@@ -201891,7 +202034,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.955493+00:00",
+      "_enrichedAt": "2026-12-19T04:05:20.395671+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tour-de-france-2024",
@@ -202063,7 +202206,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:02.955525+00:00",
+      "_enrichedAt": "2026-12-19T04:05:20.395677+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tour-de-france-2025",
@@ -202282,7 +202425,7 @@
         "PKG",
         "APR-EMU"
       ],
-      "_enrichedAt": "2026-12-03T05:13:03.145992+00:00",
+      "_enrichedAt": "2026-12-19T04:05:20.567330+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tourist-bus-simulator",
@@ -202324,7 +202467,7 @@
         "PKG"
       ],
       "sizeBytes": 7838315315,
-      "_enrichedAt": "2026-12-03T05:13:03.363004+00:00",
+      "_enrichedAt": "2026-12-19T04:05:21.053767+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -202343,7 +202486,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:03.544703+00:00",
+      "_enrichedAt": "2026-12-19T04:05:21.053791+00:00",
       "_rawgMatched": false
     },
     {
@@ -202429,7 +202572,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-03T05:13:04.243323+00:00",
+      "_enrichedAt": "2026-12-19T04:05:21.602724+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -202448,7 +202591,7 @@
       "fileFormat": [
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:04.243348+00:00",
+      "_enrichedAt": "2026-12-19T04:05:21.602744+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport 4.xx"
     },
@@ -202860,7 +203003,7 @@
         "PKG"
       ],
       "sizeBytes": 24696061952,
-      "_enrichedAt": "2026-12-03T05:13:04.508108+00:00",
+      "_enrichedAt": "2026-12-19T04:05:21.602751+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "train-life-a-railway-simulator",
@@ -203009,7 +203152,7 @@
         "PKG"
       ],
       "sizeBytes": 408021893120,
-      "_enrichedAt": "2026-12-03T05:13:04.693656+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.143915+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "anarchy-rush-hour",
@@ -203195,7 +203338,7 @@
         "RAR"
       ],
       "sizeBytes": 71940702208,
-      "_enrichedAt": "2026-12-03T05:13:04.693683+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.143937+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:27.560298+00:00",
       "_igdbMatched": true,
@@ -203291,7 +203434,7 @@
         "Folder",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:04.858350+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.325118+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "train-sim-world-3",
@@ -203592,7 +203735,7 @@
         "RAR"
       ],
       "sizeBytes": 226559524864,
-      "_enrichedAt": "2026-12-03T05:13:05.141228+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.325139+00:00",
       "_rawgMatched": false,
       "formatLabel": "Folder · PKG · Backport 4.xx"
     },
@@ -203817,7 +203960,7 @@
         "RAR"
       ],
       "sizeBytes": 220117073920,
-      "_enrichedAt": "2026-12-03T05:13:05.339928+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.543034+00:00",
       "_rawgMatched": false,
       "formatLabel": "Folder · PKG · Backport 4.xx"
     },
@@ -204059,7 +204202,7 @@
         "RAR"
       ],
       "sizeBytes": 236223201280,
-      "_enrichedAt": "2026-12-03T05:13:05.360728+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.629536+00:00",
       "_rawgMatched": false,
       "formatLabel": "Folder · PKG · Backport 4.xx"
     },
@@ -204235,7 +204378,7 @@
         "PKG",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:05.564261+00:00",
+      "_enrichedAt": "2026-12-19T04:05:22.827511+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "on-rusty-trails",
@@ -204441,7 +204584,7 @@
         "ZIP",
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:05.659992+00:00",
+      "_enrichedAt": "2026-12-19T04:05:23.750289+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "transformers-earthspark-expedition",
@@ -204484,7 +204627,7 @@
         "PKG"
       ],
       "sizeBytes": 27917287424,
-      "_enrichedAt": "2026-12-03T05:13:05.857208+00:00",
+      "_enrichedAt": "2026-12-19T04:05:23.750309+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -204865,7 +205008,7 @@
         "Backport",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:06.843217+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.127418+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:27.560331+00:00",
       "_igdbMatched": true,
@@ -205006,7 +205149,7 @@
         "Backport 5.xx"
       ],
       "sizeBytes": 27917287424,
-      "_enrichedAt": "2026-12-03T05:13:06.843241+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.127441+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "trepang2",
@@ -205116,7 +205259,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:06.843247+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.127449+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport"
     },
@@ -205649,7 +205792,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:07.511721+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.361300+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "tropico-6",
@@ -205741,7 +205884,7 @@
         "PKG"
       ],
       "sizeBytes": 16106127360,
-      "_enrichedAt": "2026-12-03T05:13:07.511743+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.403813+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -205823,7 +205966,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:07.511748+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.403835+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:27.560354+00:00",
       "_igdbMatched": true,
@@ -205903,7 +206046,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-03T05:13:07.875188+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.743125+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -206196,7 +206339,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:08.001418+00:00",
+      "_enrichedAt": "2026-12-19T04:05:24.948658+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:27.560350+00:00",
       "_igdbMatched": true,
@@ -206217,7 +206360,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:08.001442+00:00",
+      "_enrichedAt": "2026-12-19T04:05:25.456390+00:00",
       "_rawgMatched": false
     },
     {
@@ -206235,7 +206378,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:08.001447+00:00",
+      "_enrichedAt": "2026-12-19T04:05:25.456418+00:00",
       "_rawgMatched": false
     },
     {
@@ -206253,7 +206396,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:08.865240+00:00",
+      "_enrichedAt": "2026-12-19T04:05:25.456426+00:00",
       "_rawgMatched": false
     },
     {
@@ -206271,7 +206414,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:10.105370+00:00",
+      "_enrichedAt": "2026-12-19T04:05:25.756856+00:00",
       "_rawgMatched": false
     },
     {
@@ -206384,7 +206527,7 @@
         "RAR",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:10.246905+00:00",
+      "_enrichedAt": "2026-12-19T04:05:25.756889+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "two-point-museum",
@@ -206618,7 +206761,7 @@
         "PKG"
       ],
       "sizeBytes": 75161927680,
-      "_enrichedAt": "2026-12-03T05:13:10.246932+00:00",
+      "_enrichedAt": "2026-12-19T04:05:26.493955+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG · APR-EMU"
     },
@@ -206637,7 +206780,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:10.246938+00:00",
+      "_enrichedAt": "2026-12-19T04:05:26.493976+00:00",
       "_rawgMatched": false
     },
     {
@@ -207562,7 +207705,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:10.885275+00:00",
+      "_enrichedAt": "2026-12-19T04:05:26.888336+00:00",
       "_rawgMatched": false
     },
     {
@@ -208972,7 +209115,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:11.440047+00:00",
+      "_enrichedAt": "2026-12-19T04:05:26.888357+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -209009,7 +209152,7 @@
       "fileFormat": [
         "Backport 5.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:11.440073+00:00",
+      "_enrichedAt": "2026-12-19T04:05:27.131988+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport 5.xx"
     },
@@ -209388,7 +209531,7 @@
         "exFAT",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:12.158104+00:00",
+      "_enrichedAt": "2026-12-19T04:05:27.132011+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "valthirian-arc-hero-school-story-2",
@@ -209432,7 +209575,7 @@
         "PKG"
       ],
       "sizeBytes": 629145600,
-      "_enrichedAt": "2026-12-03T05:13:13.473005+00:00",
+      "_enrichedAt": "2026-12-19T04:05:27.132019+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -209479,7 +209622,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:18.311191+00:00",
+      "_enrichedAt": "2026-12-19T04:05:27.441216+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -210196,7 +210339,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:18.311216+00:00",
+      "_enrichedAt": "2026-12-19T04:05:27.671180+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "varlet",
@@ -210284,7 +210427,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:18.311222+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.101168+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -210491,7 +210634,7 @@
         "RAR"
       ],
       "sizeBytes": 10007273799,
-      "_enrichedAt": "2026-12-03T05:13:18.311227+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.237265+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "vertigo-2-2",
@@ -210694,7 +210837,7 @@
       "fileFormat": [
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:20.618894+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.237306+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport 4.xx"
     },
@@ -210821,7 +210964,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:20.618921+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.323692+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "visage",
@@ -211174,7 +211317,7 @@
         "PKG",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:20.618926+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.770851+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "void-trrlm-void-terrarium",
@@ -211381,7 +211524,7 @@
         "Backport 5.xx"
       ],
       "sizeBytes": 72529570,
-      "_enrichedAt": "2026-12-03T05:13:21.580147+00:00",
+      "_enrichedAt": "2026-12-19T04:05:28.770874+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "vr-skater",
@@ -211836,7 +211979,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:21.580172+00:00",
+      "_enrichedAt": "2026-12-19T04:05:30.679979+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "war-mongrels",
@@ -212509,7 +212652,7 @@
         "Backport 7.xx",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:21.824740+00:00",
+      "_enrichedAt": "2026-12-19T04:05:30.745848+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport"
     },
@@ -212904,7 +213047,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:21.977313+00:00",
+      "_enrichedAt": "2026-12-19T04:05:30.801349+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:34.708933+00:00",
       "_igdbMatched": true,
@@ -212944,7 +213087,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:23.079741+00:00",
+      "_enrichedAt": "2026-12-19T04:05:30.859499+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -213821,7 +213964,7 @@
         "PKG"
       ],
       "sizeBytes": 27917287424,
-      "_enrichedAt": "2026-12-03T05:13:23.139842+00:00",
+      "_enrichedAt": "2026-12-19T04:05:32.455048+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG"
     },
@@ -214045,7 +214188,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:23.715560+00:00",
+      "_enrichedAt": "2026-12-19T04:05:32.513474+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -214322,7 +214465,7 @@
         "RAR",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:23.894129+00:00",
+      "_enrichedAt": "2026-12-19T04:05:32.513495+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "who-wants-to-be-a-millionaire-uk-edition",
@@ -214593,12 +214736,6 @@
         },
         {
           "name": "[GAME exFAT BP]",
-          "url": "https://akirabox.com/Z9dzBPQ85mk1/file",
-          "group": "exFAT · Backport",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP]",
           "url": "https://vikingfile.com/f/lGE0geMH6Z",
           "group": "exFAT · Backport",
           "mirror": "Viki"
@@ -214787,7 +214924,7 @@
         "RAR"
       ],
       "sizeBytes": 569350002,
-      "_enrichedAt": "2026-12-03T05:13:25.301674+00:00",
+      "_enrichedAt": "2026-12-19T04:05:32.513501+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "the-games-winter-edition",
@@ -215123,7 +215260,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:25.387916+00:00",
+      "_enrichedAt": "2026-12-19T04:05:32.617055+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "its-spring-again",
@@ -215211,7 +215348,7 @@
         "Backport 4.xx"
       ],
       "sizeBytes": 2599718010,
-      "_enrichedAt": "2026-12-03T05:13:25.946217+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.111887+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "withering-rooms",
@@ -215242,7 +215379,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:26.140112+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.372779+00:00",
       "_rawgMatched": false
     },
     {
@@ -215751,7 +215888,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:27.572215+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.372802+00:00",
       "_rawgMatched": false
     },
     {
@@ -215817,7 +215954,7 @@
         "ZIP"
       ],
       "sizeBytes": 1181116006,
-      "_enrichedAt": "2026-12-03T05:13:27.696164+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.372810+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "wonder-boy-the-dragons-trap",
@@ -216261,7 +216398,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:27.696184+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.582149+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "worms-armageddon",
@@ -216328,7 +216465,7 @@
         "FPKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:27.696190+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.826252+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT · Backport 4.xx"
     },
@@ -217744,7 +217881,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:29.026116+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.892745+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "wwe-legends",
@@ -217838,7 +217975,7 @@
         "RAR"
       ],
       "sizeBytes": 169651208192,
-      "_enrichedAt": "2026-12-03T05:13:29.026144+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.892766+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport 4.xx"
     },
@@ -217906,7 +218043,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-03T05:13:29.493676+00:00",
+      "_enrichedAt": "2026-12-19T04:05:33.997916+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -218129,7 +218266,7 @@
         "RAR",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:29.493703+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.452410+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "wwe-legends",
@@ -218550,7 +218687,7 @@
         "exFAT",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:29.493709+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.847668+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "xiii",
@@ -218615,7 +218752,7 @@
       "fileFormat": [
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:29.550373+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.847688+00:00",
       "_rawgMatched": false,
       "_igdbEnrichedAt": "2026-06-28T21:57:41.884768+00:00",
       "_igdbMatched": true,
@@ -218921,7 +219058,7 @@
         "PKG",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:30.193848+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.847695+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "qube-directors-cut",
@@ -219402,7 +219539,7 @@
         "Backport 4.xx",
         "Backport 10.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:30.193876+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.847700+00:00",
       "_rawgMatched": false,
       "formatLabel": "PKG · APR-EMU · Backport"
     },
@@ -220107,7 +220244,7 @@
         "Backport 4.xx",
         "RAR"
       ],
-      "_enrichedAt": "2026-12-03T05:13:30.193882+00:00",
+      "_enrichedAt": "2026-12-19T04:05:34.847705+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "yatzi",
@@ -220293,7 +220430,7 @@
         "exFAT",
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:30.230007+00:00",
+      "_enrichedAt": "2026-12-19T04:05:35.168981+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "yonder-the-cloud-catcher-chronicles",
@@ -220467,7 +220604,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:30.952847+00:00",
+      "_enrichedAt": "2026-12-19T04:05:35.169001+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -220729,7 +220866,7 @@
         "RAR",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-03T05:13:31.617221+00:00",
+      "_enrichedAt": "2026-12-19T04:05:35.527825+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "ys-x-nordics",
@@ -220852,7 +220989,7 @@
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-03T05:13:31.617254+00:00",
+      "_enrichedAt": "2026-12-19T04:05:35.792928+00:00",
       "_rawgMatched": false,
       "formatLabel": "exFAT · PKG · Backport"
     },
@@ -220871,7 +221008,7 @@
       "fileFormat": [
         "unknown"
       ],
-      "_enrichedAt": "2026-12-03T05:13:31.617263+00:00",
+      "_enrichedAt": "2026-12-19T04:05:36.145372+00:00",
       "_rawgMatched": false
     },
     {
@@ -221230,7 +221367,7 @@
         "Backport 4.xx"
       ],
       "sizeBytes": 56908316672,
-      "_enrichedAt": "2026-12-03T05:13:31.617270+00:00",
+      "_enrichedAt": "2026-12-19T04:05:36.145395+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chron-2",
