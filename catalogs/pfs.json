@@ -3,6 +3,58 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA13934",
+      "title": "Spirit of the Island",
+      "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000.006",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5988670547d602ff81387e2746825ccf3757e8cd2d73700f83d6f16200d2192a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/081ad3ebc0dfc4ee0481d33a83bcc2e894a641049b63267f46c6ee6d7c258823",
+      "description": "Format: Folder\nThere’s an old tradition running in your homeland: to become an adult and complete the coming of age ritual, you must go on a journey of discovery. Your adventure begins on a distant island, deep in a tropical Archipelago. What was once a prosperous tourist destination is now a shade of its former glory: and it’s your job to bring it back to life! Explore the Archipelago, meet the locals, and lend them a hand to restore the tourist paradise… while you try to uncover the mysteries of your past! SETTLING IN A NEW PLACE Your tropical life will be a busy one, so grab your tools and let’s get started! First things first: you’ll need a source of food, a place to spend the night in, and some resources to build a farm and kickstart your tropical journey. So what are you waiting for — time to explore your lands! A PLETHORA OF ACTIVITIES There’s plenty to do in Spirit of the Island! No matter how you choose to spend your time, you will gain experience and improve your skills, unlock new recipes, and become more efficient at everything you do, which will make your new life easier. Spirit of the Island features 10 unique skills, such as farming, mining, foraging, social, and even fishing, which comes as its own special mini-game. Will you become a true master of all? YOUR JOURNEY TO A TOURIST PARADISE Make your island not only a welcoming home but also a booming tourist paradise, with fancy shops and landmarks. The more tourists you get, the better your economy will be, which is a crucial step to fund your journeys to the faraway Islands. But how do you please them all, and what do you sell in your stores? That’s where your skills will come in handy! Sell local produce; open museums to display the treasure and secrets you uncover on your adventures. We bet some of your visitors could even buy a couple of quality wooden planks, so do your best to improvise! THE BEST TRIP EVER Each tourist will have a chance to love your Island so much that they’ll decide to stay, adding to the Town’s population. This part is crucial since you can hire them to do various things for you, such as tending to your shops and helping you maintain the Island. So do your best to make their trip a fantastic one! THE POWER OF TWO One of the main features of Spirit of the Island is a 2-player cooperative mode, where you can do… everything together! You will have all single-player mode features available in online play with its own unique story. Grow crops, set up a store, and sell your produce to tourists, explore the vast Archipelago, and discover the secrets of the tropical paradise together with a friend! VAST TROPICAL ARCHIPELAGO Spirit of the Island features 14 explorable islands, each with its own fauna, secrets, and dangers. Information on who - or what - inhabits these islands has been lost to history, but you will find mysterious caves guarded by ancient creatures — are you brave enough to explore them and uncover the mysteries within? Doing so will net you neat rewards and help you proceed towards your final goal: revealing the secret of your past. THE LOCAL COMMUNITY The Archipelago is bustling with life! Meet more than 14 unique characters, each with its own distinct traits and quirks. And yes, there are romance options as well! Depending on your character, you’ll be able to romance and marry different NPCs and hold a grandiose wedding in the end! AN EVENTFUL LIFE One of the unique features of Spirit of the Island is events — a series of recurring occurrences happening through each in-game year (4 months). They will come in various forms: from birthdays and traditional Holidays to your own unique events. There’s always something fun happening in Town, so make sure to check your calendar often!\nRegion: EUR\nFirmware: 6.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: 13934 Voice: English Text: Russian, German, Spanish, Chinese, French, Portuguese (Brazil), English, Japanese\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:59:45.080Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "Folder · Gofile",
+          "url": "https://gofile.io/d/thWK3Gvu"
+        },
+        {
+          "name": "Folder · Data",
+          "url": "https://datanodes.to/cf5tmxwdcpww"
+        },
+        {
+          "name": "Folder · Viki",
+          "url": "https://vikingfile.com/f/70M0XL2fNK"
+        }
+      ],
+      "sizeBytes": 2598455214
+    },
+    {
+      "titleId": "PPSA27558",
+      "title": "Scar-Lead Salvation",
+      "createdAt": "2026-12-19T15:58:51.699Z",
+      "version": "01.000.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8720cce06d8caa603e69944ec9a7aa45a787104ef10cf214c671a025b8758c9e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/5bef86612a46721f2f963140fc74f82d6f23303e629fab46934bd659059b2dfc",
+      "description": "Format: Folder\nStory When Willow Martin awakens with no memories in an unfamiliar room, she can't figure out how she got there. Without any semblance of who she is or where she came from, can she trust the AI who aids her? Or is it her enemy? So begins her deadly battles against mechanical weapons in a bid to escape. But what truths lie at the end? Key Features Live. Die. Repeat. – Death may seem inevitable as you progress through the story, but it's not the end. With each death you'll resurrect where it all started—and maybe learn a little about what happened here in the process. Escape this loop and discover the truth about the military facility and Willow's past! Expect the Unexpected – You'll never know what comes next as you make your way through the military facility. Each floor will present a procedurally generated layout complete with new enemies to face and equipment to grab. Fully Armed and Operational – You'll encounter a veritable armada of mechanical foes in the mysterious military facility. Use a variety of weapons, take advantage of status effects, and power up with unique skills to take them down. Unlimited Power! – Dodge and parry enemy attacks with precision to build up Exo Force. When enough Exo Force is built up, unleash your ultimate power with Onslaught Mode and become temporarily invincible.\nRegion: USA\nFirmware: 10.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: 27558 Voice: English, Japanese Text: English, Spanish, French\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:58:42.635Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "Folder · Gofile",
+          "url": "https://gofile.io/d/f2sHRAJP"
+        },
+        {
+          "name": "Folder · Data",
+          "url": "https://datanodes.to/f1yx1ih3dlrp"
+        },
+        {
+          "name": "Folder · Viki",
+          "url": "https://vikingfile.com/f/83FgPgtA0C"
+        }
+      ],
+      "sizeBytes": 5078798828
+    },
+    {
       "titleId": "PPSA10947",
       "title": "Rhapsody: Marl Kingdom Chronicles",
       "createdAt": "2026-12-19T14:57:53.356Z",
@@ -10,7 +62,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/bcd21443883198ab06ca3b8817f7302827adba9649bc4565ddd9d56c4b266895",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/72fdf825e3b33ddce5bbeefb8fd9243eefe82e8130b6ff3600caac93627755c9",
-      "description": "Format: Folder\nEnjoy the next verse of Marl Kingdom adventures with Rhapsody II: Ballad of the Little Princess and Rhapsody III: Memories of Marl Kingdom! Join Kururu, the daughter of Cornet and Ferdinand, as she pursues her dreams of true love, and experience these classic RPGs in full forte as they take center stage! With improved visuals, a heart-warming story, a charming soundtrack, and an emotional conclusion, Rhapsody: Marl Kingdom Chronicles comes ready to win your heart as it makes its welcome western debut!\nRegion: USA\nFirmware: 9.xx+\nNotes: Password to extract: 10947\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:57:45.062Z",
+      "description": "Format: Folder\nEnjoy the next verse of Marl Kingdom adventures with Rhapsody II: Ballad of the Little Princess and Rhapsody III: Memories of Marl Kingdom! Join Kururu, the daughter of Cornet and Ferdinand, as she pursues her dreams of true love, and experience these classic RPGs in full forte as they take center stage! With improved visuals, a heart-warming story, a charming soundtrack, and an emotional conclusion, Rhapsody: Marl Kingdom Chronicles comes ready to win your heart as it makes its welcome western debut!\nRegion: USA\nFirmware: 9.xx+\nNotes: Password to extract: 10947 Voice: English, Japanese Text: English\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:57:45.062Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
@@ -36,7 +88,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/a86b34a44756c841f0f987d23d0a9e4bcb5a48e3f7ead2c4568fc3d3c29eccd5",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b04e7f526cf6aaceca55af5417df7edf58ce31212befaad0289c5b0d33f29c08",
-      "description": "Format: Folder\nWage epic turn-based battles as you follow Daryon and Selene on their quest to find a cure to the all-consuming Corrosion in this grand tale of hope and sacrifice. Key features: An enthralling story filled with plot twists and heart-wrenching moments A gorgeous fantasy world to explore Epic battles with a unique and strategic turn-based combat system Charismatic and unforgettable characters Stunning soundtrack featuring Yasunori Mitsuda (Chrono Trigger &amp; Xenoblade Chronicles) An advanced crafting system A giant two-tailed cat-mount! Entirely voiced in English and Japanese 50+ hours of gameplay!\nRegion: USA\nFirmware: 3.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: 03215\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:57:05.067Z",
+      "description": "Format: Folder\nWage epic turn-based battles as you follow Daryon and Selene on their quest to find a cure to the all-consuming Corrosion in this grand tale of hope and sacrifice. Key features: An enthralling story filled with plot twists and heart-wrenching moments A gorgeous fantasy world to explore Epic battles with a unique and strategic turn-based combat system Charismatic and unforgettable characters Stunning soundtrack featuring Yasunori Mitsuda (Chrono Trigger &amp; Xenoblade Chronicles) An advanced crafting system A giant two-tailed cat-mount! Entirely voiced in English and Japanese 50+ hours of gameplay!\nRegion: USA\nFirmware: 3.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: 03215 Voice: English, Japanese Text: German, Spanish, Chinese, French, English, Japanese\nCredits: Thank you, Rapunzel!\nUpdated: 2026-12-19T14:57:05.067Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
