@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-18T23:24:46Z",
+  "generatedAt": "2026-12-19T04:16:07Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 298,
-      "sha256": "a9c9a5bf73a2ce3f8f6b984ea0b86433eb2785c45661ebccf79fcaa5b6d30f46",
+      "sha256": "1490413ab1e8fead65469101b5ca6c23d66dc29f941d9240e3a11184ec6d99ee",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
