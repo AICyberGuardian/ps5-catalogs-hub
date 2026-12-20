@@ -2,16 +2,16 @@
   "name": "AICyberGuardian PS5 Catalogs Hub - Merged (concise single-URL catalogs)",
   "version": "1.0.0",
   "note": "Use ONE of: the individual game feeds in sources-games.json OR games-merged.json. Using both re-ingests the same data. homebrew-merged is a mirror (not a PS5 Library source).",
-  "generatedAt": "2026-12-19T22:50:09Z",
+  "generatedAt": "2026-12-20T01:43:03Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "games-merged",
       "name": "Games merged (exact-URL deduped)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/games-merged.json",
-      "items": 6588,
-      "bytes": 11836032,
-      "sha256": "a78579a31e64ebad6d89a2a71881a9ec308e024d778b19eb3ea15a5746ebbaf5",
+      "items": 6593,
+      "bytes": 11853435,
+      "sha256": "b27d9299940316f0a9c329ddb40778cbb9285fe42d3ad4816531a91e9453c634",
       "consumer": "ps5-library",
       "replaces": [
         "pfs-catalog",
@@ -34,7 +34,7 @@
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/homebrew-merged.json",
       "items": 557,
       "bytes": 416001,
-      "sha256": "afb14a746a5d982d4ec3cac4998eef06125583dd783edadb5e458c30238f2f52",
+      "sha256": "6fc932fce0ba0130a16fa40fa3864254733b6a402d9dd3e66f196d69b9a0e810",
       "consumer": "mirror-only",
       "replaces": [
         "prosperostore",
@@ -48,9 +48,9 @@
       "id": "payloads-merged",
       "name": "Payloads merged (Payload Manager format)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/payloads-merged.json",
-      "items": 157,
-      "bytes": 93623,
-      "sha256": "3ea68fc4345a2a49973f3e576f593706b7c19723ced051d9978c909f7a77e3f2",
+      "items": 159,
+      "bytes": 94601,
+      "sha256": "535de26ea1dd0b617417306902e47602dd6b9f9bb82ee0c8d5002dc63f923876",
       "consumer": "payload-manager",
       "replaces": [
         "ps5-payloads-atlas",
