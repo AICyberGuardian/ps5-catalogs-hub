@@ -1,6 +1,6 @@
 # Catalog Hub Sync Report
 
-Generated: 2026-12-20T19:07:00Z
+Generated: 2026-12-20T23:09:00Z
 Sources OK: 15/15
 
 | Source | Kind | Items | Changed | Status | Upstream |
@@ -8,7 +8,7 @@ Sources OK: 15/15
 | `dlpsgame` | game | 2160 | no | OK | `https://pegasus-dl.dev/catalogs/dlps.json` |
 | `zer0game` | game | 57 | no | OK | `https://pegasus-dl.dev/catalogs/zer0.json` |
 | `pippo-exfat` | game | 1020 | no | OK | `https://pegasus-dl.dev/catalogs/pippo.json` |
-| `pfs-catalog` | game | 1303 | yes | OK | `https://pegasus-dl.dev/catalogs/pfs.json` |
+| `pfs-catalog` | game | 1314 | yes | OK | `https://pegasus-dl.dev/catalogs/pfs.json` |
 | `evox-blackbox` | game | 1940 | no | OK | `https://raw.githubusercontent.com/nexgen999/evoX-CoreOS/main/json/pegasus-dl/blackbox_catalog.json` |
 | `phoenix-dl-ps5` | game | 1843 | no | OK | `https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json` |
 | `padrino-store` | game | 1912 | no | OK | `https://pegasus-dl.dev/catalogs/padrino-store.json` |
@@ -17,6 +17,6 @@ Sources OK: 15/15
 | `prosperostore` | homebrew | 304 | yes | OK | `https://prosperostore.net/catalog/v1.json` |
 | `jobeeslair-homebrew` | homebrew | 357 | no | OK | `https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json` |
 | `dlps-edits` | overlay-games | 2 | no | OK | `https://dlpsgame.com/wp-json/wp/v2/posts?categories=63019&orderby=modified` |
-| `games-merged` | merged-games | 6745 | yes | OK | `merge of pfs-catalog,pippo-exfat,zer0game,dlpsgame,evox-blackbox,phoenix-dl-ps5,padrino-store,ps4-fpkg-collection-catalog,dlps-edits` |
+| `games-merged` | merged-games | 6756 | yes | OK | `merge of pfs-catalog,pippo-exfat,zer0game,dlpsgame,evox-blackbox,phoenix-dl-ps5,padrino-store,ps4-fpkg-collection-catalog,dlps-edits` |
 | `homebrew-merged` | merged-homebrew | 559 | yes | OK | `merge of prosperostore,solanum,recompstore,anchorps5,jobeeslair` |
 | `payloads-merged` | merged-payloads | 160 | yes | OK | `merge of ps5-payloads-atlas,pldmgr-json,ps5-payloads-mirror` |
