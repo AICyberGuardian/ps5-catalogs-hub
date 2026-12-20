@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-20T01:43:03Z",
+  "generatedAt": "2026-12-20T07:42:11Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -58,8 +58,8 @@
       "id": "padrino-store",
       "name": "Padrino Store",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/padrino-store.json",
-      "items": 1528,
-      "sha256": "52835aa09328368281f574f607268d65f9292d7bc43608f6f76fffe372fdd13e",
+      "items": 1912,
+      "sha256": "fc8dd6f9fc47c23fab6efc4989115df939e40306caacc52aef0dc55e97a54498",
       "upstream": "https://pegasus-dl.dev/catalogs/padrino-store.json"
     },
     {
