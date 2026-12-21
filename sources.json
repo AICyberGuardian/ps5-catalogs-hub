@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-20T23:09:00Z",
+  "generatedAt": "2026-12-21T04:27:49Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -24,8 +24,8 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1020,
-      "sha256": "86e9753ecf1df2bbb6f92887ab2260f7c60bac7c115087c4fceb8f2ae601e0c0",
+      "items": 1021,
+      "sha256": "ec474e89bb01062ce9b50f751efa4d6d9ef4c475d9d0cf989b859186dbc16cf4",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
@@ -48,8 +48,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1843,
-      "sha256": "2db89f16d36956836fa264253ebb211920134d23d98e4d59786882c3b89ec68a",
+      "items": 1844,
+      "sha256": "8eef82e60686ce7aa795b405a348dcc2407ef97a7e30c025f2041241d186655a",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 304,
-      "sha256": "7e374d0a0510cc26c9cd68d36cebd4e0cae90227996c68baddf401d13902bf89",
+      "sha256": "c769ca471689c21c1657cabbc8d2cdfb5a747809383457e09c5916cb00d73c8f",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },

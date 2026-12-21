@@ -4,16 +4,16 @@
   "kind": "payloads",
   "consumer": "payload-manager",
   "note": "Add the merged URL in Payload Manager (:8084) -> Settings -> Manage Sources. Browse/on-demand only.",
-  "generatedAt": "2026-12-20T23:09:00Z",
+  "generatedAt": "2026-12-21T04:27:49Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "payloads-merged",
       "name": "Payloads merged (Payload Manager format)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/payloads-merged.json",
-      "items": 160,
-      "bytes": 95910,
-      "sha256": "63cef9d9fcbcafd35bbee5642f8378f66c7a69d497a7ba792708867d6263fda1",
+      "items": 161,
+      "bytes": 96512,
+      "sha256": "193efbc15c3b871c01a75f9e01192860476d9c32470db1560657ddb11db15fae",
       "consumer": "payload-manager",
       "replaces": [
         "ps5-payloads-atlas",
