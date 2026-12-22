@@ -1,6 +1,6 @@
 # Catalog Hub Sync Report
 
-Generated: 2026-12-21T21:29:33Z
+Generated: 2026-12-22T03:04:50Z
 Sources OK: 15/15
 
 | Source | Kind | Items | Changed | Status | Upstream |
@@ -8,7 +8,7 @@ Sources OK: 15/15
 | `dlpsgame` | game | 2160 | no | OK | `https://pegasus-dl.dev/catalogs/dlps.json` |
 | `zer0game` | game | 57 | no | OK | `https://pegasus-dl.dev/catalogs/zer0.json` |
 | `pippo-exfat` | game | 1025 | no | OK | `https://pegasus-dl.dev/catalogs/pippo.json` |
-| `pfs-catalog` | game | 1336 | yes | OK | `https://pegasus-dl.dev/catalogs/pfs.json` |
+| `pfs-catalog` | game | 1335 | yes | OK | `https://pegasus-dl.dev/catalogs/pfs.json` |
 | `evox-blackbox` | game | 1940 | no | OK | `https://raw.githubusercontent.com/nexgen999/evoX-CoreOS/main/json/pegasus-dl/blackbox_catalog.json` |
 | `phoenix-dl-ps5` | game | 1844 | no | OK | `https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json` |
 | `padrino-store` | game | 1912 | no | OK | `https://pegasus-dl.dev/catalogs/padrino-store.json` |
@@ -18,5 +18,5 @@ Sources OK: 15/15
 | `jobeeslair-homebrew` | homebrew | 357 | no | OK | `https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json` |
 | `dlps-edits` | overlay-games | 2 | no | OK | `https://dlpsgame.com/wp-json/wp/v2/posts?categories=63019&orderby=modified` |
 | `games-merged` | merged-games | 6789 | yes | OK | `merge of pfs-catalog,pippo-exfat,zer0game,dlpsgame,evox-blackbox,phoenix-dl-ps5,padrino-store,ps4-fpkg-collection-catalog,dlps-edits` |
-| `homebrew-merged` | merged-homebrew | 563 | yes | OK | `merge of prosperostore,solanum,recompstore,anchorps5,jobeeslair` |
-| `payloads-merged` | merged-payloads | 162 | yes | OK | `merge of ps5-payloads-atlas,pldmgr-json,ps5-payloads-mirror` |
+| `homebrew-merged` | merged-homebrew | 562 | yes | OK | `merge of prosperostore,solanum,recompstore,anchorps5,jobeeslair` |
+| `payloads-merged` | merged-payloads | 161 | yes | OK | `merge of ps5-payloads-atlas,pldmgr-json,ps5-payloads-mirror` |

@@ -17471,11 +17471,11 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/6995bc03769590ddcee1830505a4dc5cf8c79b5d25c08632b156f69f4f8a6241",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/9acf73ca617df2f09439935051fb62ab80933b5833672170fb94643243a7e5ea",
-      "description": "Format: Arabic FPKG\nBECOME A FEARSOME PIRATE Strike fear in your foes as you board and sink enemy vessels as Edward Kenway, captain of the Jackdaw. Whether blending into crowds or leading daring assaults, switch between silent takedowns and fierce brawls as you effortlessly wield swords, pistols, and the Hidden Blade. With a cast of historical pirate legends at your side, defy empires amidst the age-old conflict opposing Assassins and Templars. A CLASSIC REBUILT FOR AN ENHANCED EXPERIENCE Combat has been rebuilt for more dynamic encounters, emphasizing parries and takedowns, while stealth and parkour have been improved for smoother escapes and assassinations. Continuously upgrade the Jackdaw to face powerful enemy ships with enhanced naval mechanics featuring new alternate fire modes. Quality-of-life additions also address previous pain points, ensuring your experience is improved. THE CARIBBEAN LIKE NEVER BEFORE Whether you’re sailing the open seas or journeying across untamed lands, discover a seamless open world built with the latest Anvil engine. Take in sweeping vistas as you brave stormy waters, dive into underwater shipwrecks, or push through dense tropical jungles. Enhanced by features such as Dolby Atmos and ray tracing, every scene feels more immersive, bringing the world’s beauty to life. EXPANDING EDWARD’S ADVENTURE Building on top of the original story, Assassin’s Creed Black Flag Resynced introduces exclusive new content. Familiar faces will return, with new storylines dedicated to fan-favorite characters such as Blackbeard and Stede Bonnet. Unexpected allies will also cross your path, as three officers join you on your journey as part of the main narrative. More surprises await such as new sea shanties, pets, a photo mode, and more. Internet connection, Ubisoft Account and PlayStation™Network account required to access online features.\nRegion: EUR\nFirmware: 4.xx+\nCredits: Thanks to DecKerr97 for the Files with BackPort and drakmor for ampr-emu &amp; pkg tools\nUpdated: 2026-10-16T14:15:19.296Z",
+      "description": "Format: Arabic FPKG / FPKG\nBECOME A FEARSOME PIRATE Strike fear in your foes as you board and sink enemy vessels as Edward Kenway, captain of the Jackdaw. Whether blending into crowds or leading daring assaults, switch between silent takedowns and fierce brawls as you effortlessly wield swords, pistols, and the Hidden Blade. With a cast of historical pirate legends at your side, defy empires amidst the age-old conflict opposing Assassins and Templars. A CLASSIC REBUILT FOR AN ENHANCED EXPERIENCE Combat has been rebuilt for more dynamic encounters, emphasizing parries and takedowns, while stealth and parkour have been improved for smoother escapes and assassinations. Continuously upgrade the Jackdaw to face powerful enemy ships with enhanced naval mechanics featuring new alternate fire modes. Quality-of-life additions also address previous pain points, ensuring your experience is improved. THE CARIBBEAN LIKE NEVER BEFORE Whether you’re sailing the open seas or journeying across untamed lands, discover a seamless open world built with the latest Anvil engine. Take in sweeping vistas as you brave stormy waters, dive into underwater shipwrecks, or push through dense tropical jungles. Enhanced by features such as Dolby Atmos and ray tracing, every scene feels more immersive, bringing the world’s beauty to life. EXPANDING EDWARD’S ADVENTURE Building on top of the original story, Assassin’s Creed Black Flag Resynced introduces exclusive new content. Familiar faces will return, with new storylines dedicated to fan-favorite characters such as Blackbeard and Stede Bonnet. Unexpected allies will also cross your path, as three officers join you on your journey as part of the main narrative. More surprises await such as new sea shanties, pets, a photo mode, and more. Internet connection, Ubisoft Account and PlayStation™Network account required to access online features.\nRegion: EUR\nFirmware: 4.xx+\nCredits: Thanks to DecKerr97 for the Files with BackPort and drakmor for ampr-emu &amp; pkg tools\nUpdated: 2026-10-16T14:15:19.296Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
-          "name": "Arabic FPKG · Viki",
+          "name": "Arabic FPKG / FPKG · Viki",
           "url": "https://vikingfile.com/f/G0jT8ivVcr"
         }
       ],
@@ -18899,24 +18899,6 @@
         }
       ],
       "sizeBytes": 110595407872
-    },
-    {
-      "titleId": "PPSA28183",
-      "title": "Assassin's Creed Black Flag Resynced",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "1.06",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/6995bc03769590ddcee1830505a4dc5cf8c79b5d25c08632b156f69f4f8a6241",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/9acf73ca617df2f09439935051fb62ab80933b5833672170fb94643243a7e5ea",
-      "description": "Format: FPKG\nBECOME A FEARSOME PIRATE Strike fear in your foes as you board and sink enemy vessels as Edward Kenway, captain of the Jackdaw. Whether blending into crowds or leading daring assaults, switch between silent takedowns and fierce brawls as you effortlessly wield swords, pistols, and the Hidden Blade. With a cast of historical pirate legends at your side, defy empires amidst the age-old conflict opposing Assassins and Templars. A CLASSIC REBUILT FOR AN ENHANCED EXPERIENCE Combat has been rebuilt for more dynamic encounters, emphasizing parries and takedowns, while stealth and parkour have been improved for smoother escapes and assassinations. Continuously upgrade the Jackdaw to face powerful enemy ships with enhanced naval mechanics featuring new alternate fire modes. Quality-of-life additions also address previous pain points, ensuring your experience is improved. THE CARIBBEAN LIKE NEVER BEFORE Whether you’re sailing the open seas or journeying across untamed lands, discover a seamless open world built with the latest Anvil engine. Take in sweeping vistas as you brave stormy waters, dive into underwater shipwrecks, or push through dense tropical jungles. Enhanced by features such as Dolby Atmos and ray tracing, every scene feels more immersive, bringing the world’s beauty to life. EXPANDING EDWARD’S ADVENTURE Building on top of the original story, Assassin’s Creed Black Flag Resynced introduces exclusive new content. Familiar faces will return, with new storylines dedicated to fan-favorite characters such as Blackbeard and Stede Bonnet. Unexpected allies will also cross your path, as three officers join you on your journey as part of the main narrative. More surprises await such as new sea shanties, pets, a photo mode, and more. Internet connection, Ubisoft Account and PlayStation™Network account required to access online features.\nRegion: EUR\nFirmware: 4.xx+\nCredits: Thanks to DecKerr97 for the Files with BackPort and drakmor for ampr-emu &amp; pkg tools\nUpdated: 2026-09-30T23:48:47.120Z",
-      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
-      "downloadLinks": [
-        {
-          "name": "FPKG · Viki",
-          "url": "https://vik1ngfile.site/f/G0jT8ivVcr"
-        }
-      ],
-      "sizeBytes": 64564095877
     },
     {
       "titleId": "PPSA11386",
@@ -22035,7 +22017,7 @@
       "downloadLinks": [
         {
           "name": "FPKG · Viki",
-          "url": "https://vik1ngfile.site/f/RmwjrzNNnK"
+          "url": "https://vikingfile.com/f/RmwjrzNNnK"
         },
         {
           "name": "FPKG · Viki (+Arabic Lang)",
