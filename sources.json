@@ -1,15 +1,15 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-22T18:52:20Z",
+  "generatedAt": "2026-12-22T23:42:36Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
       "id": "dlpsgame",
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
-      "items": 2160,
-      "sha256": "ec07a0e6caccbdb462ae70777a4d32b1887c25ea91768fc17393b3d3c49a059f",
+      "items": 2212,
+      "sha256": "68654d8f0a74a217bc8b5b687137199d6708eaf2031f46b0dd936dabc8775889",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -24,16 +24,16 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1025,
-      "sha256": "a23f8f82e77f39dad28a373cc8267df1d3339859a8c31b1b5bb87a8c9f29b65e",
+      "items": 1027,
+      "sha256": "6483a1599817aa58d2b88bdfcdbb9347d43560434cd3166f64cd9986440cbd1c",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1335,
-      "sha256": "3b561d54ca2502ec7590cedd68851adc884cc8441220bc3b4eee5c8c64913a08",
+      "items": 1334,
+      "sha256": "581277c71ce6be889a054498144066dc9d26d78e356f73f338176970ce2e5214",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 308,
-      "sha256": "aac615f5c67ff19eb5ba01a6345f0388787035732a9706c8ba3aa8cd3de9dcc9",
+      "sha256": "5c97226cb7eb9efccda7bc788f93dcc600ce18844ed5d460c069e89650712341",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
