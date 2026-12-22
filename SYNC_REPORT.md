@@ -1,6 +1,6 @@
 # Catalog Hub Sync Report
 
-Generated: 2026-12-22T03:04:50Z
+Generated: 2026-12-22T11:04:48Z
 Sources OK: 15/15
 
 | Source | Kind | Items | Changed | Status | Upstream |
@@ -19,4 +19,4 @@ Sources OK: 15/15
 | `dlps-edits` | overlay-games | 2 | no | OK | `https://dlpsgame.com/wp-json/wp/v2/posts?categories=63019&orderby=modified` |
 | `games-merged` | merged-games | 6789 | yes | OK | `merge of pfs-catalog,pippo-exfat,zer0game,dlpsgame,evox-blackbox,phoenix-dl-ps5,padrino-store,ps4-fpkg-collection-catalog,dlps-edits` |
 | `homebrew-merged` | merged-homebrew | 562 | yes | OK | `merge of prosperostore,solanum,recompstore,anchorps5,jobeeslair` |
-| `payloads-merged` | merged-payloads | 161 | yes | OK | `merge of ps5-payloads-atlas,pldmgr-json,ps5-payloads-mirror` |
+| `payloads-merged` | merged-payloads | 163 | yes | OK | `merge of ps5-payloads-atlas,pldmgr-json,ps5-payloads-mirror` |
