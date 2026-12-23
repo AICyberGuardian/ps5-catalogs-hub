@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-23T19:48:14Z",
+  "generatedAt": "2026-12-23T23:59:02Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -401,7 +401,7 @@
     {
       "titleId": "HBDRAKMORSHADOWMOU",
       "title": "ShadowMountPlus (PS5)",
-      "version": "1.7beta13",
+      "version": "1.17beta13b",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/smp_icon.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/smp_icon.png",
@@ -409,8 +409,12 @@
       "downloadSource": "https://github.com/drakmor/ShadowMountPlus",
       "downloadLinks": [
         {
-          "name": "ShadowMountPlus_1.7beta13.zip (archive-payload)",
-          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip"
+          "name": "shadowmountplus.elf (payload)",
+          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf"
+        },
+        {
+          "name": "ShadowMountPlus_1.17beta13b.zip (archive-payload)",
+          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip"
         }
       ],
       "author": "drakmor",
@@ -1633,7 +1637,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1641,16 +1645,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.56.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-FAKE99261-13.1.56.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.57.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-FAKE99261-13.1.57.zip"
         },
         {
-          "name": "ps5upload-13.1.56.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf"
+          "name": "ps5upload-13.1.57.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.56.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-PS5-FAKE99261-13.1.56.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.57.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-PS5-FAKE99261-13.1.57.pkg"
         }
       ],
       "author": "phantomptr",
@@ -3311,7 +3315,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.2",
+      "version": "2.0.1",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3319,8 +3323,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.2.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.2/Spectrum_Library_2.0.2.pkg"
+          "name": "Spectrum_Library_2.0.1.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.1/Spectrum_Library_2.0.1.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -4113,7 +4117,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.16.0",
+      "version": "v2.17.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4122,15 +4126,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.16.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -5333,20 +5337,20 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.84",
+      "version": "v2.6.86",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
       "downloadSource": "https://github.com/strongt1me/ps5-usb-formatierer",
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -5398,7 +5402,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.5.19",
+      "version": "v3.5.21",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5406,8 +5410,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.5.19.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.19/bazzite-bootc-loader-v3.5.19.elf"
+          "name": "bazzite-bootc-loader-v3.5.21.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -5455,7 +5459,7 @@
     {
       "titleId": "HBXXBNEUTZERNAMEXX",
       "title": "PS5 Cleanup",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
@@ -5463,16 +5467,16 @@
       "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "downloadLinks": [
         {
-          "name": "PS5Cleanup_App_1.8.zip (app)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip"
+          "name": "PS5Cleanup_App_1.9.zip (app)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip"
         },
         {
-          "name": "ps5cleanup_v1.8.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf"
+          "name": "ps5cleanup_v1.9.elf (payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf"
         },
         {
-          "name": "PS5-Cleanup-1.8.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5-Cleanup-1.8.zip"
+          "name": "PS5-Cleanup-1.9.zip (archive-payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5-Cleanup-1.9.zip"
         }
       ],
       "author": "xXBneutzerNameXx",
