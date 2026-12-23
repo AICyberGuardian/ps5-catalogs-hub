@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-22T23:42:36Z",
+  "generatedAt": "2026-12-23T05:06:35Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -48,8 +48,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1844,
-      "sha256": "8eef82e60686ce7aa795b405a348dcc2407ef97a7e30c025f2041241d186655a",
+      "items": 1848,
+      "sha256": "4ece6990dab1d1321f24ab983e427aad07c87ec0d50c6e1e080a2958a01925cc",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 308,
-      "sha256": "5c97226cb7eb9efccda7bc788f93dcc600ce18844ed5d460c069e89650712341",
+      "sha256": "83a350259910c79ca0241d0cbb7d712cf916f4a6d0ae24124ac7d8925363eae4",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
