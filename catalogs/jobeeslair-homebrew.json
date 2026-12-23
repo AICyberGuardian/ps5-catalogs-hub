@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-23T13:15:37Z",
+  "generatedAt": "2026-12-23T19:48:14Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -664,7 +664,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.7.1",
+      "version": "v0.7.2",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -672,8 +672,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.7.1-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf"
+          "name": "ps5-dump-forge-0.7.2-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -4113,7 +4113,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.15.2",
+      "version": "v2.16.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4122,15 +4122,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.15.2.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf"
+          "name": "PS5_Cooling_System_Center_v2.16.0.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf"
         }
       ],
       "author": "strongt1me",
@@ -5211,7 +5211,7 @@
     {
       "titleId": "HBPRESS5ELECTPSSWA",
       "title": "PSSwanStation",
-      "version": "build32",
+      "version": "build33",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/c83eeaa6-499e-4a8e-91ae-56933b21beda",
@@ -5219,8 +5219,8 @@
       "downloadSource": "https://github.com/Press5elect/PSSwanStation",
       "downloadLinks": [
         {
-          "name": "PSSwanStation-PS5-PPSA99248-build32.zip (app)",
-          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip"
+          "name": "PSSwanStation-PS5-PPSA99248-build33.zip (app)",
+          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip"
         }
       ],
       "author": "Press5elect",
@@ -6032,7 +6032,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v1.0.0-rc.3",
+      "version": "test-1.0.0-rc.3-fw1423-1",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6040,20 +6040,8 @@
       "downloadSource": "https://github.com/Darkatek7/ProsperoSunshine",
       "downloadLinks": [
         {
-          "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989-debug.zip"
-        },
-        {
-          "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989.zip"
-        },
-        {
-          "name": "prosperosunshine-1.0.0-rc.3-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/prosperosunshine-1.0.0-rc.3-debug.tar.gz"
-        },
-        {
-          "name": "prosperosunshine-1.0.0-rc.3.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/prosperosunshine-1.0.0-rc.3.tar.gz"
+          "name": "prosperosunshine-1.0.0-rc.3-fw1423-1-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/test-1.0.0-rc.3-fw1423-1/prosperosunshine-1.0.0-rc.3-fw1423-1-debug.tar.gz"
         }
       ],
       "author": "Darkatek7",
