@@ -1,7 +1,7 @@
 {
   "name": "AICyberGuardian PS5 Catalogs Hub",
   "version": "1.1.0",
-  "generatedAt": "2026-12-23T05:06:35Z",
+  "generatedAt": "2026-12-23T13:15:38Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2212,
-      "sha256": "68654d8f0a74a217bc8b5b687137199d6708eaf2031f46b0dd936dabc8775889",
+      "sha256": "b08ba5134ce4922711e539f435fef283324dc9415dff4886f27b5f8b1c7574d6",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -32,8 +32,8 @@
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1334,
-      "sha256": "581277c71ce6be889a054498144066dc9d26d78e356f73f338176970ce2e5214",
+      "items": 1333,
+      "sha256": "144a4a6683df294f4d0f36dee82765e4fc054e791cec1fd9b0190df3239b62d6",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -75,7 +75,7 @@
       "name": "ProsperoStore",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/prosperostore.json",
       "items": 308,
-      "sha256": "83a350259910c79ca0241d0cbb7d712cf916f4a6d0ae24124ac7d8925363eae4",
+      "sha256": "cd1c2566bcd42774980ecad8d2d9578f02456d5e09e92ba26fd0105867e6d53e",
       "upstream": "https://prosperostore.net/catalog/v1.json",
       "consumer": "prospero-native"
     },
@@ -83,8 +83,8 @@
       "id": "jobeeslair-homebrew",
       "name": "Jobee'sLair Homebrew (adapted)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jobeeslair-homebrew.json",
-      "items": 357,
-      "sha256": "3ef2cd1baf7901a24bcea880a81fa7f30ceeb7e7170f6ba841525145ee59e4b9",
+      "items": 356,
+      "sha256": "22cd1c53444b678b8d2d23a57148e0a177d06d76e8a1d63ccaf15ab589e6d77c",
       "upstream": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
       "consumer": "jobee-native"
     }

@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-19T10:29:50Z",
+  "generatedAt": "2026-12-23T13:15:37Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -106,7 +106,7 @@
     {
       "titleId": "HBITSBLURFPOORDS4",
       "title": "PoorDS4",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "controllers",
       "posterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
@@ -115,19 +115,19 @@
       "downloadLinks": [
         {
           "name": "PoorDS4.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf"
         },
         {
           "name": "PoorDS4-stop.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-stop.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf"
         },
         {
           "name": "PoorDS4-status.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-status.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf"
         },
         {
-          "name": "PoorDS4-v0.2.0.zip (archive-payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-v0.2.0.zip"
+          "name": "PoorDS4-v0.3.0.zip (archive-payload)",
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-v0.3.0.zip"
         }
       ],
       "author": "ItsBlurf",
@@ -401,7 +401,7 @@
     {
       "titleId": "HBDRAKMORSHADOWMOU",
       "title": "ShadowMountPlus (PS5)",
-      "version": "1.7beta12",
+      "version": "1.7beta13",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/smp_icon.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/smp_icon.png",
@@ -409,12 +409,8 @@
       "downloadSource": "https://github.com/drakmor/ShadowMountPlus",
       "downloadLinks": [
         {
-          "name": "shadowmountplus.elf (payload)",
-          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf"
-        },
-        {
-          "name": "ShadowMountPlus_1.7beta12.zip (archive-payload)",
-          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip"
+          "name": "ShadowMountPlus_1.7beta13.zip (archive-payload)",
+          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip"
         }
       ],
       "author": "drakmor",
@@ -424,7 +420,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.6",
+      "version": "v2.0.8",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -433,7 +429,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -443,7 +439,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.7.10",
+      "version": "v1.7.11",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -452,7 +448,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.11/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -626,7 +622,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.17",
+      "version": "v0.3.18",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +630,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.17.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf"
+          "name": "patchdl_0.3.18.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf"
         },
         {
-          "name": "PatchDL_v0.3.17.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/PatchDL_v0.3.17.zip"
+          "name": "PatchDL_v0.3.18.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/PatchDL_v0.3.18.zip"
         }
       ],
       "author": "knutwurst",
@@ -668,16 +664,16 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.6.4",
+      "version": "v0.7.1",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
-      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
+      "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.6.4-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf"
+          "name": "ps5-dump-forge-0.7.1-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -831,8 +827,8 @@
     },
     {
       "titleId": "HBELRIPALDAPORPOIS",
-      "title": "Porpoise (DolphinPS5)",
-      "version": "v5.0",
+      "title": "Porpoise",
+      "version": "v5.1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/Main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/Main/docs/images/banner.png",
@@ -840,8 +836,8 @@
       "downloadSource": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5",
       "downloadLinks": [
         {
-          "name": "Porpoise-5.0.zip (app)",
-          "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip"
+          "name": "Porpoise-5.1.zip (app)",
+          "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip"
         }
       ],
       "author": "elripalda",
@@ -950,7 +946,7 @@
     {
       "titleId": "HBMISTERTEMAKIFBNE",
       "title": "FBNeo PS5",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/fbneo-ps5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/fbneo-ps5/main/ps5/docs/banner.jpg",
@@ -958,12 +954,12 @@
       "downloadSource": "https://github.com/MisterTemaki/fbneo-ps5",
       "downloadLinks": [
         {
-          "name": "FBNeoPS5-v2.5-PPSA99924.zip (app)",
-          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip"
+          "name": "FBNeoPS5-v2.6-PPSA99924.zip (app)",
+          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6-PPSA99924.zip"
         },
         {
-          "name": "FBNeoPS5-v2.5.elf (payload)",
-          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf"
+          "name": "FBNeoPS5-v2.6.elf (payload)",
+          "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -1446,7 +1442,7 @@
     {
       "titleId": "HBCY33HCPS5EZREMOT",
       "title": "ezRemote Client",
-      "version": "2.23",
+      "version": "2.24",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/cy33hc/ps5-ezremote-client/master/data/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/cy33hc/ps5-ezremote-client/master/data/sce_sys/pic0.png",
@@ -1455,15 +1451,15 @@
       "downloadLinks": [
         {
           "name": "ezRemote-Loader-1.03.elf (payload)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezRemote-Loader-1.03.elf"
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/ezRemote-Loader-1.03.elf"
         },
         {
           "name": "ezremote-client.zip (archive-payload)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezremote-client.zip"
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/ezremote-client.zip"
         },
         {
           "name": "PS5_ezRemote_Client_4.00.pkg (pkg)",
-          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/PS5_ezRemote_Client_4.00.pkg"
+          "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/PS5_ezRemote_Client_4.00.pkg"
         }
       ],
       "author": "cy33hc",
@@ -1492,7 +1488,7 @@
     {
       "titleId": "HBDRAKMORFTPSRV",
       "title": "ftpsrv",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "category": "files",
       "posterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
@@ -1501,7 +1497,7 @@
       "downloadLinks": [
         {
           "name": "ftpsrv-ps5.elf (payload)",
-          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf"
+          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf"
         }
       ],
       "author": "drakmor",
@@ -1511,7 +1507,7 @@
     {
       "titleId": "HBITSBLURFBFPILOT",
       "title": "BFpilot",
-      "version": "v0.5.0-beta.2",
+      "version": "v0.5.1",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/assets-app/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/docs/images/files.png",
@@ -1520,7 +1516,7 @@
       "downloadLinks": [
         {
           "name": "bfpilot.elf (payload)",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/bfpilot.elf"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf"
         }
       ],
       "author": "ItsBlurf",
@@ -1614,7 +1610,7 @@
     {
       "titleId": "HBOWENDSWANGPS5WEB",
       "title": "PS5 Web File Manager",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/docs/screenshots/20260617_231827.376.jpg",
@@ -1622,12 +1618,12 @@
       "downloadSource": "https://github.com/owendswang/ps5-web-file-manager",
       "downloadLinks": [
         {
-          "name": "web-file-mgr-v1.17.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf"
+          "name": "web-file-mgr-v1.18.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf"
         },
         {
           "name": "wfm-7zip-helper.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/wfm-7zip-helper.elf"
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/wfm-7zip-helper.elf"
         }
       ],
       "author": "owendswang",
@@ -1637,7 +1633,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v13.1.44",
+      "version": "v13.1.56",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1645,16 +1641,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-13.1.44.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-Play-FAKE99261-13.1.44.zip"
+          "name": "PS5Upload-Play-FAKE99261-13.1.56.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-FAKE99261-13.1.56.zip"
         },
         {
-          "name": "ps5upload-13.1.44.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf"
+          "name": "ps5upload-13.1.56.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.44.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-Play-PS5-FAKE99261-13.1.44.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-13.1.56.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-PS5-FAKE99261-13.1.56.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1685,8 +1681,8 @@
       "title": "ftpsrv",
       "version": "v0.23",
       "category": "files",
-      "posterUrl": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/assets/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/assets/icon0.png",
+      "posterUrl": "https://avatars.githubusercontent.com/u/166182419?s=256&v=4",
+      "originalPosterUrl": "https://avatars.githubusercontent.com/u/166182419?s=256&v=4",
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "downloadSource": "https://github.com/ps5-payload-dev/ftpsrv",
       "downloadLinks": [
@@ -2520,7 +2516,7 @@
     {
       "titleId": "HBHANDSHAKEHACKINN",
       "title": "Nuvio Max'd",
-      "version": "v1.0.1.4-native-experimental",
+      "version": "v1.0.1.11-native-experimental",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/HandshakeHackin/Nuvio-maxd-releases/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/HandshakeHackin/Nuvio-maxd-releases/main/sce_sys/icon0.png",
@@ -2528,12 +2524,12 @@
       "downloadSource": "https://github.com/HandshakeHackin/Nuvio-maxd-releases",
       "downloadLinks": [
         {
-          "name": "NuvioMaxd-1.0.1.4-native.ffpfsc (image)",
-          "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/NuvioMaxd-1.0.1.4-native.ffpfsc"
+          "name": "NuvioMaxd-1.0.1.11-native.ffpfsc (image)",
+          "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.11-native-experimental/NuvioMaxd-1.0.1.11-native.ffpfsc"
         },
         {
           "name": "PPSA99288.zip (app)",
-          "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip"
+          "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.11-native-experimental/PPSA99288.zip"
         }
       ],
       "author": "HandshakeHackin",
@@ -2956,7 +2952,7 @@
     {
       "titleId": "HBXF1REBALLXHEARBR",
       "title": "HearBridge PS5",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/docs/img/banner.png",
@@ -2964,8 +2960,8 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "downloadLinks": [
         {
-          "name": "HearBridge-1.5.0.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf"
+          "name": "HearBridge-1.5.1.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -3208,7 +3204,7 @@
     {
       "titleId": "HBDARKXEXPROSPEROS",
       "title": "ProsperoStore",
-      "version": "v1.000.122",
+      "version": "v1.000.123",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/darkxex/ProsperoStore/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/darkxex/ProsperoStore/main/docs/media/home.jpg",
@@ -3217,7 +3213,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99000.zip (app)",
-          "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip"
+          "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip"
         }
       ],
       "author": "darkxex",
@@ -3254,7 +3250,7 @@
     {
       "titleId": "HBLARAZADELSOLWING",
       "title": "Wings",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/LaRazaDelSol/wings-app/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/LaRazaDelSol/wings-app/main/docs/screenshots/store.png",
@@ -3263,11 +3259,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99178.ffpkg (image)",
-          "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.3/PPSA99178.ffpkg"
+          "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.4/PPSA99178.ffpkg"
         },
         {
           "name": "PPSA99178-Alternative.zip (app)",
-          "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.3/PPSA99178-Alternative.zip"
+          "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.4/PPSA99178-Alternative.zip"
         }
       ],
       "author": "LaRazaDelSol",
@@ -3311,6 +3307,25 @@
       "author": "pegasus-ps5",
       "repo": "pegasus-ps5/pegasus-dl",
       "upstreamId": "pegasus-ps5/pegasus-dl"
+    },
+    {
+      "titleId": "HBPHOENIXX1202SPEC",
+      "title": "Spectrum Library",
+      "version": "2.0.2",
+      "category": "stores",
+      "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
+      "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
+      "description": "Spectrum Library is a lightweight native PlayStation 5 content manager designed to organize and deliver supported game files through a simple, clean, and user-friendly interface. Its streamlined library brings together categories, cover artwork, file details, download controls, and installation status, making it easier to browse available content and manage downloads from one place.\n\nDownloads: Spectrum Library does not download from third-party sites. All files are downloaded and re-uploaded by us, and are served only from our own private servers.",
+      "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
+      "downloadLinks": [
+        {
+          "name": "Spectrum_Library_2.0.2.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.2/Spectrum_Library_2.0.2.pkg"
+        }
+      ],
+      "author": "Phoenixx1202",
+      "repo": "Phoenixx1202/Spectrum-Library",
+      "upstreamId": "phoenixx1202/spectrum-library"
     },
     {
       "titleId": "HBPS5XPLOITPS5SHOP",
@@ -3407,7 +3422,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.350",
+      "version": "1.000.380",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3416,11 +3431,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4098,7 +4113,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.14.0",
+      "version": "v2.15.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4107,15 +4122,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.14.0.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf"
+          "name": "PS5_Cooling_System_Center_v2.15.2.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf"
         }
       ],
       "author": "strongt1me",
@@ -4302,25 +4317,6 @@
       "upstreamId": "abcde6543/ps5-ntfs-browser"
     },
     {
-      "titleId": "HBABROCOMAPS5CACHY",
-      "title": "CachyOS on PS5",
-      "version": "image-2026-12-16",
-      "category": "linux",
-      "posterUrl": "",
-      "originalPosterUrl": "https://raw.githubusercontent.com/abrocoma/PS5-CachyOS/main/images/gaming-mode.jpg",
-      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
-      "downloadSource": "https://github.com/abrocoma/PS5-CachyOS",
-      "downloadLinks": [
-        {
-          "name": "ps5-linux-loader-badfe48.elf (payload)",
-          "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-16/ps5-linux-loader-badfe48.elf"
-        }
-      ],
-      "author": "abrocoma",
-      "repo": "abrocoma/PS5-CachyOS",
-      "upstreamId": "abrocoma/ps5-cachyos"
-    },
-    {
       "titleId": "HBANIME0T4KUPROSPE",
       "title": "Prospero Hi-Fi",
       "version": "v2.2.0",
@@ -4380,7 +4376,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.6.3-test10",
+      "version": "v2.7.2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4388,36 +4384,17 @@
       "downloadSource": "https://github.com/bornaradusin/PC5",
       "downloadLinks": [
         {
-          "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test10/PPSA11018-test.zip"
+          "name": "PPSA11018-update.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018-update.zip"
         },
         {
-          "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test10/PPSA11018-update.zip"
+          "name": "PPSA11018.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip"
         }
       ],
       "author": "bornaradusin",
       "repo": "bornaradusin/PC5",
       "upstreamId": "bornaradusin/pc5"
-    },
-    {
-      "titleId": "HBBORNARADUSINPROS",
-      "title": "ProsperoRadio",
-      "version": "01.000.010",
-      "category": "media",
-      "posterUrl": "https://raw.githubusercontent.com/bornaradusin/ProsperoRadio/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/ProsperoRadio/main/docs/images/prosperoradio.png",
-      "description": "A continuation of ProsperoRadio, a native Internet radio application for PS5 homebrew. Originally developed by BlackBearReloaded.",
-      "downloadSource": "https://github.com/bornaradusin/ProsperoRadio",
-      "downloadLinks": [
-        {
-          "name": "PPSA99001.zip (app)",
-          "url": "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip"
-        }
-      ],
-      "author": "bornaradusin",
-      "repo": "bornaradusin/ProsperoRadio",
-      "upstreamId": "bornaradusin/prosperoradio"
     },
     {
       "titleId": "HBBRINZA666MOVIANP",
@@ -4674,7 +4651,7 @@
     {
       "titleId": "HBGASB07NEOENABLER",
       "title": "NeoEnabler",
-      "version": "v0.8.0",
+      "version": "v0.9.0-experimental",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/docs/panel-games.jpg",
@@ -4683,7 +4660,7 @@
       "downloadLinks": [
         {
           "name": "neo-manager.elf (payload)",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf"
         }
       ],
       "author": "gasb07",
@@ -4864,7 +4841,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.14.0-beta.5",
+      "version": "v0.14.0-beta.8",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4872,16 +4849,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.46.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-kit-0.46.zip"
+          "name": "playden-kit-0.49.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-kit-0.49.zip"
         },
         {
-          "name": "playden-ps5-0.14.0-beta.5.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-ps5-0.14.0-beta.5.zip"
+          "name": "playden-ps5-0.14.0-beta.8.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-ps5-0.14.0-beta.8.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -4910,7 +4887,7 @@
     {
       "titleId": "HBM0S4YSH3LL0MEDIA",
       "title": "Mediathek",
-      "version": "01.000.130",
+      "version": "01.000.131",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/M0S4YSH3LL0/mediathek-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/M0S4YSH3LL0/mediathek-ps5/main/sce_sys/background-source.png",
@@ -4918,8 +4895,8 @@
       "downloadSource": "https://github.com/M0S4YSH3LL0/mediathek-ps5",
       "downloadLinks": [
         {
-          "name": "Mediathek-PPSA66120-01.000.130.zip (app)",
-          "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip"
+          "name": "Mediathek-PPSA66120-01.000.131.zip (app)",
+          "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.131/Mediathek-PPSA66120-01.000.131.zip"
         }
       ],
       "author": "M0S4YSH3LL0",
@@ -5047,7 +5024,7 @@
     {
       "titleId": "HBMISTERTEMAKIMEDI",
       "title": "Media Player Classic PS5",
-      "version": "v1.7.1",
+      "version": "v1.7.2",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/MediaPlayerClassicPS5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/MediaPlayerClassicPS5/main/docs/screenshots/window.png",
@@ -5055,12 +5032,12 @@
       "downloadSource": "https://github.com/MisterTemaki/MediaPlayerClassicPS5",
       "downloadLinks": [
         {
-          "name": "MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip (app)",
-          "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip"
+          "name": "MediaPlayerClassicPS5-v1.7.2-PPSA99015.zip (app)",
+          "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2-PPSA99015.zip"
         },
         {
-          "name": "MediaPlayerClassicPS5-v1.7.1.elf (payload)",
-          "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1.elf"
+          "name": "MediaPlayerClassicPS5-v1.7.2.elf (payload)",
+          "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -5234,7 +5211,7 @@
     {
       "titleId": "HBPRESS5ELECTPSSWA",
       "title": "PSSwanStation",
-      "version": "build31",
+      "version": "build32",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/c83eeaa6-499e-4a8e-91ae-56933b21beda",
@@ -5242,8 +5219,8 @@
       "downloadSource": "https://github.com/Press5elect/PSSwanStation",
       "downloadLinks": [
         {
-          "name": "PSSwanStation-PS5-PPSA99248-build31.zip (app)",
-          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip"
+          "name": "PSSwanStation-PS5-PPSA99248-build32.zip (app)",
+          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip"
         }
       ],
       "author": "Press5elect",
@@ -5421,7 +5398,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.5.13",
+      "version": "v3.5.19",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5429,8 +5406,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.5.13.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.13/bazzite-bootc-loader-v3.5.13.elf"
+          "name": "bazzite-bootc-loader-v3.5.19.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.19/bazzite-bootc-loader-v3.5.19.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -5459,7 +5436,7 @@
     {
       "titleId": "HBXENMADEORIONMEDI",
       "title": "ORION Media Center",
-      "version": "01.201.000",
+      "version": "01.202.000",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/docs/screenshots/grid.jpg",
@@ -5468,7 +5445,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99062.zip (app)",
-          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip"
+          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip"
         }
       ],
       "author": "XeN-Made",
@@ -6352,7 +6329,7 @@
     },
     {
       "titleId": "HBGUMMIBRIPARASITE",
-      "title": "Parasite Eve — PS5 Beta",
+      "title": "Parasite Eve",
       "version": "v1.3.1",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/101441739?s=256&v=4",
@@ -6676,7 +6653,7 @@
     {
       "titleId": "HBBYSTRITSKIYXEREN",
       "title": "Xerenge",
-      "version": "01.001.000",
+      "version": "01.002.000",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/bystritskiy/xerenge-ps5/main/port/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bystritskiy/xerenge-ps5/main/port/ps5/sce_sys/icon0.png",
@@ -6684,8 +6661,8 @@
       "downloadSource": "https://github.com/bystritskiy/xerenge-ps5",
       "downloadLinks": [
         {
-          "name": "Xerenge-PS5-01.001.000.zip (app)",
-          "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.001.000/Xerenge-PS5-01.001.000.zip"
+          "name": "Xerenge-PS5-01.002.000.zip (app)",
+          "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.002.000/Xerenge-PS5-01.002.000.zip"
         }
       ],
       "author": "bystritskiy",
@@ -6988,7 +6965,7 @@
     {
       "titleId": "HBMATEOCOGEANUPROS",
       "title": "ProsperoCraft",
-      "version": "01.000.316",
+      "version": "01.000.330",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
@@ -6997,7 +6974,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99874.zip (app)",
-          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip"
+          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip"
         }
       ],
       "author": "mateo-cogeanu",
@@ -7167,7 +7144,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.28.1",
+      "version": "v0.29.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7176,15 +7153,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
