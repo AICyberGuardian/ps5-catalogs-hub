@@ -2,7 +2,7 @@
   "name": "AICyberGuardian PS5 Catalogs Hub - Merged (concise single-URL catalogs)",
   "version": "1.0.0",
   "note": "Use ONE of: the individual game feeds in sources-games.json OR games-merged.json. Using both re-ingests the same data. homebrew-merged is a mirror (not a PS5 Library source).",
-  "generatedAt": "2026-12-23T23:59:04Z",
+  "generatedAt": "2026-12-24T05:52:02Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -10,8 +10,8 @@
       "name": "Games merged (exact-URL deduped)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/games-merged.json",
       "items": 6855,
-      "bytes": 12237537,
-      "sha256": "66dad0dcd9e56990a81ca620e52711b5960d34397661d1392e3b7edad6afcd64",
+      "bytes": 12235680,
+      "sha256": "b59a70c377e0993111452f9914af09d4f158df3bc20aaa3c7785c16651119796",
       "consumer": "ps5-library",
       "replaces": [
         "pfs-catalog",
@@ -32,9 +32,9 @@
       "id": "homebrew-merged",
       "name": "Homebrew merged (one entry per repo)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/homebrew-merged.json",
-      "items": 586,
-      "bytes": 430936,
-      "sha256": "f0f3b4f96364d1a4f7c6e710b7a41ffb64f4510ae307203ffdc01b0f2de79316",
+      "items": 589,
+      "bytes": 433092,
+      "sha256": "26226bf4cdd696e3ee3f3434c15fb8624228fee5356d1f03df1f4a09c319b0ed",
       "consumer": "mirror-only",
       "replaces": [
         "prosperostore",
