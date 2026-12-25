@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-24T19:49:14Z",
+  "generatedAt": "2026-12-25T13:13:56Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -424,7 +424,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.8",
+      "version": "v2.0.8-sdk-src",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -433,7 +433,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -443,7 +443,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.7.11",
+      "version": "v1.7.13",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -452,7 +452,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.11/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -1488,7 +1488,7 @@
     {
       "titleId": "HBDRAKMORFTPSRV",
       "title": "ftpsrv",
-      "version": "1.16.1-ng",
+      "version": "1.16.2-ng",
       "category": "files",
       "posterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
@@ -1497,7 +1497,7 @@
       "downloadLinks": [
         {
           "name": "ftpsrv-ps5.elf (payload)",
-          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf"
+          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps5.elf"
         }
       ],
       "author": "drakmor",
@@ -1633,7 +1633,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.1",
+      "version": "v14.0.2",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1641,16 +1641,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.1.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/PS5Upload-Play-FAKE99261-14.0.1.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.2.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip"
         },
         {
-          "name": "ps5upload-14.0.1.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf"
+          "name": "ps5upload-14.0.2.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.1.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/PS5Upload-Play-PS5-FAKE99261-14.0.1.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.2.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-PS5-FAKE99261-14.0.2.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1784,7 +1784,7 @@
     {
       "titleId": "HBSEREGONWARZFTPD",
       "title": "zftpd",
-      "version": "v1.7.1",
+      "version": "1.7.2",
       "category": "files",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -1792,20 +1792,20 @@
       "downloadSource": "https://github.com/seregonwar/zftpd",
       "downloadLinks": [
         {
-          "name": "zftpd-ps5-v1.7.1.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.bin"
+          "name": "zftpd-ps5-v1.7.2.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.bin"
         },
         {
-          "name": "zftpd-ps5-v1.7.1.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.elf"
+          "name": "zftpd-ps5-v1.7.2.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.7.1.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.bin"
+          "name": "zftpd-ps5-zhttp-v1.7.2.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.bin"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.7.1.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf"
+          "name": "zftpd-ps5-zhttp-v1.7.2.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf"
         }
       ],
       "author": "seregonwar",
@@ -3311,7 +3311,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.1",
+      "version": "2.0.3",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3319,8 +3319,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.1.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.1/Spectrum_Library_2.0.1.pkg"
+          "name": "Spectrum_Library_2.0.3.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.3/Spectrum_Library_2.0.3.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -3781,7 +3781,7 @@
     {
       "titleId": "HBDRAKMORNANODNS",
       "title": "nanoDNS for PS4/PS5",
-      "version": "0.4",
+      "version": "0.4a",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/1344732?s=256&v=4",
@@ -3790,7 +3790,7 @@
       "downloadLinks": [
         {
           "name": "nanodns.elf (payload)",
-          "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf"
+          "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf"
         }
       ],
       "author": "drakmor",
@@ -6051,7 +6051,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "test-1.0.0-rc.3-fw1423-1",
+      "version": "v1.0.0-rc.4",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6059,8 +6059,20 @@
       "downloadSource": "https://github.com/Darkatek7/ProsperoSunshine",
       "downloadLinks": [
         {
-          "name": "prosperosunshine-1.0.0-rc.3-fw1423-1-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/test-1.0.0-rc.3-fw1423-1/prosperosunshine-1.0.0-rc.3-fw1423-1-debug.tar.gz"
+          "name": "PPSA47989-debug.zip (app)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989-debug.zip"
+        },
+        {
+          "name": "PPSA47989.zip (app)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989.zip"
+        },
+        {
+          "name": "prosperosunshine-1.0.0-rc.4-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/prosperosunshine-1.0.0-rc.4-debug.tar.gz"
+        },
+        {
+          "name": "prosperosunshine-1.0.0-rc.4.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/prosperosunshine-1.0.0-rc.4.tar.gz"
         }
       ],
       "author": "Darkatek7",

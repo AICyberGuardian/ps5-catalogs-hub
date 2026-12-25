@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-25T05:31:23Z",
+  "generatedAt": "2026-12-25T13:13:59Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -26,8 +26,8 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1029,
-      "sha256": "663c1d7526df987ed82a90474373de8c494ebec704af8cd1045d073c452a84e3",
+      "items": 1031,
+      "sha256": "5b59e1797030ba469efbd62249e164f67b47ddb214f698fbf35e19bfcfac0f38",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
