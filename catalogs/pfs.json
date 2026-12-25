@@ -287,6 +287,14 @@
         {
           "name": "Folder · Gofile",
           "url": "https://gofile.io/d/KXhMjWI7"
+        },
+        {
+          "name": "Folder · Data",
+          "url": "https://datanodes.to/hjf0pv3cio4t"
+        },
+        {
+          "name": "Folder · Viki",
+          "url": "https://vikingfile.com/f/dRqTI43BGR"
         }
       ],
       "sizeBytes": 19542101197
@@ -17400,15 +17408,19 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/94c6f4bae8f423d6f4d1d14b06baf4777cc950efe7954aafd746288baa8b92ba",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/db892c8fb383e49ebbb53b820a3da43a45d1d9d56c23ec621991d03e9e2d6f38",
-      "description": "Format: Arabic FPKG / FPKG\nFollow the critically acclaimed tale of young Amicia and her little brother Hugo, in a heartrending journey through the darkest hours of history. Hunted by Inquisition soldiers and surrounded by unstoppable swarms of rats, Amicia and Hugo will come to know and trust each other. As they struggle to survive against overwhelming odds, they will fight to find purpose in this brutal, unforgiving world. Enjoy 4K resolution, 60FPS, highly improved visuals and fast loading on PlayStation®5.\nRegion: EUR\nFirmware: 2.xx+\nCredits: Thanks to DUPLEX &amp; Dorukhan &amp; SPX for the Files and Pkykzhack for DLCs and @streetf22 for the fpkg file\nUpdated: 2026-10-16T15:15:15.155Z",
+      "description": "Format: Arabic FPKG\nFollow the critically acclaimed tale of young Amicia and her little brother Hugo, in a heartrending journey through the darkest hours of history. Hunted by Inquisition soldiers and surrounded by unstoppable swarms of rats, Amicia and Hugo will come to know and trust each other. As they struggle to survive against overwhelming odds, they will fight to find purpose in this brutal, unforgiving world. Enjoy 4K resolution, 60FPS, highly improved visuals and fast loading on PlayStation®5.\nRegion: EUR\nFirmware: 2.xx+\nCredits: Oussama; Thanks to DUPLEX &amp; Dorukhan &amp; SPX for the Files and Pkykzhack for DLCs and @streetf22 for the fpkg file\nUpdated: 2026-10-16T15:15:15.155Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
-          "name": "Arabic FPKG / FPKG · Viki",
-          "url": "https://vikingfile.com/f/zGcQCGn84F"
+          "name": "Arabic FPKG · Viki (Arabic Lang)",
+          "url": "https://vikingfile.com/f/PbipOAUY86"
         },
         {
-          "name": "Arabic FPKG / FPKG · Viki - DLC",
+          "name": "Arabic FPKG · Gofile (Arabic Lang)",
+          "url": "https://gofile.io/d/LTYpySb1"
+        },
+        {
+          "name": "Arabic FPKG · Viki (Arabic Lang) - DLC",
           "url": "https://vikingfile.com/f/ZR4pu6xw7P"
         }
       ],
@@ -21418,6 +21430,28 @@
         }
       ],
       "sizeBytes": 33629593928
+    },
+    {
+      "titleId": "PPSA02387",
+      "title": "A Plague Tale: Innocence",
+      "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "1.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/94c6f4bae8f423d6f4d1d14b06baf4777cc950efe7954aafd746288baa8b92ba",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/db892c8fb383e49ebbb53b820a3da43a45d1d9d56c23ec621991d03e9e2d6f38",
+      "description": "Format: FPKG\nFollow the critically acclaimed tale of young Amicia and her little brother Hugo, in a heartrending journey through the darkest hours of history. Hunted by Inquisition soldiers and surrounded by unstoppable swarms of rats, Amicia and Hugo will come to know and trust each other. As they struggle to survive against overwhelming odds, they will fight to find purpose in this brutal, unforgiving world. Enjoy 4K resolution, 60FPS, highly improved visuals and fast loading on PlayStation®5.\nRegion: EUR\nFirmware: 2.xx+\nCredits: Thanks to DUPLEX &amp; Dorukhan &amp; SPX for the Files and Pkykzhack for DLCs and @streetf22 for the fpkg file\nUpdated: 2026-09-22T05:51:26.508Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "FPKG · Viki",
+          "url": "https://vikingfile.com/f/zGcQCGn84F"
+        },
+        {
+          "name": "FPKG · Viki - DLC",
+          "url": "https://vikingfile.com/f/ZR4pu6xw7P"
+        }
+      ],
+      "sizeBytes": 35970351104
     },
     {
       "titleId": "PPSA03973",
