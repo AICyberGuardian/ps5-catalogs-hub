@@ -10,7 +10,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/1781ef892d65b83c157155141b3b7fab9541467ab292c8f2f1af7b547457ee00",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/fce539c17eb9799969ac1efe88a8e4734b191d594907a47d2952e0500e5a9fd1",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA15185, v01.000.016, EUR, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: Drakull_real; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA15185, v01.000.016, EUR, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: Drakull_real; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: Note: Italian Mod added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
         {

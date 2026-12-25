@@ -387,6 +387,10 @@
         {
           "name": "Arabic FPKG · Gofile (arabic patch for pippo release)",
           "url": "https://gofile.io/d/A6c60HLs"
+        },
+        {
+          "name": "Arabic FPKG · Viki (Arabic Lang)",
+          "url": "https://vikingfile.com/f/JV5FTeQLVC"
         }
       ],
       "sizeBytes": 71940702208
@@ -16915,11 +16919,7 @@
       "downloadLinks": [
         {
           "name": "Arabic FPKG · Viki (+Arabic Lang)",
-          "url": "https://vikingfile.com/f/Fe4ZJwus6C"
-        },
-        {
-          "name": "Arabic FPKG · Viki (Arabic Lang)",
-          "url": "https://vikingfile.com/f/QDuIZlMKLm"
+          "url": "https://vikingfile.com/f/mjWQ0LPf8T"
         }
       ],
       "sizeBytes": 100351910871

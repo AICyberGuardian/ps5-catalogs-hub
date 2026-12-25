@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-25T13:13:56Z",
+  "generatedAt": "2026-12-25T19:37:07Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -302,7 +302,7 @@
     {
       "titleId": "HBPHARAOH2KPS5DEBU",
       "title": "ps5debug-NG",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "dev",
       "posterUrl": "https://avatars.githubusercontent.com/u/5753365?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/5753365?s=256&v=4",
@@ -310,8 +310,8 @@
       "downloadSource": "https://github.com/Pharaoh2k/ps5debug-NG",
       "downloadLinks": [
         {
-          "name": "ps5debug-NG_v1.3.3.elf (payload)",
-          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf"
+          "name": "ps5debug-NG_v1.3.4.elf (payload)",
+          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf"
         }
       ],
       "author": "Pharaoh2k",
@@ -1633,7 +1633,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.2",
+      "version": "v14.0.3",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1641,16 +1641,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.2.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.3.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip"
         },
         {
-          "name": "ps5upload-14.0.2.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf"
+          "name": "ps5upload-14.0.3.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.2.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-PS5-FAKE99261-14.0.2.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.3.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-PS5-FAKE99261-14.0.3.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2314,20 +2314,24 @@
     {
       "titleId": "HBXF1REBALLXWKSTOR",
       "title": "WK Store",
-      "version": "v1.2.6",
+      "version": "v1.2.7",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/store/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/assets/pic0.png",
-      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
+      "description": "PS5 WebKit jailbreak host for the Store tile or Media tab (6.00 to 14.42: ElNino, Wobkot, Relapse) with Elf Launcher or Payload Manager.",
       "downloadSource": "https://github.com/X-F1REBALL-X/wk-store",
       "downloadLinks": [
         {
-          "name": "WK_Store_V1.2.6.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_V1.2.6.elf"
+          "name": "WK_Store_V1.2.7.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Store_V1.2.7.elf"
         },
         {
-          "name": "WK_Store_Restore_V1.2.6.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_Restore_V1.2.6.elf"
+          "name": "WK_Autoloader_V1.2.7.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Autoloader_V1.2.7.elf"
+        },
+        {
+          "name": "WK_Store_Restore_V1.2.7.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Store_Restore_V1.2.7.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -2952,7 +2956,7 @@
     {
       "titleId": "HBXF1REBALLXHEARBR",
       "title": "HearBridge PS5",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/docs/img/banner.png",
@@ -2960,8 +2964,8 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "downloadLinks": [
         {
-          "name": "HearBridge-1.5.2.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf"
+          "name": "HearBridge-1.5.3.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -3044,7 +3048,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "Prospero Themes",
-      "version": "01.000.043",
+      "version": "01.000.044",
       "category": "mods",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
@@ -3053,7 +3057,7 @@
       "downloadLinks": [
         {
           "name": "PPSA90210.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip"
+          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.044/PPSA90210.zip"
         }
       ],
       "author": "Darkatek7",
@@ -3223,24 +3227,24 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
-      "description": "Package installer for PS5",
+      "description": "Homebrew Game & App Package installer for PS5",
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
-          "name": "BlackBox-2.1.7.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/BlackBox-2.1.7.exfat"
+          "name": "BlackBox-2.1.8.exfat (image)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/BlackBox-2.1.8.exfat"
         },
         {
           "name": "PPSA11453.zip (app)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -3311,7 +3315,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3319,8 +3323,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.3.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.3/Spectrum_Library_2.0.3.pkg"
+          "name": "Spectrum_Library_2.0.4.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.4/Spectrum_Library_2.0.4.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -3555,25 +3559,6 @@
       "author": "Portablelle",
       "repo": "Portablelle/OpenNOW-PS5",
       "upstreamId": "portablelle/opennow-ps5"
-    },
-    {
-      "titleId": "HBRAFAELNGPXBOXCLO",
-      "title": "xbox cloud gaming ps5",
-      "version": "v1.6.9",
-      "category": "streaming",
-      "posterUrl": "https://avatars.githubusercontent.com/u/37098851?s=256&v=4",
-      "originalPosterUrl": "https://avatars.githubusercontent.com/u/37098851?s=256&v=4",
-      "description": "TEMPORARY update bridge for PSBox Cloud Gaming v1.6.3 and older. Official repository: github.com/RafaelNGP/psbox-cloud-gaming",
-      "downloadSource": "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5",
-      "downloadLinks": [
-        {
-          "name": "PPSA99810.zip (app)",
-          "url": "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5/releases/download/v1.6.9/PPSA99810.zip"
-        }
-      ],
-      "author": "RafaelNGP",
-      "repo": "RafaelNGP/xbox-cloud-gaming-ps5",
-      "upstreamId": "rafaelngp/xbox-cloud-gaming-ps5"
     },
     {
       "titleId": "HBS0LITONROMMPS",
@@ -3938,7 +3923,7 @@
     {
       "titleId": "HBMILADRTXBREEZE",
       "title": "Breeze",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/MiladRTX/Breeze/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MiladRTX/Breeze/main/app/sce_sys/icon0.png",
@@ -3947,11 +3932,11 @@
       "downloadLinks": [
         {
           "name": "PPSA92878.zip (app)",
-          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip"
+          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/PPSA92878.zip"
         },
         {
           "name": "breeze.elf (payload)",
-          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/breeze.elf"
+          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/breeze.elf"
         }
       ],
       "author": "MiladRTX",
@@ -4113,7 +4098,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.3",
+      "version": "v2.17.4",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4122,15 +4107,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.3.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.4.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf"
         }
       ],
       "author": "strongt1me",
@@ -4159,7 +4144,7 @@
     {
       "titleId": "HBXF1REBALLXELFLAU",
       "title": "Elf Launcher",
-      "version": "v2.1.7",
+      "version": "v2.1.8",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/elf-launcher/main/host/hbinstall/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/elf-launcher/main/docs/img/banner-purple.png",
@@ -4168,7 +4153,7 @@
       "downloadLinks": [
         {
           "name": "elf-launcher.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf"
+          "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -4860,7 +4845,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.14.0-beta.8",
+      "version": "v0.14.0-beta.9",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4868,16 +4853,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.49.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-kit-0.49.zip"
+          "name": "playden-kit-0.51.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-kit-0.51.zip"
         },
         {
-          "name": "playden-ps5-0.14.0-beta.8.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-ps5-0.14.0-beta.8.zip"
+          "name": "playden-ps5-0.14.0-beta.9.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-ps5-0.14.0-beta.9.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5352,20 +5337,20 @@
     {
       "titleId": "HBSTRONGT1MEPS5USB",
       "title": "USB-Formatierer",
-      "version": "v2.6.86",
+      "version": "v2.6.87",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/usb_format/app/sce_sys/pic0.png",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.42) – web UI, app tile and programs for Windows and Linux",
       "downloadSource": "https://github.com/strongt1me/ps5-usb-formatierer",
       "downloadLinks": [
         {
           "name": "PPSA86920.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/PPSA86920.zip"
         },
         {
           "name": "usb_format.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf"
+          "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/usb_format.elf"
         }
       ],
       "author": "strongt1me",
@@ -5375,7 +5360,7 @@
     {
       "titleId": "HBSUNNYQEENAUTOKST",
       "title": "autokstuff",
-      "version": "v1.5",
+      "version": "v1.6",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/649698?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/649698?s=256&v=4",
@@ -5384,7 +5369,7 @@
       "downloadLinks": [
         {
           "name": "autokstuff.elf (payload)",
-          "url": "https://github.com/sunnyqeen/autokstuff/releases/download/v1.5/autokstuff.elf"
+          "url": "https://github.com/sunnyqeen/autokstuff/releases/download/v1.6/autokstuff.elf"
         }
       ],
       "author": "sunnyqeen",
@@ -5573,25 +5558,6 @@
       "author": "Marice",
       "repo": "Marice/ps5-payloader",
       "upstreamId": "marice/ps5-payloader"
-    },
-    {
-      "titleId": "HBLOZAZAMASTROPIXE",
-      "title": "Pixel Museum",
-      "version": "v0.1.8",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/LoZazaMastro/Pixel-Museum/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/LoZazaMastro/Pixel-Museum/main/website/assets/social-preview.png",
-      "description": "The games we played. The world we grew up in. An independent, interactive museum for PS5.",
-      "downloadSource": "https://github.com/LoZazaMastro/Pixel-Museum",
-      "downloadLinks": [
-        {
-          "name": "PPSA70421.zip (app)",
-          "url": "https://github.com/LoZazaMastro/Pixel-Museum/releases/download/v0.1.8/PPSA70421.zip"
-        }
-      ],
-      "author": "LoZazaMastro",
-      "repo": "LoZazaMastro/Pixel-Museum",
-      "upstreamId": "lozazamastro/pixel-museum"
     },
     {
       "titleId": "HBFREEFELTSTORETIL",
@@ -7162,7 +7128,7 @@
     },
     {
       "titleId": "HBSASCHB2BMEGAMANB",
-      "title": "Cyberworld Endless",
+      "title": "Mega Man Battle Network Cyberworld Endless",
       "version": "v0.29.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
@@ -7228,7 +7194,7 @@
     {
       "titleId": "HBSHWANPS5PULSE",
       "title": "Pulse",
-      "version": "01.000.003",
+      "version": "01.000.004",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/shwan-ps5/pulse/main/ps5/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/shwan-ps5/pulse/main/docs/media/play-everything-on.jpg",
@@ -7236,8 +7202,8 @@
       "downloadSource": "https://github.com/shwan-ps5/pulse",
       "downloadLinks": [
         {
-          "name": "Pulse-01.000.003.zip (app)",
-          "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip"
+          "name": "Pulse-01.000.004.zip (app)",
+          "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.004/Pulse-01.000.004.zip"
         }
       ],
       "author": "shwan-ps5",
