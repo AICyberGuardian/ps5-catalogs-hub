@@ -5393,6 +5393,52 @@
       "formatLabel": "exFAT · PKG"
     },
     {
+      "titleId": "PPSA29920",
+      "title": "Aliens Fireteam Elite 2",
+      "version": "01.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Aliens_Fireteam_Elite_2.avif",
+      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/D29De8QT#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/L8k44lQH#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 52613349376,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Backport"
+      ],
+      "fileFormat": [
+        "Backport"
+      ],
+      "_enrichedAt": "2026-12-25T04:04:26.520075+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "aliens-fireteam",
+        "rawgName": "Aliens: Fireteam Elite",
+        "rating": 2.89,
+        "metacritic": 69,
+        "released": "2021-08-23",
+        "genres": [
+          "Shooter",
+          "Action",
+          "RPG"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/bb8/bb8a1de04cf151b55bcb9b5a38ba9a0b.jpg"
+      },
+      "formatLabel": "Backport"
+    },
+    {
       "titleId": "PPSA14735",
       "title": "Alisa Developers Cut",
       "version": "01.003.000",
@@ -7614,7 +7660,7 @@
         "exFAT",
         "FPKG"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.404900+00:00",
+      "_enrichedAt": "2026-12-25T04:04:27.289425+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "arcade-paradise",
@@ -10155,192 +10201,6 @@
       "formatLabel": "FPKG · exFAT · Backport 4.xx"
     },
     {
-      "titleId": "PPSA20397",
-      "title": "Assassins Creed Shadows",
-      "version": "01.019.076",
-      "category": "game",
-      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87cu.jpg",
-      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA20397, v1.019.076, 4.xx, EUR\nSize: 121 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT BP 4.xx 122 Go]",
-          "url": "https://akirabox.com/QN9mEZRwR36d/file",
-          "group": "exFAT · Backport 4.xx",
-          "version": "01.019.076",
-          "fileName": "PPSA20397.7z",
-          "sizeBytes": 130964290273,
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 122 Go]",
-          "url": "https://datanodes.to/v4om96ig02ge",
-          "group": "exFAT · Backport 4.xx",
-          "version": "01.019.076",
-          "fileName": "PPSA20397.7z",
-          "sizeBytes": 130996502528,
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 122 Go EUR]",
-          "url": "https://filekeeper.net/ez6pamsm0155",
-          "group": "exFAT · Backport 4.xx",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "PPSA20397.7z",
-          "sizeBytes": 130996502528,
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx EUR]",
-          "url": "https://datavaults.co/mr6royiaqwg0",
-          "group": "exFAT · Backport 4.xx",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "PPSA20397",
-          "mirror": "Vault"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 143 Go]",
-          "url": "https://akirabox.com/LJlGn7L16m15/file",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia",
-          "fileName": "PSA20397-Compressed.7z",
-          "sizeBytes": 153330332467
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 143 Go]",
-          "url": "https://vikingfile.com/f/ju5I85iEtQ",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki",
-          "fileName": "PPSA20397-Compressed.7z",
-          "sizeBytes": 153330332467
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 143 Go]",
-          "url": "https://datanodes.to/ht2eqdstpro2",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Data",
-          "fileName": "PPSA20397-Compressed.7z",
-          "sizeBytes": 153330332467
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 143 Go]",
-          "url": "https://filekeeper.net/fp7ewx9ucr4f",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Filek",
-          "fileName": "PPSA20397-Compressed.7z",
-          "sizeBytes": 153330332467
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/rk972p8c5rub",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault",
-          "fileName": "PPSA20397-Compressed.7z"
-        },
-        {
-          "name": "[GAME FPKG PKG APR-EMU Folder EUR]",
-          "url": "https://www.mediafire.com/file/54z5z5yi1gm73e5/[DLPSGAME.COM]-PPSA20397-app0.part01.rar/file",
-          "group": "Standard",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[GAME FPKG PKG APR-EMU Folder 11 Go EUR]",
-          "url": "https://1fichier.com/?qz0ove0zuz7muk1jnxa2",
-          "group": "Standard",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
-          "sizeBytes": 11413875589,
-          "mirror": "1File"
-        },
-        {
-          "name": "[GAME FPKG PKG APR-EMU Folder]",
-          "url": "https://www.rootz.so/d/QkD6e",
-          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[GAME FPKG PKG APR-EMU Folder 17 Go EUR]",
-          "url": "https://akirabox.com/EL73g0e4az9B/file",
-          "fileName": "Assetto Corsa Competizione-[DLPSGAME.COM].rar",
-          "sizeBytes": 18769007083,
-          "mirror": "Akia",
-          "group": "Standard",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397"
-        },
-        {
-          "name": "[DLC exFAT 4 Mo EUR]",
-          "url": "https://filekeeper.net/t89kg6vfktko",
-          "group": "exFAT · DLC",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "All_6DLCs_DUPLEX.rar",
-          "sizeBytes": 4089446,
-          "mirror": "Filek"
-        },
-        {
-          "name": "[DLC exFAT 4 Mo EUR]",
-          "url": "https://datanodes.to/ftbgwrowjlhc",
-          "group": "exFAT · DLC",
-          "version": "01.019.076",
-          "region": "EUR",
-          "editionId": "PPSA20397",
-          "fileName": "All_6DLCs_DUPLEX.rar",
-          "sizeBytes": 4089446,
-          "mirror": "Data"
-        },
-        {
-          "name": "[DLC exFAT]",
-          "url": "https://datavaults.co/cqhsvl7zxdyo",
-          "group": "exFAT · DLC",
-          "mirror": "Vault",
-          "fileName": "All_6DLCs_DUPLEX.rar"
-        }
-      ],
-      "sizeBytes": 315680096256,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "FPKG · exFAT · Backport"
-      ],
-      "fileFormat": [
-        "Backport",
-        "FPKG",
-        "exFAT",
-        "Folder",
-        "PKG",
-        "APR-EMU",
-        "Backport 4.xx",
-        "RAR"
-      ],
-      "_enrichedAt": "2026-12-17T04:03:58.526787+00:00",
-      "_rawgMatched": false,
-      "metadata": {
-        "rawgSlug": "assassins-creed-shadows",
-        "rawgName": "Assassin's Creed Shadows",
-        "rating": 3.18,
-        "metacritic": null,
-        "released": "2025-03-20",
-        "genres": [
-          "Adventure",
-          "Action"
-        ]
-      },
-      "_igdbEnrichedAt": "2026-06-28T22:19:26.657907+00:00",
-      "_igdbMatched": true,
-      "formatLabel": "FPKG · exFAT · Backport"
-    },
-    {
       "titleId": "PPSA20396",
       "title": "Assassins Creed Shadows",
       "version": "01.019.076",
@@ -10780,6 +10640,210 @@
       "_igdbEnrichedAt": "2026-06-28T21:35:25.868453+00:00",
       "_igdbMatched": true,
       "formatLabel": "PKG · Backport 4.xx"
+    },
+    {
+      "titleId": "PPSA20397",
+      "title": "Assassins Creed Shadows Premium Edition",
+      "version": "01.019.076",
+      "category": "game",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87cu.jpg",
+      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA20397, v1.019.076, 4.xx, EUR\nSize: 121 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/zghHt87k#VikingFile",
+          "group": "exFAT · Dump",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/nadbSV3J#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 122 Go]",
+          "url": "https://akirabox.com/QN9mEZRwR36d/file",
+          "group": "exFAT · Backport 4.xx",
+          "version": "01.019.076",
+          "fileName": "PPSA20397.7z",
+          "sizeBytes": 130964290273,
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 122 Go]",
+          "url": "https://datanodes.to/v4om96ig02ge",
+          "group": "exFAT · Backport 4.xx",
+          "version": "01.019.076",
+          "fileName": "PPSA20397.7z",
+          "sizeBytes": 130996502528,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 122 Go EUR]",
+          "url": "https://filekeeper.net/ez6pamsm0155",
+          "group": "exFAT · Backport 4.xx",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "PPSA20397.7z",
+          "sizeBytes": 130996502528,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx EUR]",
+          "url": "https://datavaults.co/mr6royiaqwg0",
+          "group": "exFAT · Backport 4.xx",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "PPSA20397",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 143 Go]",
+          "url": "https://akirabox.com/LJlGn7L16m15/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "PSA20397-Compressed.7z",
+          "sizeBytes": 153330332467
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 143 Go]",
+          "url": "https://vikingfile.com/f/ju5I85iEtQ",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki",
+          "fileName": "PPSA20397-Compressed.7z",
+          "sizeBytes": 153330332467
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 143 Go]",
+          "url": "https://datanodes.to/ht2eqdstpro2",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Data",
+          "fileName": "PPSA20397-Compressed.7z",
+          "sizeBytes": 153330332467
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 143 Go]",
+          "url": "https://filekeeper.net/fp7ewx9ucr4f",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Filek",
+          "fileName": "PPSA20397-Compressed.7z",
+          "sizeBytes": 153330332467
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/rk972p8c5rub",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault",
+          "fileName": "PPSA20397-Compressed.7z"
+        },
+        {
+          "name": "[GAME FPKG PKG APR-EMU Folder EUR]",
+          "url": "https://www.mediafire.com/file/54z5z5yi1gm73e5/[DLPSGAME.COM]-PPSA20397-app0.part01.rar/file",
+          "group": "Standard",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[GAME FPKG PKG APR-EMU Folder 11 Go EUR]",
+          "url": "https://1fichier.com/?qz0ove0zuz7muk1jnxa2",
+          "group": "Standard",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
+          "sizeBytes": 11413875589,
+          "mirror": "1File"
+        },
+        {
+          "name": "[GAME FPKG PKG APR-EMU Folder]",
+          "url": "https://www.rootz.so/d/QkD6e",
+          "fileName": "[DLPSGAME.COM]-PPSA20397-app0.part01.rar",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[GAME FPKG PKG APR-EMU Folder 17 Go EUR]",
+          "url": "https://akirabox.com/EL73g0e4az9B/file",
+          "fileName": "Assetto Corsa Competizione-[DLPSGAME.COM].rar",
+          "sizeBytes": 18769007083,
+          "mirror": "Akia",
+          "group": "Standard",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397"
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://link-vault.org/c/siZba1X2#FileKeeper",
+          "group": "exFAT · DLC",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[DLC exFAT 4 Mo EUR]",
+          "url": "https://filekeeper.net/t89kg6vfktko",
+          "group": "exFAT · DLC",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "All_6DLCs_DUPLEX.rar",
+          "sizeBytes": 4089446,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[DLC exFAT 4 Mo EUR]",
+          "url": "https://datanodes.to/ftbgwrowjlhc",
+          "group": "exFAT · DLC",
+          "version": "01.019.076",
+          "region": "EUR",
+          "editionId": "PPSA20397",
+          "fileName": "All_6DLCs_DUPLEX.rar",
+          "sizeBytes": 4089446,
+          "mirror": "Data"
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://datavaults.co/cqhsvl7zxdyo",
+          "group": "exFAT · DLC",
+          "mirror": "Vault",
+          "fileName": "All_6DLCs_DUPLEX.rar"
+        }
+      ],
+      "sizeBytes": 355408543744,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "FPKG · exFAT · Backport"
+      ],
+      "fileFormat": [
+        "Backport",
+        "FPKG",
+        "exFAT",
+        "Folder",
+        "PKG",
+        "APR-EMU",
+        "Backport 4.xx",
+        "RAR"
+      ],
+      "_enrichedAt": "2026-12-17T04:03:58.526787+00:00",
+      "_rawgMatched": false,
+      "metadata": {
+        "rawgSlug": "assassins-creed-shadows",
+        "rawgName": "Assassin's Creed Shadows",
+        "rating": 3.18,
+        "metacritic": null,
+        "released": "2025-03-20",
+        "genres": [
+          "Adventure",
+          "Action"
+        ]
+      },
+      "_igdbEnrichedAt": "2026-06-28T22:19:26.657907+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "FPKG · exFAT · Backport"
     },
     {
       "titleId": "PPSA01491",
@@ -15191,27 +15255,9 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://akirabox.com/LJlGnWOAVm15/file",
+          "url": "https://datanodes.to/nrrph9im59cx",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/1Uh2ipiv9q",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://filekeeper.net/3hfvafqkpr1m",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/raxfki3lzc7r",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
+          "mirror": "Data"
         },
         {
           "name": "[#01 GAME PKG EUR]",
@@ -17125,6 +17171,18 @@
       "description": "Format: exFAT · PKG · Backport\nTags: PPSA14002, v01.000, EUR\nSize: 92 GB\nPassword: SuperPSX\nVoices: English\nWorks on 7.xx and higher\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/OToQTfaT#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/TPXKdsd9#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
+        {
           "name": "[GAME exFAT BP 4.xx 102 Go]",
           "url": "https://akirabox.com/dZxG5oWaP3Vj/file",
           "group": "exFAT · Backport 4.xx",
@@ -17295,7 +17353,7 @@
           "mirror": "Rootz"
         }
       ],
-      "sizeBytes": 165356240896,
+      "sizeBytes": 176093659136,
       "downloadSource": "https://phoenixdl.com",
       "source": [
         "exFAT · PKG · Backport"
@@ -25030,12 +25088,12 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-23T05:12:16.579732+00:00",
+      "_enrichedAt": "2026-12-25T04:04:27.289460+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "cairn",
         "rawgName": "Cairn",
-        "rating": 4.14,
+        "rating": 4.09,
         "metacritic": null,
         "released": "2026-01-28",
         "genres": [
@@ -27985,7 +28043,7 @@
         "PKG"
       ],
       "sizeBytes": 33285996544,
-      "_enrichedAt": "2026-12-09T05:12:29.024252+00:00",
+      "_enrichedAt": "2026-12-25T04:04:28.757913+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "charons-staircase",
@@ -38998,12 +39056,6 @@
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/wwt22u6ycT",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT BP 4.xx USA]",
           "url": "https://buzzheavier.com/k771uobz5dkl",
           "group": "exFAT · Backport 4.xx",
@@ -39115,12 +39167,6 @@
           "fileName": "DLC_Psykzhack.rar",
           "sizeBytes": 824064,
           "mirror": "Akia"
-        },
-        {
-          "name": "[DLC exFAT]",
-          "url": "https://vikingfile.com/f/fp8UM6vz9P",
-          "group": "exFAT · DLC",
-          "mirror": "Viki"
         },
         {
           "name": "[DLC FPKG PKG 1 Mo USA]",
@@ -39259,7 +39305,7 @@
         "FPKG",
         "PKG"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.404952+00:00",
+      "_enrichedAt": "2026-12-25T04:04:28.757810+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "deadcraft",
@@ -41020,12 +41066,6 @@
           "fileName": "PPSA01670.exfat",
           "sizeBytes": 77395310673,
           "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT]",
-          "url": "https://vikingfile.com/f/zmdHhtGsWO",
-          "group": "exFAT",
-          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT 72 Go]",
@@ -49841,12 +49881,6 @@
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT]",
-          "url": "https://vikingfile.com/f/FsPFEuqPjp",
-          "group": "exFAT",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT 79 Go USA]",
           "url": "https://datanodes.to/26w9yvhheume",
           "group": "exFAT",
@@ -56692,9 +56726,15 @@
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/rkEjlTYtBu",
+          "url": "https://datanodes.to/xj024ppcyjni",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/9oh5if0dzuek",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[GAME exFAT BP EUR v1.000]",
@@ -57109,7 +57149,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-09T05:12:28.920438+00:00",
+      "_enrichedAt": "2026-12-25T04:04:29.459949+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -61552,9 +61592,51 @@
         },
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://vikingfile.com/f/4bsjoMRrxp",
+          "url": "https://datanodes.to/cdstxasfxx3z",
           "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://filekeeper.net/9molr4f65p9q",
+          "group": "exFAT · Dump",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://datavaults.co/w6wp9dwciny2",
+          "group": "exFAT · Dump",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://akirabox.com/9QWmpAr7L3EB/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/MQOHVfDwMx",
+          "group": "exFAT · Backport 4.xx",
           "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datanodes.to/xk905zjezp5g",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://filekeeper.net/9jnmq8g8wh8o",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[#01 GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/xf2bqbiefu3e",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[GAME exFAT BP 4.xx 76 Go]",
@@ -61589,7 +61671,7 @@
           "mirror": "Filek"
         },
         {
-          "name": "[#01 GAME exFAT BP 4.xx]",
+          "name": "[#02 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/160fyetpz3wy",
           "group": "exFAT · Backport 4.xx",
           "fileName": "PPSA24662 exfat",
@@ -61628,7 +61710,7 @@
           "sizeBytes": 71725953843
         },
         {
-          "name": "[#02 GAME exFAT BP 4.xx]",
+          "name": "[#03 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/z1f4anuzbu73",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Vault",
@@ -62736,7 +62818,7 @@
         "exFAT",
         "FPKG"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.593627+00:00",
+      "_enrichedAt": "2026-12-25T04:04:28.757861+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "far-changing-tides",
@@ -80616,7 +80698,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-09T05:12:28.920463+00:00",
+      "_enrichedAt": "2026-12-25T04:04:29.459973+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -83646,12 +83728,6 @@
           "mirror": "Akia",
           "fileName": "PPSA17905.7z",
           "sizeBytes": 124543314165
-        },
-        {
-          "name": "[GAME exFAT BP]",
-          "url": "https://vikingfile.com/f/ytlAdbExPm",
-          "group": "exFAT · Backport",
-          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 116 Go]",
@@ -89142,6 +89218,39 @@
       "_igdbEnrichedAt": "2026-06-28T21:36:53.593427+00:00",
       "_igdbMatched": true,
       "formatLabel": "PKG"
+    },
+    {
+      "titleId": "PPSA07520",
+      "title": "Instant Sports All Stars",
+      "version": "01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Instant_Sports_All_Stars.avif",
+      "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/wZWualFM#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://link-vault.org/c/C3ZE8WHW#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 1073741824,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "exFAT"
+      ],
+      "fileFormat": [
+        "exFAT"
+      ],
+      "_enrichedAt": "2026-12-25T04:04:27.289398+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "exFAT"
     },
     {
       "titleId": "PPSA04319",
@@ -101095,12 +101204,6 @@
           "sizeBytes": 27992449351
         },
         {
-          "name": "[GAME exFAT BP]",
-          "url": "https://vikingfile.com/f/XkiG2vMkBp",
-          "group": "exFAT · Backport",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME PKG USA]",
           "url": "https://vikingfile.com/f/2hlmuAlxRy",
           "group": "Standard",
@@ -101141,12 +101244,6 @@
           "mirror": "Akia",
           "fileName": "All_6DLCs_Pkykzhack.rar",
           "sizeBytes": 5788139
-        },
-        {
-          "name": "[DLC exFAT]",
-          "url": "https://vikingfile.com/f/Sx06PutuWZ",
-          "group": "exFAT · DLC",
-          "mirror": "Viki"
         },
         {
           "name": "[FIX BP 39 Mo USA]",
@@ -119381,7 +119478,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-09T05:12:31.359526+00:00",
+      "_enrichedAt": "2026-12-25T04:04:29.540493+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -123483,6 +123580,12 @@
           "mirror": "Akia",
           "fileName": "PPSA01716-Compressed.7z",
           "sizeBytes": 33264521707
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/89suBBgK5i",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 4.xx 31 Go]",
@@ -135588,7 +135691,7 @@
       "fileFormat": [
         "Backport"
       ],
-      "_enrichedAt": "2026-12-09T05:12:28.920470+00:00",
+      "_enrichedAt": "2026-12-25T04:04:29.677283+00:00",
       "_rawgMatched": false,
       "formatLabel": "Backport"
     },
@@ -137229,12 +137332,6 @@
           "url": "https://filekeeper.net/wz1ptnwipt5j",
           "group": "exFAT · Dump",
           "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://akirabox.com/gXeGOAwaA3Aa/file",
-          "group": "exFAT · Dump",
-          "mirror": "Akia"
         },
         {
           "name": "[#01 GAME exFAT Dump]",
@@ -153460,12 +153557,12 @@
         "Backport 4.xx",
         "Backport 9.xx"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.685362+00:00",
+      "_enrichedAt": "2026-12-25T04:04:28.757889+00:00",
       "_rawgMatched": true,
       "metadata": {
         "rawgSlug": "samson",
         "rawgName": "Samson",
-        "rating": 2.15,
+        "rating": 2.07,
         "metacritic": null,
         "released": "2026-04-08",
         "genres": [
@@ -192487,7 +192584,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-12-09T05:12:31.648144+00:00",
+      "_enrichedAt": "2026-12-25T04:04:30.360755+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -214966,6 +215063,12 @@
           "version": "01.033",
           "fileName": "PPSA07836",
           "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP]",
+          "url": "https://akirabox.com/Z9dzBPQ85mk1/file",
+          "group": "exFAT · Backport",
+          "mirror": "Akia"
         },
         {
           "name": "[GAME exFAT BP]",
