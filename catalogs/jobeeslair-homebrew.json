@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-26T11:30:23Z",
+  "generatedAt": "2026-12-26T17:26:45Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -626,7 +626,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.18",
+      "version": "v0.3.19",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -634,12 +634,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.18.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf"
+          "name": "patchdl_0.3.19.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf"
         },
         {
-          "name": "PatchDL_v0.3.18.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/PatchDL_v0.3.18.zip"
+          "name": "PatchDL_v0.3.19.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/PatchDL_v0.3.19.zip"
         }
       ],
       "author": "knutwurst",
@@ -1633,24 +1633,24 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.7",
+      "version": "v14.0.8",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.7.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/PS5Upload-Play-FAKE99261-14.0.7.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.8.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-FAKE99261-14.0.8.zip"
         },
         {
-          "name": "ps5upload-14.0.7.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf"
+          "name": "ps5upload-14.0.8.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.7.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/PS5Upload-Play-PS5-FAKE99261-14.0.7.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.8.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-PS5-FAKE99261-14.0.8.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1783,29 +1783,29 @@
     },
     {
       "titleId": "HBSEREGONWARZFTPD",
-      "title": "zftpd",
-      "version": "v1.8.0",
+      "title": "Linux",
+      "version": "v1.9.0-beta",
       "category": "files",
       "posterUrl": "",
-      "originalPosterUrl": "",
+      "originalPosterUrl": "https://raw.githubusercontent.com/seregonwar/zftpd/main/docs/images/web-light.png",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "downloadSource": "https://github.com/seregonwar/zftpd",
       "downloadLinks": [
         {
-          "name": "zftpd-ps5-v1.8.0.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.bin"
+          "name": "zftpd-ps5-v1.9.0-beta.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.bin"
         },
         {
-          "name": "zftpd-ps5-v1.8.0.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf"
+          "name": "zftpd-ps5-v1.9.0-beta.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.8.0.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.bin"
+          "name": "zftpd-ps5-zhttp-v1.9.0-beta.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.bin"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.8.0.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf"
+          "name": "zftpd-ps5-zhttp-v1.9.0-beta.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf"
         }
       ],
       "author": "seregonwar",
@@ -2715,7 +2715,7 @@
     {
       "titleId": "HBMORTALJINXMORTAL",
       "title": "Mortalfin",
-      "version": "1.0.0-beta.5",
+      "version": "1.0.0",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
@@ -2723,8 +2723,8 @@
       "downloadSource": "https://github.com/mortaljinx/mortalfin",
       "downloadLinks": [
         {
-          "name": "Mortalfin-1.0.0-beta.5.zip (app)",
-          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0-beta.5/Mortalfin-1.0.0-beta.5.zip"
+          "name": "Mortalfin-1.0.0.zip (app)",
+          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0/Mortalfin-1.0.0.zip"
         }
       ],
       "author": "mortaljinx",
@@ -3048,7 +3048,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "Prospero Themes",
-      "version": "01.000.046",
+      "version": "01.000.048",
       "category": "mods",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
@@ -3057,7 +3057,7 @@
       "downloadLinks": [
         {
           "name": "PPSA90210.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.046/PPSA90210.zip"
+          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.048/PPSA90210.zip"
         }
       ],
       "author": "Darkatek7",
@@ -4098,7 +4098,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.5",
+      "version": "v2.17.6",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4107,15 +4107,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.5.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.6.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/PS5_Cooling_System_Center_v2.17.6.elf"
         }
       ],
       "author": "strongt1me",

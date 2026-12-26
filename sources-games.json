@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-26T11:30:26Z",
+  "generatedAt": "2026-12-26T17:26:47Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2224,
-      "sha256": "785a9f1a02a6b4e35617c18d0ded21843dd2b1abaa5758635a0d88313c18cff8",
+      "sha256": "3332108061b31b269c19ad3037b54dac13e692b6a1d690b147b5117fd95a1159",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -20,22 +20,22 @@
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/zer0.json",
       "items": 57,
       "sha256": "f6ab4dd0fece3f7aa4a2707f4ec00ef0141888d3472c224d7719b02081927aed",
-      "upstream": "https://pegasus-dl.dev/catalogs/zer0.json"
+      "upstream": "https://raw.githubusercontent.com/nexgen999/evoX-CoreOS/main/json/pegasus-dl/zer0.json"
     },
     {
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
       "items": 1033,
-      "sha256": "82d7abdf41aa00141edc6782ceedb125e8beeaa923e407c209e53ea7e20fd641",
+      "sha256": "517b6e4927e6f70c67c679f6e40c397445b528aaba1e4483315a3f05edab5080",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1351,
-      "sha256": "85b248d54ba2eb3934a06827771137b90325eb1a593e6f809e4e307121584fef",
+      "items": 1352,
+      "sha256": "c30f3291bba78d00c6c9c14aeb8465f4ba175574bac51ddd715b9e9ff096bd67",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Padrino Store",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/padrino-store.json",
       "items": 1912,
-      "sha256": "fc8dd6f9fc47c23fab6efc4989115df939e40306caacc52aef0dc55e97a54498",
+      "sha256": "f461c70573c863da6bd31f77a5f24b611eaea6cb57b8014bbeef0eb30580b4c1",
       "upstream": "https://pegasus-dl.dev/catalogs/padrino-store.json"
     },
     {
