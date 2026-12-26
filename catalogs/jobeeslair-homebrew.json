@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-25T19:37:07Z",
+  "generatedAt": "2026-12-26T11:30:23Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -106,7 +106,7 @@
     {
       "titleId": "HBITSBLURFPOORDS4",
       "title": "PoorDS4",
-      "version": "v0.3.0",
+      "version": "v0.3.1-beta.2",
       "category": "controllers",
       "posterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
@@ -115,19 +115,19 @@
       "downloadLinks": [
         {
           "name": "PoorDS4.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf"
         },
         {
           "name": "PoorDS4-stop.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf"
         },
         {
           "name": "PoorDS4-status.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf"
         },
         {
-          "name": "PoorDS4-v0.3.0.zip (archive-payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-v0.3.0.zip"
+          "name": "PoorDS4-v0.3.1-beta.2.zip (archive-payload)",
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-v0.3.1-beta.2.zip"
         }
       ],
       "author": "ItsBlurf",
@@ -1633,7 +1633,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.3",
+      "version": "v14.0.7",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/logo.png",
@@ -1641,16 +1641,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.3.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.7.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/PS5Upload-Play-FAKE99261-14.0.7.zip"
         },
         {
-          "name": "ps5upload-14.0.3.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf"
+          "name": "ps5upload-14.0.7.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.3.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-PS5-FAKE99261-14.0.3.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.7.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/PS5Upload-Play-PS5-FAKE99261-14.0.7.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1784,7 +1784,7 @@
     {
       "titleId": "HBSEREGONWARZFTPD",
       "title": "zftpd",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "category": "files",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -1792,20 +1792,20 @@
       "downloadSource": "https://github.com/seregonwar/zftpd",
       "downloadLinks": [
         {
-          "name": "zftpd-ps5-v1.7.2.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.bin"
+          "name": "zftpd-ps5-v1.8.0.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.bin"
         },
         {
-          "name": "zftpd-ps5-v1.7.2.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf"
+          "name": "zftpd-ps5-v1.8.0.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.7.2.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.bin"
+          "name": "zftpd-ps5-zhttp-v1.8.0.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.bin"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.7.2.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf"
+          "name": "zftpd-ps5-zhttp-v1.8.0.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf"
         }
       ],
       "author": "seregonwar",
@@ -2314,7 +2314,7 @@
     {
       "titleId": "HBXF1REBALLXWKSTOR",
       "title": "WK Store",
-      "version": "v1.2.7",
+      "version": "v1.2.8",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/store/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/X-F1REBALL-X/wk-store/main/assets/pic0.png",
@@ -2322,16 +2322,16 @@
       "downloadSource": "https://github.com/X-F1REBALL-X/wk-store",
       "downloadLinks": [
         {
-          "name": "WK_Store_V1.2.7.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Store_V1.2.7.elf"
+          "name": "WK_Store_V1.2.8.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.8/WK_Store_V1.2.8.elf"
         },
         {
-          "name": "WK_Autoloader_V1.2.7.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Autoloader_V1.2.7.elf"
+          "name": "WK_Autoloader_V1.2.8.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.8/WK_Autoloader_V1.2.8.elf"
         },
         {
-          "name": "WK_Store_Restore_V1.2.7.elf (payload)",
-          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.7/WK_Store_Restore_V1.2.7.elf"
+          "name": "WK_Store_Restore_V1.2.8.elf (payload)",
+          "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.8/WK_Store_Restore_V1.2.8.elf"
         }
       ],
       "author": "X-F1REBALL-X",
@@ -3048,7 +3048,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "Prospero Themes",
-      "version": "01.000.044",
+      "version": "01.000.046",
       "category": "mods",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoThemes/main/ThemeApp/sce_sys/icon0.png",
@@ -3057,7 +3057,7 @@
       "downloadLinks": [
         {
           "name": "PPSA90210.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.044/PPSA90210.zip"
+          "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.046/PPSA90210.zip"
         }
       ],
       "author": "Darkatek7",
@@ -3296,7 +3296,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.8",
+      "version": "native-v2.0.9",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3305,7 +3305,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.8/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.9/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
@@ -3315,7 +3315,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.4",
+      "version": "2.0.5",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3323,8 +3323,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.4.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.4/Spectrum_Library_2.0.4.pkg"
+          "name": "Spectrum_Library_2.0.5.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.5/Spectrum_Library_2.0.5.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -3426,7 +3426,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.400",
+      "version": "1.000.420",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3435,11 +3435,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -3563,7 +3563,7 @@
     {
       "titleId": "HBS0LITONROMMPS",
       "title": "RommPS",
-      "version": "dev-build",
+      "version": "v1.5.1",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/s0liton/RommPS/main/platform/ps5/app/rommps/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/s0liton/RommPS/main/assets/library.png",
@@ -3571,12 +3571,12 @@
       "downloadSource": "https://github.com/s0liton/RommPS",
       "downloadLinks": [
         {
-          "name": "PPSA76677-dev.zip (app)",
-          "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip"
+          "name": "PPSA76677.zip (app)",
+          "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/PPSA76677.zip"
         },
         {
           "name": "romm-sync.elf (payload)",
-          "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync.elf"
+          "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync.elf"
         }
       ],
       "author": "s0liton",
@@ -4098,7 +4098,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.4",
+      "version": "v2.17.5",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4107,15 +4107,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.4.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.5.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf"
         }
       ],
       "author": "strongt1me",
@@ -4304,7 +4304,7 @@
     {
       "titleId": "HBABROCOMAPS5CACHY",
       "title": "CachyOS on PS5",
-      "version": "m2linux-starter-pc8fe5",
+      "version": "image-2026-12-26",
       "category": "linux",
       "posterUrl": "",
       "originalPosterUrl": "https://raw.githubusercontent.com/abrocoma/PS5-CachyOS/main/images/gaming-mode.jpg",
@@ -4312,8 +4312,8 @@
       "downloadSource": "https://github.com/abrocoma/PS5-CachyOS",
       "downloadLinks": [
         {
-          "name": "m2loader.elf (payload)",
-          "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/m2linux-starter-pc8fe5/m2loader.elf"
+          "name": "ps5-linux-loader-badfe48.elf (payload)",
+          "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-26/ps5-linux-loader-badfe48.elf"
         }
       ],
       "author": "abrocoma",
@@ -4380,7 +4380,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.2",
+      "version": "v2.7.3-test2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4388,12 +4388,12 @@
       "downloadSource": "https://github.com/bornaradusin/PC5",
       "downloadLinks": [
         {
-          "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018-update.zip"
+          "name": "PPSA11018-test.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-test.zip"
         },
         {
-          "name": "PPSA11018.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip"
+          "name": "PPSA11018-update.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -5177,7 +5177,7 @@
     {
       "titleId": "HBPRESS5ELECTCRUX2",
       "title": "Crux2",
-      "version": "v1.0.28",
+      "version": "v1.0.29",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/Crux2/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/803a5dc9-c0b7-4750-9186-3b02078ad337",
@@ -5185,8 +5185,8 @@
       "downloadSource": "https://github.com/Press5elect/Crux2",
       "downloadLinks": [
         {
-          "name": "Crux2-v1.0.28.zip (app)",
-          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip"
+          "name": "Crux2-v1.0.29.zip (app)",
+          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip"
         }
       ],
       "author": "Press5elect",
@@ -5196,7 +5196,7 @@
     {
       "titleId": "HBPRESS5ELECTPSFLY",
       "title": "PSFlyCast",
-      "version": "v1.4.5",
+      "version": "v1.4.6",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSFlycast/main/shell/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/0d50a45e-0a0d-43b5-ad65-b2725e4d8a14",
@@ -5204,8 +5204,8 @@
       "downloadSource": "https://github.com/Press5elect/PSFlycast",
       "downloadLinks": [
         {
-          "name": "PSFlyCast-v1.4.5.zip (app)",
-          "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip"
+          "name": "PSFlyCast-v1.4.6.zip (app)",
+          "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip"
         }
       ],
       "author": "Press5elect",
@@ -6017,7 +6017,7 @@
     {
       "titleId": "HBDARKATEK7PROSPER",
       "title": "ProsperoSunshine",
-      "version": "v1.0.0-rc.4",
+      "version": "v1.0.0-rc.5",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/pic0.png",
@@ -6026,19 +6026,19 @@
       "downloadLinks": [
         {
           "name": "PPSA47989-debug.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989-debug.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989-debug.zip"
         },
         {
           "name": "PPSA47989.zip (app)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989.zip"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989.zip"
         },
         {
-          "name": "prosperosunshine-1.0.0-rc.4-debug.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/prosperosunshine-1.0.0-rc.4-debug.tar.gz"
+          "name": "prosperosunshine-1.0.0-rc.5-debug.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/prosperosunshine-1.0.0-rc.5-debug.tar.gz"
         },
         {
-          "name": "prosperosunshine-1.0.0-rc.4.tar.gz (archive-payload)",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/prosperosunshine-1.0.0-rc.4.tar.gz"
+          "name": "prosperosunshine-1.0.0-rc.5.tar.gz (archive-payload)",
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/prosperosunshine-1.0.0-rc.5.tar.gz"
         }
       ],
       "author": "Darkatek7",
@@ -7128,8 +7128,8 @@
     },
     {
       "titleId": "HBSASCHB2BMEGAMANB",
-      "title": "Mega Man Battle Network Cyberworld Endless",
-      "version": "v0.29.2",
+      "title": "Cyberworld Endless",
+      "version": "v0.30.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7138,15 +7138,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
