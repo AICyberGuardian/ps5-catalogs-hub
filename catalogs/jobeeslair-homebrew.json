@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-26T17:26:45Z",
+  "generatedAt": "2026-12-26T21:29:02Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -106,7 +106,7 @@
     {
       "titleId": "HBITSBLURFPOORDS4",
       "title": "PoorDS4",
-      "version": "v0.3.1-beta.2",
+      "version": "v0.3.1-beta.5",
       "category": "controllers",
       "posterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
@@ -115,19 +115,11 @@
       "downloadLinks": [
         {
           "name": "PoorDS4.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.5/PoorDS4.elf"
         },
         {
-          "name": "PoorDS4-stop.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf"
-        },
-        {
-          "name": "PoorDS4-status.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf"
-        },
-        {
-          "name": "PoorDS4-v0.3.1-beta.2.zip (archive-payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-v0.3.1-beta.2.zip"
+          "name": "PoorDS4-v0.3.1-beta.5.zip (archive-payload)",
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.5/PoorDS4-v0.3.1-beta.5.zip"
         }
       ],
       "author": "ItsBlurf",
@@ -1507,7 +1499,7 @@
     {
       "titleId": "HBITSBLURFBFPILOT",
       "title": "BFpilot",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/assets-app/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/main/docs/images/files.png",
@@ -1516,7 +1508,7 @@
       "downloadLinks": [
         {
           "name": "bfpilot.elf (payload)",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf"
         }
       ],
       "author": "ItsBlurf",
@@ -1633,7 +1625,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.8",
+      "version": "v14.0.10",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1641,16 +1633,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.8.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-FAKE99261-14.0.8.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.10.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip"
         },
         {
-          "name": "ps5upload-14.0.8.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf"
+          "name": "ps5upload-14.0.10.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.8.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-PS5-FAKE99261-14.0.8.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.10.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-PS5-FAKE99261-14.0.10.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2715,7 +2707,7 @@
     {
       "titleId": "HBMORTALJINXMORTAL",
       "title": "Mortalfin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
@@ -2723,8 +2715,8 @@
       "downloadSource": "https://github.com/mortaljinx/mortalfin",
       "downloadLinks": [
         {
-          "name": "Mortalfin-1.0.0.zip (app)",
-          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0/Mortalfin-1.0.0.zip"
+          "name": "Mortalfin-1.0.1.zip (app)",
+          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip"
         }
       ],
       "author": "mortaljinx",
@@ -3227,7 +3219,7 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.1.8",
+      "version": "2.1.9",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
@@ -3235,16 +3227,16 @@
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
-          "name": "BlackBox-2.1.8.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/BlackBox-2.1.8.exfat"
+          "name": "BlackBox-2.1.9.exfat (image)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/BlackBox-2.1.9.exfat"
         },
         {
           "name": "PPSA11453.zip (app)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -4380,7 +4372,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.3-test2",
+      "version": "v2.7.3-test4",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4389,11 +4381,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test4/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test4/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -5581,7 +5573,7 @@
     {
       "titleId": "HBABHI245YDCORD",
       "title": "ps5-discord",
-      "version": "v0.8.3-alpha",
+      "version": "deps-voice-model-1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/dcord/v0.8.3-alpha/screenshots/02-home.jpg",
@@ -5589,12 +5581,16 @@
       "downloadSource": "https://github.com/abhi245y/dcord",
       "downloadLinks": [
         {
-          "name": "dcord-0.8.3-alpha.zip (app)",
-          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip"
+          "name": "echo.bin (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/deps-voice-model-1/echo.bin"
         },
         {
-          "name": "dcord-installer.elf (payload)",
-          "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf"
+          "name": "init.d8.bin (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/deps-voice-model-1/init.d8.bin"
+        },
+        {
+          "name": "weights.d8.bin (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/deps-voice-model-1/weights.d8.bin"
         }
       ],
       "author": "abhi245y",
@@ -6482,25 +6478,6 @@
       "author": "damiantw",
       "repo": "damiantw/sfiii-ps5",
       "upstreamId": "damiantw/sfiii-ps5"
-    },
-    {
-      "titleId": "HBSECONDCOATSECOND",
-      "title": "Second Coat: London",
-      "version": "v0.6.3",
-      "category": "system",
-      "posterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
-      "description": "A new and free engine for the game The Getaway (PS2)",
-      "downloadSource": "https://github.com/SecondCoat/second-coat-london",
-      "downloadLinks": [
-        {
-          "name": "getaway-ps5-PPSA99020.zip (app)",
-          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip"
-        }
-      ],
-      "author": "SecondCoat",
-      "repo": "SecondCoat/second-coat-london",
-      "upstreamId": "secondcoat/second-coat-london"
     },
     {
       "titleId": "HBGRICHESPS5SUNSHI",

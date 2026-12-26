@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-26T17:26:47Z",
+  "generatedAt": "2026-12-26T21:29:04Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2224,
-      "sha256": "3332108061b31b269c19ad3037b54dac13e692b6a1d690b147b5117fd95a1159",
+      "sha256": "c7fb3d70493b242ef6577bc791f146e3b541a13929cdf0be55fb8fe94501c77d",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -27,7 +27,7 @@
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
       "items": 1033,
-      "sha256": "517b6e4927e6f70c67c679f6e40c397445b528aaba1e4483315a3f05edab5080",
+      "sha256": "f7731a08bea0406e9fe66caf214075013003a622fa32eb09c10d030fa47b4d4a",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
@@ -35,7 +35,7 @@
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
       "items": 1352,
-      "sha256": "c30f3291bba78d00c6c9c14aeb8465f4ba175574bac51ddd715b9e9ff096bd67",
+      "sha256": "e20361086b574df27d64f5fef3f67b86b620772f78c44379f6bc1156e7e29803",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Padrino Store",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/padrino-store.json",
       "items": 1912,
-      "sha256": "f461c70573c863da6bd31f77a5f24b611eaea6cb57b8014bbeef0eb30580b4c1",
+      "sha256": "70782382e2f8744ef5d2cac700e572e0e772bb4f07df96046cc6eae18e46f59e",
       "upstream": "https://pegasus-dl.dev/catalogs/padrino-store.json"
     },
     {
