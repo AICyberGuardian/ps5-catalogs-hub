@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-26T21:29:02Z",
+  "generatedAt": "2026-12-27T01:15:01Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -106,7 +106,7 @@
     {
       "titleId": "HBITSBLURFPOORDS4",
       "title": "PoorDS4",
-      "version": "v0.3.1-beta.5",
+      "version": "v0.3.1-beta.6",
       "category": "controllers",
       "posterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
@@ -115,11 +115,7 @@
       "downloadLinks": [
         {
           "name": "PoorDS4.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.5/PoorDS4.elf"
-        },
-        {
-          "name": "PoorDS4-v0.3.1-beta.5.zip (archive-payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.5/PoorDS4-v0.3.1-beta.5.zip"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf"
         }
       ],
       "author": "ItsBlurf",
@@ -4294,25 +4290,6 @@
       "upstreamId": "abcde6543/ps5-ntfs-browser"
     },
     {
-      "titleId": "HBABROCOMAPS5CACHY",
-      "title": "CachyOS on PS5",
-      "version": "image-2026-12-26",
-      "category": "linux",
-      "posterUrl": "",
-      "originalPosterUrl": "https://raw.githubusercontent.com/abrocoma/PS5-CachyOS/main/images/gaming-mode.jpg",
-      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
-      "downloadSource": "https://github.com/abrocoma/PS5-CachyOS",
-      "downloadLinks": [
-        {
-          "name": "ps5-linux-loader-badfe48.elf (payload)",
-          "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-26/ps5-linux-loader-badfe48.elf"
-        }
-      ],
-      "author": "abrocoma",
-      "repo": "abrocoma/PS5-CachyOS",
-      "upstreamId": "abrocoma/ps5-cachyos"
-    },
-    {
       "titleId": "HBANIME0T4KUPROSPE",
       "title": "Prospero Hi-Fi",
       "version": "v2.2.0",
@@ -4372,7 +4349,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.3-test4",
+      "version": "v2.7.3-test5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4381,11 +4358,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test4/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test4/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -6478,6 +6455,25 @@
       "author": "damiantw",
       "repo": "damiantw/sfiii-ps5",
       "upstreamId": "damiantw/sfiii-ps5"
+    },
+    {
+      "titleId": "HBSECONDCOATSECOND",
+      "title": "Second Coat: London",
+      "version": "v0.7.0",
+      "category": "system",
+      "posterUrl": "https://avatars.githubusercontent.com/u/348251230?s=256&v=4",
+      "originalPosterUrl": "https://avatars.githubusercontent.com/u/348251230?s=256&v=4",
+      "description": "A new and free engine for the game The Getaway (PS2)",
+      "downloadSource": "https://github.com/SecondCoat/second-coat-london",
+      "downloadLinks": [
+        {
+          "name": "getaway-ps5-PPSA99020.zip (app)",
+          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip"
+        }
+      ],
+      "author": "SecondCoat",
+      "repo": "SecondCoat/second-coat-london",
+      "upstreamId": "secondcoat/second-coat-london"
     },
     {
       "titleId": "HBGRICHESPS5SUNSHI",
