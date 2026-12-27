@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-27T08:22:01Z",
+  "generatedAt": "2026-12-27T20:26:25Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -1621,7 +1621,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.10",
+      "version": "v14.0.11",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1629,16 +1629,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.10.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.11.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip"
         },
         {
-          "name": "ps5upload-14.0.10.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf"
+          "name": "ps5upload-14.0.11.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.10.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-PS5-FAKE99261-14.0.10.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.11.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-PS5-FAKE99261-14.0.11.pkg"
         }
       ],
       "author": "phantomptr",
@@ -1772,7 +1772,7 @@
     {
       "titleId": "HBSEREGONWARZFTPD",
       "title": "Linux",
-      "version": "v1.9.0-beta.2",
+      "version": "v1.9.0-beta.3",
       "category": "files",
       "posterUrl": "",
       "originalPosterUrl": "https://raw.githubusercontent.com/seregonwar/zftpd/main/docs/images/web-light.png",
@@ -1780,20 +1780,20 @@
       "downloadSource": "https://github.com/seregonwar/zftpd",
       "downloadLinks": [
         {
-          "name": "zftpd-ps5-v1.9.0-beta.2.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-v1.9.0-beta.2.bin"
+          "name": "zftpd-ps5-v1.9.0-beta.3.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps5-v1.9.0-beta.3.bin"
         },
         {
-          "name": "zftpd-ps5-v1.9.0-beta.2.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-v1.9.0-beta.2.elf"
+          "name": "zftpd-ps5-v1.9.0-beta.3.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps5-v1.9.0-beta.3.elf"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.9.0-beta.2.bin (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-zhttp-v1.9.0-beta.2.bin"
+          "name": "zftpd-ps5-zhttp-v1.9.0-beta.3.bin (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps5-zhttp-v1.9.0-beta.3.bin"
         },
         {
-          "name": "zftpd-ps5-zhttp-v1.9.0-beta.2.elf (payload)",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-zhttp-v1.9.0-beta.2.elf"
+          "name": "zftpd-ps5-zhttp-v1.9.0-beta.3.elf (payload)",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps5-zhttp-v1.9.0-beta.3.elf"
         }
       ],
       "author": "seregonwar",
@@ -2856,7 +2856,7 @@
     {
       "titleId": "HBSP9NKYUNOFFICIAL",
       "title": "Stremio",
-      "version": "v1.3",
+      "version": "v1.3.1",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/docs/screenshots/home.jpg",
@@ -2864,12 +2864,8 @@
       "downloadSource": "https://github.com/Sp9nky/unofficial-stremio-ps5-port",
       "downloadLinks": [
         {
-          "name": "PPSA77711.ffpfsc (image)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3/PPSA77711.ffpfsc"
-        },
-        {
           "name": "PPSA77711.zip (app)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3/PPSA77711.zip"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip"
         }
       ],
       "author": "Sp9nky",
@@ -3288,7 +3284,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.9",
+      "version": "native-v2.0.11",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3297,12 +3293,31 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.9/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.11/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
       "repo": "pegasus-ps5/pegasus-dl",
       "upstreamId": "pegasus-ps5/pegasus-dl"
+    },
+    {
+      "titleId": "HBPHOENIXX1202SPEC",
+      "title": "Spectrum Library",
+      "version": "2.0.7",
+      "category": "stores",
+      "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
+      "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
+      "description": "Spectrum Library is a lightweight native PlayStation 5 content manager designed to organize and deliver supported game files through a simple, clean, and user-friendly interface. Its streamlined library brings together categories, cover artwork, file details, download controls, and installation status, making it easier to browse available content and manage downloads from one place.\n\nDownloads: Spectrum Library does not download from third-party sites. All files are downloaded and re-uploaded by us, and are served only from our own private servers.",
+      "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
+      "downloadLinks": [
+        {
+          "name": "Spectrum_Library_2.0.7.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.7/Spectrum_Library_2.0.7.pkg"
+        }
+      ],
+      "author": "Phoenixx1202",
+      "repo": "Phoenixx1202/Spectrum-Library",
+      "upstreamId": "phoenixx1202/spectrum-library"
     },
     {
       "titleId": "HBPS5XPLOITPS5SHOP",
@@ -5108,7 +5123,7 @@
     {
       "titleId": "HBOWENDSWANGPS5WEB",
       "title": "PS5 Web Browser Fullscreen",
-      "version": "v0.1b",
+      "version": "v0.2",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/9076865?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/9076865?s=256&v=4",
@@ -5116,12 +5131,12 @@
       "downloadSource": "https://github.com/owendswang/ps5-web-browser-fullscreen",
       "downloadLinks": [
         {
-          "name": "web-browser-restore-v0.1b.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-restore-v0.1b.elf"
+          "name": "web-browser-restore-test13.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test13.elf"
         },
         {
-          "name": "web-browser-fullscreen-v0.1b.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf"
+          "name": "web-browser-fullscreen-test13.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test13.elf"
         }
       ],
       "author": "owendswang",
@@ -5549,6 +5564,14 @@
         {
           "name": "dcord-installer.elf (payload)",
           "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer.elf"
+        },
+        {
+          "name": "dcord-installer-online.elf (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-online.elf"
+        },
+        {
+          "name": "dcord-installer-offline.elf (payload)",
+          "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-offline.elf"
         }
       ],
       "author": "abhi245y",

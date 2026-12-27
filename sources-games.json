@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-27T08:22:04Z",
+  "generatedAt": "2026-12-27T20:26:29Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "name": "DLPSGame",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/dlps.json",
       "items": 2224,
-      "sha256": "c7fb3d70493b242ef6577bc791f146e3b541a13929cdf0be55fb8fe94501c77d",
+      "sha256": "89da4fb3fad8aabdb34ad4e587612b38edfcb6891e135ef225c88462722ae548",
       "upstream": "https://pegasus-dl.dev/catalogs/dlps.json"
     },
     {
@@ -26,16 +26,16 @@
       "id": "pippo-exfat",
       "name": "Pippo .exFAT",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pippo.json",
-      "items": 1033,
-      "sha256": "89fa41ecc298056dc86259d95d065ea7c7966548b98ac7be2e16962b57be1c1c",
+      "items": 1037,
+      "sha256": "797cbcd42a37f5574f597f49d36a279783db0850ba00bac25be6d9f48c7f00a6",
       "upstream": "https://pegasus-dl.dev/catalogs/pippo.json"
     },
     {
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1360,
-      "sha256": "a992786fec5f38191401e1f02067455bb7eda78fffe7a26ed9df3f791fc12316",
+      "items": 1367,
+      "sha256": "cb120bb393416a7ed74126f3cd630128a85d46f96698fba3a55d3ce59e37b53c",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Padrino Store",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/padrino-store.json",
       "items": 1912,
-      "sha256": "70782382e2f8744ef5d2cac700e572e0e772bb4f07df96046cc6eae18e46f59e",
+      "sha256": "5f456ed44bdd69adfe08c1aad7fc3f31117d882c1a1a10e325e9580c846f66e8",
       "upstream": "https://pegasus-dl.dev/catalogs/padrino-store.json"
     },
     {
