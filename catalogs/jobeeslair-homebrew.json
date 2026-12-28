@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-27T20:26:25Z",
+  "generatedAt": "2026-12-28T00:42:01Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -106,7 +106,7 @@
     {
       "titleId": "HBITSBLURFPOORDS4",
       "title": "PoorDS4",
-      "version": "v0.3.1-beta.6",
+      "version": "v0.3.1-beta.7",
       "category": "controllers",
       "posterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/192821704?s=256&v=4",
@@ -115,7 +115,7 @@
       "downloadLinks": [
         {
           "name": "PoorDS4.elf (payload)",
-          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf"
+          "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf"
         }
       ],
       "author": "ItsBlurf",
@@ -290,7 +290,7 @@
     {
       "titleId": "HBPHARAOH2KPS5DEBU",
       "title": "ps5debug-NG",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "category": "dev",
       "posterUrl": "https://avatars.githubusercontent.com/u/5753365?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/5753365?s=256&v=4",
@@ -298,8 +298,8 @@
       "downloadSource": "https://github.com/Pharaoh2k/ps5debug-NG",
       "downloadLinks": [
         {
-          "name": "ps5debug-NG_v1.3.4.elf (payload)",
-          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf"
+          "name": "ps5debug-NG_v1.3.5.elf (payload)",
+          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf"
         }
       ],
       "author": "Pharaoh2k",
@@ -431,7 +431,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "garlic-worker",
-      "version": "v1.7.13",
+      "version": "v1.7.15",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -440,7 +440,7 @@
       "downloadLinks": [
         {
           "name": "garlic-worker-ps5.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf"
         }
       ],
       "author": "earthonion",
@@ -656,7 +656,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.7.2",
+      "version": "v0.7.3",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -664,8 +664,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.7.2-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf"
+          "name": "ps5-dump-forge-0.7.3-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -816,7 +816,7 @@
     {
       "titleId": "HBELRIPALDAPORPOIS",
       "title": "Porpoise",
-      "version": "v5.1",
+      "version": "v5.5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/elripalda/Porpoise/Main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/elripalda/Porpoise/Main/docs/images/banner.png",
@@ -824,8 +824,12 @@
       "downloadSource": "https://github.com/elripalda/Porpoise",
       "downloadLinks": [
         {
-          "name": "Porpoise-5.1.zip (app)",
-          "url": "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip"
+          "name": "Porpoise-5.5.zip (app)",
+          "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip"
+        },
+        {
+          "name": "Porpoise-5.5-Installer.elf (payload)",
+          "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf"
         }
       ],
       "author": "elripalda",
@@ -1621,7 +1625,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1629,16 +1633,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.11.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.12.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip"
         },
         {
-          "name": "ps5upload-14.0.11.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf"
+          "name": "ps5upload-14.0.12.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.11.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-PS5-FAKE99261-14.0.11.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.12.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-PS5-FAKE99261-14.0.12.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2703,7 +2707,7 @@
     {
       "titleId": "HBMORTALJINXMORTAL",
       "title": "Mortalfin",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mortaljinx/mortalfin/main/ps5/sce_sys/icon0.png",
@@ -2711,8 +2715,8 @@
       "downloadSource": "https://github.com/mortaljinx/mortalfin",
       "downloadLinks": [
         {
-          "name": "Mortalfin-1.0.1.zip (app)",
-          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip"
+          "name": "Mortalfin-1.0.2.zip (app)",
+          "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.2/Mortalfin-1.0.2.zip"
         }
       ],
       "author": "mortaljinx",
@@ -2856,7 +2860,7 @@
     {
       "titleId": "HBSP9NKYUNOFFICIAL",
       "title": "Stremio",
-      "version": "v1.3.1",
+      "version": "v1.4",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/docs/screenshots/home.jpg",
@@ -2865,7 +2869,7 @@
       "downloadLinks": [
         {
           "name": "PPSA77711.zip (app)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip"
         }
       ],
       "author": "Sp9nky",
@@ -3704,7 +3708,7 @@
     {
       "titleId": "HBC0WARPS5BARTOOL",
       "title": "ps5-bar-tool",
-      "version": "v0.4",
+      "version": "v0.5",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/116546494?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/116546494?s=256&v=4",
@@ -3713,19 +3717,19 @@
       "downloadLinks": [
         {
           "name": "ps5-bar-tool_dump_all.elf (payload)",
-          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_all.elf"
+          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_all.elf"
         },
         {
           "name": "ps5-bar-tool_savedata.elf (payload)",
-          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_savedata.elf"
+          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_savedata.elf"
         },
         {
           "name": "ps5-bar-tool_info.elf (payload)",
-          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_info.elf"
+          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_info.elf"
         },
         {
           "name": "ps5-bar-tool_dump_main_segments.elf (payload)",
-          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_main_segments.elf"
+          "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_main_segments.elf"
         }
       ],
       "author": "c0w-ar",
@@ -4349,7 +4353,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.3-test5",
+      "version": "v2.7.3-test6",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4358,11 +4362,15 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-test.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-test.zip"
         },
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-update.zip"
+        },
+        {
+          "name": "uw-patcher_v3.5.elf (payload)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/uw-patcher_v3.5.elf"
         }
       ],
       "author": "bornaradusin",
@@ -4589,7 +4597,7 @@
     {
       "titleId": "HBFTHDGNGHALEMBIC",
       "title": "Alembic",
-      "version": "v0.8.5",
+      "version": "v0.8.6",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/fthdgn-gh/Alembic/main/docs/screenshots/app.png",
@@ -4597,24 +4605,24 @@
       "downloadSource": "https://github.com/fthdgn-gh/Alembic",
       "downloadLinks": [
         {
-          "name": "alembic-app-v0.8.5.ffpkg (image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.ffpkg"
+          "name": "alembic-app-v0.8.6.ffpkg (image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.ffpkg"
         },
         {
-          "name": "alembic-app-v0.8.5.zip (app)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.zip"
+          "name": "alembic-app-v0.8.6.zip (app)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.zip"
         },
         {
-          "name": "alembic-v0.8.5.zip (archive-image)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5.zip"
+          "name": "alembic-v0.8.6.zip (archive-image)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6.zip"
         },
         {
-          "name": "alembic-v0.8.5.elf (payload)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5.elf"
+          "name": "alembic-v0.8.6.elf (payload)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6.elf"
         },
         {
-          "name": "alembic-app-v0.8.5.pkg (pkg)",
-          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.pkg"
+          "name": "alembic-app-v0.8.6.pkg (pkg)",
+          "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.pkg"
         }
       ],
       "author": "fthdgn-gh",
@@ -4624,7 +4632,7 @@
     {
       "titleId": "HBGASB07NEOENABLER",
       "title": "NeoEnabler",
-      "version": "v0.9.0-experimental",
+      "version": "v0.8.1",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/docs/panel-games.jpg",
@@ -4633,7 +4641,7 @@
       "downloadLinks": [
         {
           "name": "neo-manager.elf (payload)",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf"
         }
       ],
       "author": "gasb07",
@@ -6461,25 +6469,6 @@
       "upstreamId": "damiantw/sfiii-ps5"
     },
     {
-      "titleId": "HBSECONDCOATSECOND",
-      "title": "Second Coat: London",
-      "version": "v0.7.0",
-      "category": "system",
-      "posterUrl": "https://avatars.githubusercontent.com/u/348251230?s=256&v=4",
-      "originalPosterUrl": "https://avatars.githubusercontent.com/u/348251230?s=256&v=4",
-      "description": "A new and free engine for the game The Getaway (PS2)",
-      "downloadSource": "https://github.com/SecondCoat/second-coat-london",
-      "downloadLinks": [
-        {
-          "name": "getaway-ps5-PPSA99020.zip (app)",
-          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip"
-        }
-      ],
-      "author": "SecondCoat",
-      "repo": "SecondCoat/second-coat-london",
-      "upstreamId": "secondcoat/second-coat-london"
-    },
-    {
       "titleId": "HBGRICHESPS5SUNSHI",
       "title": "Super Mario Sunshine",
       "version": "v0.10.0",
@@ -6927,7 +6916,7 @@
     {
       "titleId": "HBMATEOCOGEANUPROS",
       "title": "ProsperoCraft",
-      "version": "01.000.330",
+      "version": "01.000.339",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
@@ -6936,7 +6925,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99874.zip (app)",
-          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip"
+          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip"
         }
       ],
       "author": "mateo-cogeanu",
