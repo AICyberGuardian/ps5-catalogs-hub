@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-28T00:42:01Z",
+  "generatedAt": "2026-12-28T07:49:01Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -412,7 +412,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.8-sdk-src",
+      "version": "v2.0.12",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -421,7 +421,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -1625,7 +1625,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.12",
+      "version": "v14.0.14",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1633,16 +1633,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.12.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.14.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-FAKE99261-14.0.14.zip"
         },
         {
-          "name": "ps5upload-14.0.12.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf"
+          "name": "ps5upload-14.0.14.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.12.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-PS5-FAKE99261-14.0.12.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.14.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-PS5-FAKE99261-14.0.14.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2356,7 +2356,7 @@
     {
       "titleId": "HBPS5LINUXPS5LINUX",
       "title": "ps5-linux",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/278984012?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/278984012?s=256&v=4",
@@ -2365,7 +2365,7 @@
       "downloadLinks": [
         {
           "name": "ps5-linux-loader.elf (payload)",
-          "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf"
+          "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf"
         }
       ],
       "author": "ps5-linux",
@@ -2860,7 +2860,7 @@
     {
       "titleId": "HBSP9NKYUNOFFICIAL",
       "title": "Stremio",
-      "version": "v1.4",
+      "version": "v1.5.2",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/docs/screenshots/home.jpg",
@@ -2869,7 +2869,7 @@
       "downloadLinks": [
         {
           "name": "PPSA77711.zip (app)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip"
         }
       ],
       "author": "Sp9nky",
@@ -5379,7 +5379,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.5.21",
+      "version": "v3.5.22",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5387,8 +5387,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.5.21.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf"
+          "name": "bazzite-bootc-loader-v3.5.22.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.22/bazzite-bootc-loader-v3.5.22.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -6469,6 +6469,25 @@
       "upstreamId": "damiantw/sfiii-ps5"
     },
     {
+      "titleId": "HBSECONDCOATSECOND",
+      "title": "Second Coat: London",
+      "version": "v0.7.1",
+      "category": "system",
+      "posterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/SecondCoat/second-coat-london/main/sce_sys/icon0.png",
+      "description": "A new and free engine for the game The Getaway (PS2)",
+      "downloadSource": "https://github.com/SecondCoat/second-coat-london",
+      "downloadLinks": [
+        {
+          "name": "getaway-ps5-PPSA99020.zip (app)",
+          "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-ps5-PPSA99020.zip"
+        }
+      ],
+      "author": "SecondCoat",
+      "repo": "SecondCoat/second-coat-london",
+      "upstreamId": "secondcoat/second-coat-london"
+    },
+    {
       "titleId": "HBGRICHESPS5SUNSHI",
       "title": "Super Mario Sunshine",
       "version": "v0.10.0",
@@ -7095,7 +7114,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.30.2",
+      "version": "v0.30.3",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7104,15 +7123,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
