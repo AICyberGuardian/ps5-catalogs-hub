@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-29T02:13:09Z",
+  "generatedAt": "2026-12-29T10:31:48Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -984,20 +984,20 @@
     {
       "titleId": "HBMISTERTEMAKIGENP",
       "title": "Genesis Plus GX PS5",
-      "version": "v2.4.0",
+      "version": "v2.5.0",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/genplusgxPS5/main/ps5/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MisterTemaki/genplusgxPS5/main/ps5/app/sce_sys/icon0.png",
-      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf",
+      "description": "Port of Genesis-Plus-GX for PS5: Mega Drive / Genesis, Sega CD, Master System, Game Gear, SG-1000 and 32X (PicoDrive)",
       "downloadSource": "https://github.com/MisterTemaki/genplusgxPS5",
       "downloadLinks": [
         {
-          "name": "GenesisPlusGXPS5-v2.4.0-PPSA99921.zip (app)",
-          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip"
+          "name": "GenesisPlusGXPS5-v2.5.0-PPSA99921.zip (app)",
+          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip"
         },
         {
-          "name": "GenesisPlusGXPS5-v2.4.0.elf (payload)",
-          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf"
+          "name": "GenesisPlusGXPS5-v2.5.0.elf (payload)",
+          "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0.elf"
         }
       ],
       "author": "MisterTemaki",
@@ -1518,7 +1518,7 @@
     {
       "titleId": "HBITSPLKPS5PKGMANA",
       "title": "PKG Manager",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-pkg-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-pkg-manager/main/assets/icon0.png",
@@ -1526,8 +1526,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-pkg-manager",
       "downloadLinks": [
         {
-          "name": "pkg-manager_v1.5.1.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf"
+          "name": "pkg-manager_v1.5.2.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf"
         }
       ],
       "author": "itsPLK",
@@ -1556,25 +1556,6 @@
       "author": "juma-sayeh",
       "repo": "juma-sayeh/PS5-File-Explorer",
       "upstreamId": "juma-sayeh/ps5-file-explorer"
-    },
-    {
-      "titleId": "HBLOOPAYEHPKGSENDE",
-      "title": "PS4 PS5 PKG Sender",
-      "version": "v1.2.9",
-      "category": "files",
-      "posterUrl": "https://raw.githubusercontent.com/Loopayeh/pkg-sender/main/payload/icon0.png",
-      "originalPosterUrl": "https://raw.githubusercontent.com/Loopayeh/pkg-sender/main/docs/screenshot-sending.png",
-      "description": "PKG Sender — install PS4/PS5 packages over LAN. Pick games on PC, auto-find the console, queue and install. No USB, no manual IP.",
-      "downloadSource": "https://github.com/Loopayeh/pkg-sender",
-      "downloadLinks": [
-        {
-          "name": "pkg-receiver.elf (payload)",
-          "url": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/pkg-receiver.elf"
-        }
-      ],
-      "author": "Loopayeh",
-      "repo": "Loopayeh/pkg-sender",
-      "upstreamId": "loopayeh/pkg-sender"
     },
     {
       "titleId": "HBMASTERSWORD64PS5",
@@ -1625,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.14",
+      "version": "v14.0.15",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1633,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.14.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-FAKE99261-14.0.14.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.15.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/PS5Upload-Play-FAKE99261-14.0.15.zip"
         },
         {
-          "name": "ps5upload-14.0.14.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf"
+          "name": "ps5upload-14.0.15.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.14.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-PS5-FAKE99261-14.0.14.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.15.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/PS5Upload-Play-PS5-FAKE99261-14.0.15.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2073,7 +2054,7 @@
     {
       "titleId": "HBITSPLKPS5PAYLOAD",
       "title": "PS5 Payload Manager",
-      "version": "v0.6.6",
+      "version": "v0.6.7",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/pldmgr_screenshot.png",
@@ -2081,8 +2062,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-payload-manager",
       "downloadLinks": [
         {
-          "name": "pldmgr_v0.6.6.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf"
+          "name": "pldmgr_v0.6.7.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf"
         }
       ],
       "author": "itsPLK",
@@ -2092,7 +2073,7 @@
     {
       "titleId": "HBITSPLKPS5UNIFIED",
       "title": "ps5-unified-autoloader",
-      "version": "v0.1.8-eb06156",
+      "version": "v0.1.9-e026df9",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
@@ -2100,8 +2081,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-unified-autoloader",
       "downloadLinks": [
         {
-          "name": "ps5-unified-autoloader-v0.1.8-eb06156.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf"
+          "name": "ps5-unified-autoloader-v0.1.9-e026df9.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.9-e026df9/ps5-unified-autoloader-v0.1.9-e026df9.elf"
         }
       ],
       "author": "itsPLK",
@@ -2111,7 +2092,7 @@
     {
       "titleId": "HBITSPLKPS5WEBKITA",
       "title": "PS5 WebKit Autoloader",
-      "version": "v0.9.1-pre-8736bec",
+      "version": "v0.9.1",
       "category": "jailbreak",
       "posterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/209955039?s=256&v=4",
@@ -2119,8 +2100,8 @@
       "downloadSource": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "downloadLinks": [
         {
-          "name": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf (payload)",
-          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf"
+          "name": "webkit-autoloader-installer_v0.9.1.elf (payload)",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf"
         }
       ],
       "author": "itsPLK",
@@ -2860,7 +2841,7 @@
     {
       "titleId": "HBSP9NKYUNOFFICIAL",
       "title": "Stremio",
-      "version": "v1.5.2",
+      "version": "v1.6",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/docs/screenshots/home.jpg",
@@ -2869,7 +2850,7 @@
       "downloadLinks": [
         {
           "name": "PPSA77711.zip (app)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6/PPSA77711.zip"
         }
       ],
       "author": "Sp9nky",
@@ -3286,6 +3267,29 @@
       "upstreamId": "louro2023/hldrive"
     },
     {
+      "titleId": "HBMYLUXYOVERDRIVE",
+      "title": "overdrive",
+      "version": "v1.2.0",
+      "category": "stores",
+      "posterUrl": "https://raw.githubusercontent.com/MyLuxy/overdrive/main/app/sce_sys/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/MyLuxy/overdrive/main/.github/readme/discover.jpg",
+      "description": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
+      "downloadSource": "https://github.com/MyLuxy/overdrive",
+      "downloadLinks": [
+        {
+          "name": "Overdrive.exfat (image)",
+          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.0/Overdrive.exfat"
+        },
+        {
+          "name": "update.zip (archive-image)",
+          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.0/update.zip"
+        }
+      ],
+      "author": "MyLuxy",
+      "repo": "MyLuxy/overdrive",
+      "upstreamId": "myluxy/overdrive"
+    },
+    {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
       "version": "native-v2.0.11",
@@ -3307,7 +3311,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3315,8 +3319,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.7.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.7/Spectrum_Library_2.0.7.pkg"
+          "name": "Spectrum_Library_2.0.8.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.8/Spectrum_Library_2.0.8.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -4090,7 +4094,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.6",
+      "version": "v2.17.7",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4099,15 +4103,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.6.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/PS5_Cooling_System_Center_v2.17.6.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.7.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf"
         }
       ],
       "author": "strongt1me",
@@ -5417,16 +5421,16 @@
     {
       "titleId": "HBXENMADEORIONMEDI",
       "title": "ORION Media Center",
-      "version": "01.400.000",
+      "version": "01.401.000",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/docs/screenshots/full-screen.jpg",
-      "description": "A launcher for a jailbroken PS5: your PS5 and PS4 games, homebrew, media apps\nand emulated games in one library, with box art, favourites, tabs of your own\nand a galaxy glass look. Everything is driven with the controller, and\neverything can be changed in Settings.\n\nTitle ID: PPSA99062 (PPSA99061 before 01.103.000). Questions, ideas and\nbug reports: the ORION Discord.",
+      "description": "A launcher for jailbroken PS5 consoles: games, homebrew, media apps and emulated games in one library.",
       "downloadSource": "https://github.com/XeN-Made/Orion-Media-Center",
       "downloadLinks": [
         {
           "name": "PPSA99062.zip (app)",
-          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.400.000/PPSA99062.zip"
+          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.401.000/PPSA99062.zip"
         }
       ],
       "author": "XeN-Made",
@@ -7114,7 +7118,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.30.3",
+      "version": "v0.30.4",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7123,15 +7127,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.4/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.4/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.4/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",

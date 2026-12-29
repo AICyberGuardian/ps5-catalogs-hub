@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-28T18:41:17Z",
+  "generatedAt": "2026-12-29T10:31:51Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "id": "pfs-catalog",
       "name": "PFS Direct Rips",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/pfs.json",
-      "items": 1373,
-      "sha256": "eb9623c3d8fa19563799fc7e66c14bd68281b77b0e2a1793e6f79280c54e320f",
+      "items": 1375,
+      "sha256": "80ed4af9f1a49ef2eec7e43f4a8e7d62160d02b8ad895c4e867ea0ccf6fbef51",
       "upstream": "https://pegasus-dl.dev/catalogs/pfs.json"
     },
     {
@@ -50,8 +50,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1854,
-      "sha256": "6f69fabd2a005c3bb07c0c9eaeb67de2f301c370e56074f0d13850d38cf262c7",
+      "items": 1862,
+      "sha256": "78519bb169d725f6da0d17d43c89e9da36a8aa785437622a22427533c888b25b",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {
