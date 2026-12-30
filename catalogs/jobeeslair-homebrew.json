@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-30T00:11:56Z",
+  "generatedAt": "2026-12-30T07:40:38Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -492,7 +492,7 @@
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/EchoStretch/ps5-app-dumper/main/assets/tile/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/EchoStretch/ps5-app-dumper/main/docs/webui.png",
-      "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device. This project builds into an ELF payload that runs on the PS5 and copies the app files to a mounted USB drive — it does not support network transfers.\n\nSince v1.11 the payload also serves a web interface. Start it once, then drive the dump from your phone or PC: pick the running title, pick the drive, change the settings and watch the progress live. The game keeps running the whole time.\n\nThis tool only dumps to USB. The web interface controls the dump over the network, but the files themselves are always written to a drive attached to the console. It does not stream or transfer dumps over the network.",
+      "description": "A small utility to dump PS5 application files from the console's pfsmnt to a USB drive, to the console's own storage, or over the network to a shared folder (SMB) on a PC or NAS. This project builds into an ELF payload that runs on the PS5.\n\nSince v1.11 the payload also serves a web interface. Start it once, then drive the dump from your phone or PC: pick the running title, pick the drive, change the settings and watch the progress live. The game keeps running the whole time.\n\nDumps go to a USB drive, to the console's own storage, or over the network to a shared folder (SMB) on a PC or NAS - see Network shares below. Without the web interface (enable_webui = 0) only a USB drive is used.",
       "downloadSource": "https://github.com/EchoStretch/ps5-app-dumper",
       "downloadLinks": [
         {
@@ -557,7 +557,7 @@
     {
       "titleId": "HBGASB07PS4MOUNT",
       "title": "PS4Mount",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/ps4mount/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/ps4mount/main/docs/notifications.png",
@@ -566,7 +566,7 @@
       "downloadLinks": [
         {
           "name": "ps4mount.elf (payload)",
-          "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf"
+          "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.1/ps4mount.elf"
         }
       ],
       "author": "gasb07",
@@ -1606,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.17",
+      "version": "v14.0.18",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1614,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.17.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-FAKE99261-14.0.17.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.18.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/PS5Upload-Play-FAKE99261-14.0.18.zip"
         },
         {
-          "name": "ps5upload-14.0.17.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf"
+          "name": "ps5upload-14.0.18.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.17.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-PS5-FAKE99261-14.0.17.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.18.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/PS5Upload-Play-PS5-FAKE99261-14.0.18.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2990,7 +2990,7 @@
     {
       "titleId": "HBBLAZE414PS5THEME",
       "title": "PS5 Themes (ps5-theme)",
-      "version": "v2.25",
+      "version": "v2.30",
       "category": "mods",
       "posterUrl": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/docs/screenshots/console-home.jpg",
@@ -2998,20 +2998,20 @@
       "downloadSource": "https://github.com/Blaze414/ps5-theme",
       "downloadLinks": [
         {
-          "name": "Themes-App-1.15-install.zip (app)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/Themes-App-1.15-install.zip"
+          "name": "Themes-App-1.19-install.zip (app)",
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/Themes-App-1.19-install.zip"
         },
         {
           "name": "ps5-theme.elf (payload)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf"
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf"
         },
         {
           "name": "ps5-theme-stop.elf (payload)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf"
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme-stop.elf"
         },
         {
-          "name": "PS5ThemesApp-1.15.zip (archive-payload)",
-          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/PS5ThemesApp-1.15.zip"
+          "name": "PS5ThemesApp-1.19.zip (archive-payload)",
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/PS5ThemesApp-1.19.zip"
         }
       ],
       "author": "Blaze414",
@@ -3204,7 +3204,7 @@
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
-      "description": "Homebrew Game & App Package installer for PS5",
+      "description": "BlackBox is homebrew hame & app package installer for PS5",
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
@@ -3292,7 +3292,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.11",
+      "version": "native-v2.0.12-beta1",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3301,7 +3301,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.11/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta1/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
@@ -3422,7 +3422,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.420",
+      "version": "1.000.440",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3431,11 +3431,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -3544,7 +3544,7 @@
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/Portablelle/OpenNOW-PS5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Portablelle/OpenNOW-PS5/main/docs/screenshots/library.jpg",
-      "description": "Native GeForce NOW client for PS5 (temporary home while the OpenCloudGaming org is unavailable)",
+      "description": "Archived mirror. Development continues at https://github.com/OpenCloudGaming/OpenNOW-PS5",
       "downloadSource": "https://github.com/Portablelle/OpenNOW-PS5",
       "downloadLinks": [
         {
@@ -4357,7 +4357,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.3",
+      "version": "v2.7.4",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4366,15 +4366,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018-update.zip"
         },
         {
           "name": "PPSA11018.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip"
-        },
-        {
-          "name": "uw-patcher_v3.5.elf (payload)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/uw-patcher_v3.5.elf"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip"
         }
       ],
       "author": "bornaradusin",
@@ -7126,7 +7122,7 @@
     {
       "titleId": "HBSASCHB2BMEGAMANB",
       "title": "Cyberworld Endless",
-      "version": "v0.31.0",
+      "version": "v0.31.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/main/docs/clips/trailer-play.png",
@@ -7135,15 +7131,15 @@
       "downloadLinks": [
         {
           "name": "cyberworld-endless-ps5.zip (app)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.0/cyberworld-endless-ps5.zip"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.1/cyberworld-endless-ps5.zip"
         },
         {
           "name": "update-pictures.bin (payload)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.0/update-pictures.bin"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.1/update-pictures.bin"
         },
         {
           "name": "cyberworld-endless.pkg (pkg)",
-          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.0/cyberworld-endless.pkg"
+          "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.1/cyberworld-endless.pkg"
         }
       ],
       "author": "saschb2b",
