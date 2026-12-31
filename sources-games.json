@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "kind": "games",
   "consumer": "ps5-library",
-  "generatedAt": "2026-12-31T02:15:06Z",
+  "generatedAt": "2026-12-31T10:19:05Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -50,8 +50,8 @@
       "id": "phoenix-dl-ps5",
       "name": "Phoenix DL PS5 (Jamzi94)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/jamzi94-ps5.json",
-      "items": 1862,
-      "sha256": "78519bb169d725f6da0d17d43c89e9da36a8aa785437622a22427533c888b25b",
+      "items": 1866,
+      "sha256": "37c6464020e2b9e5482cb3e17c2d5d6adb6d21248b31d47542b93116f44e1421",
       "upstream": "https://raw.githubusercontent.com/Jamzi94/catalog-V2/main/ps5-catalog.json"
     },
     {

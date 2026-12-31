@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-30T21:52:22Z",
+  "generatedAt": "2026-12-31T10:19:02Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -412,7 +412,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.15",
+      "version": "v2.0.16",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -421,7 +421,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -1606,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.20",
+      "version": "v14.0.21",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1614,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.20.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/PS5Upload-Play-FAKE99261-14.0.20.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.21.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-FAKE99261-14.0.21.zip"
         },
         {
-          "name": "ps5upload-14.0.20.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf"
+          "name": "ps5upload-14.0.21.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.20.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/PS5Upload-Play-PS5-FAKE99261-14.0.20.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.21.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-PS5-FAKE99261-14.0.21.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2841,7 +2841,7 @@
     {
       "titleId": "HBSP9NKYUNOFFICIAL",
       "title": "Stremio",
-      "version": "v1.6.2",
+      "version": "v1.6.3",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/Sp9nky/unofficial-stremio-ps5-port/main/docs/screenshots/home.jpg",
@@ -2850,11 +2850,11 @@
       "downloadLinks": [
         {
           "name": "PPSA77711.ffpfsc (image)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.2/PPSA77711.ffpfsc"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.3/PPSA77711.ffpfsc"
         },
         {
           "name": "PPSA77711.zip (app)",
-          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.2/PPSA77711.zip"
+          "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.3/PPSA77711.zip"
         }
       ],
       "author": "Sp9nky",
@@ -3204,7 +3204,7 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
@@ -3212,16 +3212,16 @@
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
-          "name": "BlackBox-2.2.0.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/BlackBox-2.2.0.exfat"
+          "name": "BlackBox-2.3.0.exfat (image)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat"
         },
         {
           "name": "PPSA11453.zip (app)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/PPSA11453.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -3273,7 +3273,7 @@
     {
       "titleId": "HBMYLUXYOVERDRIVE",
       "title": "overdrive",
-      "version": "v1.2.0",
+      "version": "v1.2.1",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/MyLuxy/overdrive/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/MyLuxy/overdrive/main/.github/readme/discover.jpg",
@@ -3282,11 +3282,11 @@
       "downloadLinks": [
         {
           "name": "Overdrive.exfat (image)",
-          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.0/Overdrive.exfat"
+          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.1/Overdrive.exfat"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.0/update.zip"
+          "url": "https://github.com/MyLuxy/overdrive/releases/download/v1.2.1/update.zip"
         }
       ],
       "author": "MyLuxy",
@@ -3296,7 +3296,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.12-beta1",
+      "version": "native-v2.0.12-beta2",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3305,7 +3305,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta1/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta2/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
@@ -4361,7 +4361,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.4",
+      "version": "v2.7.5",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4370,11 +4370,11 @@
       "downloadLinks": [
         {
           "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018-update.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018-update.zip"
         },
         {
           "name": "PPSA11018.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip"
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4636,7 +4636,7 @@
     {
       "titleId": "HBGASB07NEOENABLER",
       "title": "NeoEnabler",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/docs/panel-games.jpg",
@@ -4645,7 +4645,7 @@
       "downloadLinks": [
         {
           "name": "neo-manager.elf (payload)",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf"
         }
       ],
       "author": "gasb07",
@@ -5143,12 +5143,12 @@
       "downloadSource": "https://github.com/owendswang/ps5-web-browser-fullscreen",
       "downloadLinks": [
         {
-          "name": "web-browser-restore-test13.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test13.elf"
+          "name": "web-browser-restore-test14.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test14.elf"
         },
         {
-          "name": "web-browser-fullscreen-test13.elf (payload)",
-          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test13.elf"
+          "name": "web-browser-fullscreen-test14.elf (payload)",
+          "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test14.elf"
         }
       ],
       "author": "owendswang",
@@ -6029,7 +6029,7 @@
     {
       "titleId": "HBMSHIVAM019TMM64P",
       "title": "Majora’s Mask: PS5 native port",
-      "version": "v1.1.0",
+      "version": "v1.1.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/tmm64-ps5/main/ps5/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/tmm64-ps5/main/ps5/art/icon0.png",
@@ -6038,7 +6038,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99621.zip (app)",
-          "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PPSA99621.zip"
+          "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.2/PPSA99621.zip"
         }
       ],
       "author": "mshivam019",
@@ -6048,7 +6048,7 @@
     {
       "titleId": "HBMSHIVAM019ACPS5",
       "title": "Animal Crossing",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/ac-ps5/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/ac-ps5/main/ps5/sce_sys/icon0.png",
@@ -6057,7 +6057,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99660.zip (app)",
-          "url": "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PPSA99660.zip"
+          "url": "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PPSA99660.zip"
         }
       ],
       "author": "mshivam019",
@@ -6143,7 +6143,7 @@
     {
       "titleId": "HBMSHIVAM019FHPS5",
       "title": "Forza Horizon",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/fh-ps5/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/fh-ps5/main/ps5/sce_sys/pic0.png",
@@ -6152,7 +6152,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99690.zip (app)",
-          "url": "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/PPSA99690.zip"
+          "url": "https://github.com/mshivam019/fh-ps5/releases/download/v0.2.0/PPSA99690.zip"
         }
       ],
       "author": "mshivam019",
@@ -6258,7 +6258,7 @@
     {
       "titleId": "HBMSHIVAM019LAPS5",
       "title": "Link's Awakening",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/la-ps5/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/la-ps5/main/ps5/sce_sys/icon0.png",
@@ -6267,7 +6267,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99670.zip (app)",
-          "url": "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PPSA99670.zip"
+          "url": "https://github.com/mshivam019/la-ps5/releases/download/v0.1.2/PPSA99670.zip"
         }
       ],
       "author": "mshivam019",
@@ -6315,7 +6315,7 @@
     {
       "titleId": "HBMSHIVAM019NARUTO",
       "title": "Naruto: Rise of a Ninja",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/naruto-ps5/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/naruto-ps5/main/ps5/sce_sys/pic0.png",
@@ -6324,7 +6324,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99680.zip (app)",
-          "url": "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/PPSA99680.zip"
+          "url": "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.1/PPSA99680.zip"
         }
       ],
       "author": "mshivam019",
@@ -6429,7 +6429,7 @@
     {
       "titleId": "HBMSHIVAM019OOT64P",
       "title": "Ship of Harkinian for PS5",
-      "version": "v1.2.0",
+      "version": "v1.2.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/oot64-ps5/main/ps5/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/oot64-ps5/main/ps5/art/icon0.png",
@@ -6438,7 +6438,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99620.zip (app)",
-          "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PPSA99620.zip"
+          "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.2/PPSA99620.zip"
         }
       ],
       "author": "mshivam019",
@@ -6600,7 +6600,7 @@
     {
       "titleId": "HBMSHIVAM019WWPS5",
       "title": "Wind Waker HD",
-      "version": "ps5-v0.1.2",
+      "version": "ps5-v0.1.4",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/ww-ps5/main/ps5/art/catalog-icon.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/ww-ps5/main/ps5/art/catalog-icon.png",
@@ -6609,7 +6609,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99641.zip (app)",
-          "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PPSA99641.zip"
+          "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.4/PPSA99641.zip"
         }
       ],
       "author": "mshivam019",
@@ -6836,7 +6836,7 @@
     {
       "titleId": "HBMSHIVAM019MORROW",
       "title": "Morrowind: PS5 native port",
-      "version": "v1.0.1",
+      "version": "v1.0.2",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/morrowind-ps5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/morrowind-ps5/main/art/icon0.png",
@@ -6845,7 +6845,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99630.zip (app)",
-          "url": "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PPSA99630.zip"
+          "url": "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/PPSA99630.zip"
         }
       ],
       "author": "mshivam019",
@@ -7373,7 +7373,7 @@
     {
       "titleId": "HBPRASTEGARNETBLOC",
       "title": "netBlocker",
-      "version": "v0.10.0",
+      "version": "v0.10.1",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/prastegar/netblocker/main/native/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/prastegar/netblocker/main/docs/overview.png",
@@ -7381,8 +7381,12 @@
       "downloadSource": "https://github.com/prastegar/netblocker",
       "downloadLinks": [
         {
+          "name": "PPSA48753.zip (app)",
+          "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.1/PPSA48753.zip"
+        },
+        {
           "name": "netBlocker.elf (payload)",
-          "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.0/netBlocker.elf"
+          "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.1/netBlocker.elf"
         }
       ],
       "author": "prastegar",
