@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2026-12-31T10:19:02Z",
+  "generatedAt": "2027-01-01T00:03:25Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -614,7 +614,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.20",
+      "version": "v0.3.21",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -622,12 +622,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.20.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf"
+          "name": "patchdl_0.3.21.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf"
         },
         {
-          "name": "PatchDL_v0.3.20.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/PatchDL_v0.3.20.zip"
+          "name": "PatchDL_v0.3.21.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/PatchDL_v0.3.21.zip"
         }
       ],
       "author": "knutwurst",
@@ -2035,7 +2035,7 @@
     {
       "titleId": "HBETAHENETAHEN",
       "title": "etaHEN - AIO Homebrew enabler",
-      "version": "2.5B",
+      "version": "3.0B",
       "category": "jailbreak",
       "posterUrl": "https://raw.githubusercontent.com/etaHEN/etaHEN/main/etaHEN-Icon.jpg",
       "originalPosterUrl": "https://raw.githubusercontent.com/etaHEN/etaHEN/main/etaHEN-Icon.jpg",
@@ -2043,8 +2043,8 @@
       "downloadSource": "https://github.com/etaHEN/etaHEN",
       "downloadLinks": [
         {
-          "name": "etaHEN-2.5B.bin (payload)",
-          "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin"
+          "name": "etaHEN-3.0B.elf (payload)",
+          "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf"
         }
       ],
       "author": "etaHEN",
@@ -3208,7 +3208,7 @@
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
-      "description": "BlackBox is homebrew hame & app package installer for PS5",
+      "description": "BlackBox is homebrew game & app package installer for PS5",
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
@@ -3296,7 +3296,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.12-beta2",
+      "version": "native-v2.0.12",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3305,7 +3305,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta2/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
@@ -3426,7 +3426,7 @@
     {
       "titleId": "HBBLACKBEARREVIVED",
       "title": "ProsperoLight",
-      "version": "1.000.440",
+      "version": "1.000.460",
       "category": "streaming",
       "posterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/BlackBearRevived/ProsperoLight/main/docs/images/prosperolight.png",
@@ -3435,11 +3435,11 @@
       "downloadLinks": [
         {
           "name": "PPSA99002.zip (app)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.460/PPSA99002.zip"
         },
         {
           "name": "PPSA99002.pkg (pkg)",
-          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.pkg"
+          "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.460/PPSA99002.pkg"
         }
       ],
       "author": "BlackBearRevived",
@@ -4098,7 +4098,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.7",
+      "version": "v2.17.8",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4107,15 +4107,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.7.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.8.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf"
         }
       ],
       "author": "strongt1me",
@@ -4239,7 +4239,7 @@
     {
       "titleId": "HBAARVSNPS5DROID",
       "title": "PS5Droid",
-      "version": "v1.0.9",
+      "version": "v1.10.0",
       "category": "emulators",
       "posterUrl": "https://avatars.githubusercontent.com/u/234900867?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/234900867?s=256&v=4",
@@ -4248,7 +4248,7 @@
       "downloadLinks": [
         {
           "name": "ps5droid-elf-payload.zip (archive-payload)",
-          "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.9/ps5droid-elf-payload.zip"
+          "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.10.0/ps5droid-elf-payload.zip"
         }
       ],
       "author": "aarvsn",
@@ -4826,7 +4826,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.15.0-beta.1",
+      "version": "v0.15.0-beta.2",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4834,16 +4834,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.52.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-kit-0.52.zip"
+          "name": "playden-kit-0.53.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-kit-0.53.zip"
         },
         {
-          "name": "playden-ps5-0.15.0-beta.1.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip"
+          "name": "playden-ps5-0.15.0-beta.2.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5158,7 +5158,7 @@
     {
       "titleId": "HBPRESS5ELECTCRUX2",
       "title": "Crux2",
-      "version": "v1.0.31",
+      "version": "v1.0.32",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/Crux2/main/ps5/sce_sys/icon0.png",
       "originalPosterUrl": "https://github.com/user-attachments/assets/803a5dc9-c0b7-4750-9186-3b02078ad337",
@@ -5166,8 +5166,8 @@
       "downloadSource": "https://github.com/Press5elect/Crux2",
       "downloadLinks": [
         {
-          "name": "Crux2-v1.0.31.zip (app)",
-          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip"
+          "name": "Crux2-v1.0.32.zip (app)",
+          "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.32/Crux2-v1.0.32.zip"
         }
       ],
       "author": "Press5elect",
@@ -5383,7 +5383,7 @@
     {
       "titleId": "HBVIVALAVENTPS5BAZ",
       "title": "PS5 Bazzite Deck",
-      "version": "v3.6",
+      "version": "v3.6.1",
       "category": "linux",
       "posterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/62951130?s=256&v=4",
@@ -5391,8 +5391,8 @@
       "downloadSource": "https://github.com/VivaLaVent/ps5-bazzite-deck",
       "downloadLinks": [
         {
-          "name": "bazzite-bootc-loader-v3.6.elf (payload)",
-          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6/bazzite-bootc-loader-v3.6.elf"
+          "name": "bazzite-bootc-loader-v3.6.1.elf (payload)",
+          "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6.1/bazzite-bootc-loader-v3.6.1.elf"
         }
       ],
       "author": "VivaLaVent",
@@ -5440,7 +5440,7 @@
     {
       "titleId": "HBXXBNEUTZERNAMEXX",
       "title": "PS5 Cleanup",
-      "version": "v1.9",
+      "version": "v2.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/1.4/banner.jpg",
@@ -5448,16 +5448,16 @@
       "downloadSource": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "downloadLinks": [
         {
-          "name": "PS5Cleanup_App_1.9.zip (app)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip"
+          "name": "PS5Cleanup_App_2.0.zip (app)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5Cleanup_App_2.0.zip"
         },
         {
-          "name": "ps5cleanup_v1.9.elf (payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf"
+          "name": "ps5cleanup_v2.0.elf (payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf"
         },
         {
-          "name": "PS5-Cleanup-1.9.zip (archive-payload)",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5-Cleanup-1.9.zip"
+          "name": "PS5-Cleanup-2.0.zip (archive-payload)",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5-Cleanup-2.0.zip"
         }
       ],
       "author": "xXBneutzerNameXx",
@@ -5696,7 +5696,7 @@
     {
       "titleId": "HBCORU182PS5CONTRO",
       "title": "PS5 Control Hub",
-      "version": "v0.26",
+      "version": "v0.29",
       "category": "controllers",
       "posterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/launcher/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/coru182/PS5-Control-Hub/main/docs/images/banner.jpg",
@@ -5704,16 +5704,20 @@
       "downloadSource": "https://github.com/coru182/PS5-Control-Hub",
       "downloadLinks": [
         {
-          "name": "PS5-Control-Hub-v0.26.zip (app)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/PS5-Control-Hub-v0.26.zip"
+          "name": "PS5-Control-Hub-v0.29.zip (app)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/PS5-Control-Hub-v0.29.zip"
         },
         {
-          "name": "ps5-control-hub-v026.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf"
+          "name": "ps5-control-hub-v029.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf"
         },
         {
-          "name": "ps5-control-hub-diag-v026.elf (payload)",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf"
+          "name": "ps5-control-hub-fwprobe.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-fwprobe.elf"
+        },
+        {
+          "name": "ps5-control-hub-diag-v029.elf (payload)",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-diag-v029.elf"
         }
       ],
       "author": "coru182",
@@ -6931,7 +6935,7 @@
     {
       "titleId": "HBMATEOCOGEANUPROS",
       "title": "ProsperoCraft",
-      "version": "01.000.344",
+      "version": "01.000.348",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mateo-cogeanu/ProsperoCraft/main/assets/branding/icon0.png",
@@ -6940,7 +6944,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99874.zip (app)",
-          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip"
+          "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip"
         }
       ],
       "author": "mateo-cogeanu",
@@ -7034,7 +7038,7 @@
     {
       "titleId": "HB7TGSAHIN",
       "title": "Sahin",
-      "version": "01.011.000",
+      "version": "01.012.000",
       "category": "system",
       "posterUrl": "https://avatars.githubusercontent.com/u/20913374?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/20913374?s=256&v=4",
@@ -7043,7 +7047,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99404.zip (app)",
-          "url": "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip"
+          "url": "https://github.com/7tg/sahin/releases/download/01.012.000/PPSA99404.zip"
         }
       ],
       "author": "7tg",
