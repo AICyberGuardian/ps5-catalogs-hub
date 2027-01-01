@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2027-01-01T00:03:25Z",
+  "generatedAt": "2027-01-01T07:55:00Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -412,7 +412,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.16",
+      "version": "v2.0.20",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -421,7 +421,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -1606,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.21",
+      "version": "v14.0.23",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1614,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.21.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-FAKE99261-14.0.21.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.23.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-FAKE99261-14.0.23.zip"
         },
         {
-          "name": "ps5upload-14.0.21.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf"
+          "name": "ps5upload-14.0.23.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.21.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-PS5-FAKE99261-14.0.21.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.23.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-PS5-FAKE99261-14.0.23.pkg"
         }
       ],
       "author": "phantomptr",
