@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2027-01-01T07:55:00Z",
+  "generatedAt": "2027-01-01T22:34:56Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -412,7 +412,7 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.20",
+      "version": "v2.0.21",
       "category": "dumps",
       "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
       "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
@@ -421,7 +421,7 @@
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -614,7 +614,7 @@
     {
       "titleId": "HBKNUTWURSTPS5PATC",
       "title": "PatchDL",
-      "version": "v0.3.21",
+      "version": "v0.3.22",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/docs/images/hero.jpg",
@@ -622,12 +622,12 @@
       "downloadSource": "https://github.com/knutwurst/ps5-patchdl",
       "downloadLinks": [
         {
-          "name": "patchdl_0.3.21.elf (payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf"
+          "name": "patchdl_0.3.22.elf (payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf"
         },
         {
-          "name": "PatchDL_v0.3.21.zip (archive-payload)",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/PatchDL_v0.3.21.zip"
+          "name": "PatchDL_v0.3.22.zip (archive-payload)",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/PatchDL_v0.3.22.zip"
         }
       ],
       "author": "knutwurst",
@@ -656,7 +656,7 @@
     {
       "titleId": "HBQUER3QPS5DUMPFOR",
       "title": "ps5 dump forge",
-      "version": "v0.7.3",
+      "version": "v0.7.4",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/main/ps5/icon0.png",
@@ -664,8 +664,8 @@
       "downloadSource": "https://github.com/quer3q/ps5-dump-forge",
       "downloadLinks": [
         {
-          "name": "ps5-dump-forge-0.7.3-ps5.elf (payload)",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf"
+          "name": "ps5-dump-forge-0.7.4-ps5.elf (payload)",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf"
         }
       ],
       "author": "quer3q",
@@ -1606,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.23",
+      "version": "v14.0.25",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1614,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.23.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-FAKE99261-14.0.23.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.25.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-FAKE99261-14.0.25.zip"
         },
         {
-          "name": "ps5upload-14.0.23.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf"
+          "name": "ps5upload-14.0.25.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.23.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-PS5-FAKE99261-14.0.23.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.25.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-PS5-FAKE99261-14.0.25.pkg"
         }
       ],
       "author": "phantomptr",
@@ -3204,7 +3204,7 @@
     {
       "titleId": "HBD3ATHLYBLACKBOX",
       "title": "BlackBox",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "category": "stores",
       "posterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/D3ATHLY/blackbox/main/sce_sys/icon0.png",
@@ -3212,16 +3212,16 @@
       "downloadSource": "https://github.com/D3ATHLY/blackbox",
       "downloadLinks": [
         {
-          "name": "BlackBox-2.3.0.exfat (image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat"
+          "name": "BlackBox-2.3.1.exfat (image)",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/BlackBox-2.3.1.exfat"
         },
         {
           "name": "PPSA11453.zip (app)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/PPSA11453.zip"
         },
         {
           "name": "update.zip (archive-image)",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/update.zip"
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/update.zip"
         }
       ],
       "author": "D3ATHLY",
@@ -4361,7 +4361,7 @@
     {
       "titleId": "HBBORNARADUSINPC5",
       "title": "PC5",
-      "version": "v2.7.5",
+      "version": "v2.7.7-test1",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/bornaradusin/PC5/main/art/pic0.png",
@@ -4369,12 +4369,12 @@
       "downloadSource": "https://github.com/bornaradusin/PC5",
       "downloadLinks": [
         {
-          "name": "PPSA11018-update.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018-update.zip"
+          "name": "PPSA11018-test.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.7-test1/PPSA11018-test.zip"
         },
         {
-          "name": "PPSA11018.zip (app)",
-          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip"
+          "name": "PPSA11018-update.zip (app)",
+          "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.7-test1/PPSA11018-update.zip"
         }
       ],
       "author": "bornaradusin",
@@ -4383,17 +4383,17 @@
     },
     {
       "titleId": "HBBRINZA666MOVIANP",
-      "title": "Movian",
-      "version": "playback-test-v64",
+      "title": "Movian HEVC Test",
+      "version": "playback-test-v77",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/brinza666/movian_ps5/main/app/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/brinza666/movian_ps5/main/app/sce_sys/icon0.png",
-      "description": "Native Movian for PS5: v64 experimental preview with SMB2/FTP playback, STPP control and plugin management. Host/WSL tested; current PS5 remote-control verification pending.",
+      "description": "Independent native Movian media-center homebrew for PS5. Experimental v76 source preview, verified builds, evidence-driven playback and settings roadmap.",
       "downloadSource": "https://github.com/brinza666/movian_ps5",
       "downloadLinks": [
         {
-          "name": "PPSA99456-v64.zip (app)",
-          "url": "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v64/PPSA99456-v64.zip"
+          "name": "Movian-PS5-v77-PPSA99456.zip (app)",
+          "url": "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v77/Movian-PS5-v77-PPSA99456.zip"
         }
       ],
       "author": "brinza666",
@@ -4636,7 +4636,7 @@
     {
       "titleId": "HBGASB07NEOENABLER",
       "title": "NeoEnabler",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "category": "dumps",
       "posterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/assets/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/gasb07/NeoEnabler/main/docs/panel-games.jpg",
@@ -4645,7 +4645,7 @@
       "downloadLinks": [
         {
           "name": "neo-manager.elf (payload)",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.2/neo-manager.elf"
         }
       ],
       "author": "gasb07",
@@ -6033,7 +6033,7 @@
     {
       "titleId": "HBMSHIVAM019TMM64P",
       "title": "Majora’s Mask: PS5 native port",
-      "version": "v1.1.2",
+      "version": "v1.2.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/tmm64-ps5/main/ps5/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/tmm64-ps5/main/ps5/art/icon0.png",
@@ -6042,7 +6042,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99621.zip (app)",
-          "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.2/PPSA99621.zip"
+          "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.2.0/PPSA99621.zip"
         }
       ],
       "author": "mshivam019",
@@ -6433,7 +6433,7 @@
     {
       "titleId": "HBMSHIVAM019OOT64P",
       "title": "Ship of Harkinian for PS5",
-      "version": "v1.2.2",
+      "version": "v1.3.0",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/mshivam019/oot64-ps5/main/ps5/art/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/mshivam019/oot64-ps5/main/ps5/art/icon0.png",
@@ -6442,7 +6442,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99620.zip (app)",
-          "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.2/PPSA99620.zip"
+          "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.3.0/PPSA99620.zip"
         }
       ],
       "author": "mshivam019",
