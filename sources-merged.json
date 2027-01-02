@@ -2,7 +2,7 @@
   "name": "AICyberGuardian PS5 Catalogs Hub - Merged (concise single-URL catalogs)",
   "version": "1.0.0",
   "note": "Use ONE of: the individual game feeds in sources-games.json OR games-merged.json. Using both re-ingests the same data. homebrew-merged is a mirror (not a PS5 Library source).",
-  "generatedAt": "2027-01-02T03:08:27Z",
+  "generatedAt": "2027-01-02T11:09:33Z",
   "rawBase": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs",
   "sources": [
     {
@@ -32,9 +32,9 @@
       "id": "homebrew-merged",
       "name": "Homebrew merged (one entry per repo)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/homebrew-merged.json",
-      "items": 665,
-      "bytes": 483073,
-      "sha256": "ed2dcec7f7a68a00cc90fafe26e75f21d44a0d2d4463a843eff469d31c4a2136",
+      "items": 669,
+      "bytes": 485976,
+      "sha256": "9f5fd66f04b4aec2af44802455526f43fccfc351f2fbd5584686d2c3031f4be7",
       "consumer": "mirror-only",
       "replaces": [
         "prosperostore",
@@ -48,9 +48,9 @@
       "id": "payloads-merged",
       "name": "Payloads merged (Payload Manager format)",
       "url": "https://raw.githubusercontent.com/AICyberGuardian/ps5-catalogs-hub/main/catalogs/payloads-merged.json",
-      "items": 245,
-      "bytes": 159118,
-      "sha256": "84540ad60da4ce9f8d36b6f1ce43971018e078f7c8675b8119984bb23d5b0987",
+      "items": 249,
+      "bytes": 161933,
+      "sha256": "eb805a81714dd03c84af621a080ac753d3d71d278868a20574b4c667edc01e95",
       "consumer": "payload-manager",
       "replaces": [
         "ps5-payloads-atlas",

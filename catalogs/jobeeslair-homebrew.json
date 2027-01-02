@@ -1,7 +1,7 @@
 {
   "name": "Jobee'sLair Homebrew (adapted)",
   "version": "1.0.0",
-  "generatedAt": "2027-01-01T22:34:56Z",
+  "generatedAt": "2027-01-02T11:09:31Z",
   "source": "https://raw.githubusercontent.com/JVK3R/JobeesLair-Homebrew/main/index.json",
   "packages": [
     {
@@ -412,16 +412,16 @@
     {
       "titleId": "HBEARTHONIONGARLIC",
       "title": "Garlic SaveMgr for PS5",
-      "version": "v2.0.21",
+      "version": "v2.0.24",
       "category": "dumps",
-      "posterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
-      "originalPosterUrl": "https://avatars.githubusercontent.com/u/3332298?s=256&v=4",
+      "posterUrl": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/src/homescreen/icon0.png",
+      "originalPosterUrl": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/src/homescreen/icon0.png",
       "description": "A Local Save Manager for your PS5",
       "downloadSource": "https://github.com/earthonion/garlic-savemgr",
       "downloadLinks": [
         {
           "name": "garlic-savemgr.elf (payload)",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf"
         }
       ],
       "author": "earthonion",
@@ -1606,7 +1606,7 @@
     {
       "titleId": "HBPHANTOMPTRPS5UPL",
       "title": "PS5Upload Play PS5",
-      "version": "v14.0.25",
+      "version": "v14.0.26",
       "category": "files",
       "posterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/apps/play/tools/ps4/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/site/assets/og.jpg",
@@ -1614,16 +1614,16 @@
       "downloadSource": "https://github.com/phantomptr/ps5upload",
       "downloadLinks": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.25.zip (app)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-FAKE99261-14.0.25.zip"
+          "name": "PS5Upload-Play-FAKE99261-14.0.26.zip (app)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/PS5Upload-Play-FAKE99261-14.0.26.zip"
         },
         {
-          "name": "ps5upload-14.0.25.elf (payload)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf"
+          "name": "ps5upload-14.0.26.elf (payload)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/ps5upload-14.0.26.elf"
         },
         {
-          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.25.pkg (pkg)",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-PS5-FAKE99261-14.0.25.pkg"
+          "name": "PS5Upload-Play-PS5-FAKE99261-14.0.26.pkg (pkg)",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/PS5Upload-Play-PS5-FAKE99261-14.0.26.pkg"
         }
       ],
       "author": "phantomptr",
@@ -2375,7 +2375,7 @@
     {
       "titleId": "HBABHI245YSPOT5",
       "title": "Spot5",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/abhi245y/spot5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/abhi245y/spot5/main/docs/screenshots/now-playing.jpg",
@@ -2384,7 +2384,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99061.zip (app)",
-          "url": "https://github.com/abhi245y/spot5/releases/download/v1.2.0/PPSA99061.zip"
+          "url": "https://github.com/abhi245y/spot5/releases/download/v1.3.0/PPSA99061.zip"
         }
       ],
       "author": "abhi245y",
@@ -3296,7 +3296,7 @@
     {
       "titleId": "HBPEGASUSPS5PEGASU",
       "title": "Pegasus DL+",
-      "version": "native-v2.0.12",
+      "version": "native-v2.0.13",
       "category": "stores",
       "posterUrl": "",
       "originalPosterUrl": "",
@@ -3305,7 +3305,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99998.ffpfsc (image)",
-          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc"
+          "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/PPSA99998.ffpfsc"
         }
       ],
       "author": "pegasus-ps5",
@@ -3315,7 +3315,7 @@
     {
       "titleId": "HBPHOENIXX1202SPEC",
       "title": "Spectrum Library",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "category": "stores",
       "posterUrl": "https://avatars.githubusercontent.com/u/26288409?s=256&v=4",
       "originalPosterUrl": "https://github.com/user-attachments/assets/7b06df84-5bad-47c4-ae60-727b6cae1705",
@@ -3323,8 +3323,8 @@
       "downloadSource": "https://github.com/Phoenixx1202/Spectrum-Library",
       "downloadLinks": [
         {
-          "name": "Spectrum_Library_2.0.8.pkg (pkg)",
-          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.8/Spectrum_Library_2.0.8.pkg"
+          "name": "Spectrum_Library_2.0.9.pkg (pkg)",
+          "url": "https://github.com/Phoenixx1202/Spectrum-Library/releases/download/2.0.9/Spectrum_Library_2.0.9.pkg"
         }
       ],
       "author": "Phoenixx1202",
@@ -4098,7 +4098,7 @@
     {
       "titleId": "HBSTRONGT1MEPS5COO",
       "title": "PS5 Cooling & System Center - Pro",
-      "version": "v2.17.8",
+      "version": "v2.17.9",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/tile/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/starter/sce_sys/pic0.png",
@@ -4107,15 +4107,15 @@
       "downloadLinks": [
         {
           "name": "FAKE86921.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86921.zip"
         },
         {
           "name": "FAKE86922.zip (app)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip"
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86922.zip"
         },
         {
-          "name": "PS5_Cooling_System_Center_v2.17.8.elf (payload)",
-          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf"
+          "name": "PS5_Cooling_System_Center_v2.17.9.elf (payload)",
+          "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/PS5_Cooling_System_Center_v2.17.9.elf"
         }
       ],
       "author": "strongt1me",
@@ -4826,7 +4826,7 @@
     {
       "titleId": "HBLEOLOBATOPLAYDEN",
       "title": "Playden for PS5",
-      "version": "v0.15.0-beta.2",
+      "version": "v0.15.0-beta.3",
       "category": "emulators",
       "posterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/leolobato/playden-ps5/main/docs/images/library.jpg",
@@ -4834,16 +4834,16 @@
       "downloadSource": "https://github.com/leolobato/playden-ps5",
       "downloadLinks": [
         {
-          "name": "playden-kit-0.53.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-kit-0.53.zip"
+          "name": "playden-kit-0.54.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-kit-0.54.zip"
         },
         {
-          "name": "playden-ps5-0.15.0-beta.2.zip (app)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip"
+          "name": "playden-ps5-0.15.0-beta.3.zip (app)",
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-ps5-0.15.0-beta.3.zip"
         },
         {
           "name": "kstuff-ng-e065672.elf (payload)",
-          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf"
+          "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/kstuff-ng-e065672.elf"
         }
       ],
       "author": "leolobato",
@@ -5421,7 +5421,7 @@
     {
       "titleId": "HBXENMADEORIONMEDI",
       "title": "ORION Media Center",
-      "version": "01.401.000",
+      "version": "01.402.000",
       "category": "media",
       "posterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/sce_sys/icon0.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/XeN-Made/Orion-Media-Center/main/docs/screenshots/full-screen.jpg",
@@ -5430,7 +5430,7 @@
       "downloadLinks": [
         {
           "name": "PPSA99062.zip (app)",
-          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.401.000/PPSA99062.zip"
+          "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.402.000/PPSA99062.zip"
         }
       ],
       "author": "XeN-Made",
@@ -7400,7 +7400,7 @@
     {
       "titleId": "HBCHONGCHONGHAOMAN",
       "title": "PSStats",
-      "version": "v0.3.4",
+      "version": "v0.3.5",
       "category": "system",
       "posterUrl": "https://raw.githubusercontent.com/chongchonghaoman/psstats/master/server/icons/icon-512.png",
       "originalPosterUrl": "https://raw.githubusercontent.com/chongchonghaoman/psstats/master/docs/brand/banner-light.png",
@@ -7409,11 +7409,11 @@
       "downloadLinks": [
         {
           "name": "psstats-connect.elf (payload)",
-          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf"
+          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.5/psstats-connect.elf"
         },
         {
-          "name": "PSStats-v0.3.4.zip (archive-payload)",
-          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/PSStats-v0.3.4.zip"
+          "name": "PSStats-v0.3.5.zip (archive-payload)",
+          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.5/PSStats-v0.3.5.zip"
         }
       ],
       "author": "chongchonghaoman",
